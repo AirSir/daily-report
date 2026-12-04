@@ -1,14 +1,331 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 07:00:38",
+  "generated_at": "2026-12-05 07:01:17",
   "is_demo": false,
   "meta": {
-    "count": 0,
-    "avg_score": 0.0,
-    "top_category": "",
+    "count": 4,
+    "avg_score": 50.4,
+    "top_category": "综合要闻",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
-  "articles": [],
+  "articles": [
+    {
+      "title": "主要加密行业政治捐款方借给特朗普媒体 4.5 亿美元用于偿债",
+      "one_liner": "Coinbase 与 Blockchain.com 通过关联公司合计向特朗普媒体借出 4.5 亿美元，帮助其偿还与比特币投资相关的债务",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-03 16:13:18",
+      "tags": [
+        "综合要闻",
+        "4.5"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "summary_original": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.1,
+        "authority": 7.5,
+        "impact": 6.0,
+        "total": 52.3,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "全部信源均为境外英文媒体",
+          "发布时间距今约 39 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 CNBC · Markets公开报道：Coinbase 与 Blockchain.com 通过关联公司合计向特朗普媒体借出 4.5 亿美元，帮助其偿还与比特币投资相关的债务。",
+      "sources": [
+        {
+          "name": "CNBC · Markets",
+          "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "pub_time": "2026-12-03 16:13:18",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261205-tech-001",
+      "date": "2026-12-05",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "中国多家顶级高尔夫球场在“最大规模”整治中突然关闭",
+      "one_liner": "高尔夫与北京的关系长期微妙：一方面希望培养国际冠军，另一方面限制高尔夫球场开发",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-04 05:17:33",
+      "tags": [
+        "综合要闻"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "summary_original": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.2,
+        "authority": 7.5,
+        "impact": 6.0,
+        "total": 51.4,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "全部信源均为境外英文媒体",
+          "发布时间距今约 26 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 CNBC · Markets公开报道：高尔夫与北京的关系长期微妙：一方面希望培养国际冠军，另一方面限制高尔夫球场开发。",
+      "sources": [
+        {
+          "name": "CNBC · Markets",
+          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+          "pub_time": "2026-12-04 05:17:33",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261205-tech-002",
+      "date": "2026-12-05",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "国会作证后，黄仁勋再次离开英伟达的概率上升",
+      "one_liner": "黄仁勋因与前 Megaspeed 高管 Alice Huang 的关系，遭到两党议员的严厉质询",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-04 22:49:18",
+      "tags": [
+        "综合要闻"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "summary_original": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.2,
+        "authority": 7.5,
+        "impact": 5.0,
+        "total": 50.5,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "全部信源均为境外英文媒体"
+        ]
+      },
+      "details": "据 CNBC · Markets公开报道：黄仁勋因与前 Megaspeed 高管 Alice Huang 的关系，遭到两党议员的严厉质询。",
+      "sources": [
+        {
+          "name": "CNBC · Markets",
+          "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "pub_time": "2026-12-04 22:49:18",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261205-tech-003",
+      "date": "2026-12-05",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "比特币对人工智能：资本争夺战内幕",
+      "one_liner": "比特币本轮熊市可能反映华尔街正在发生的更大格局变化",
+      "category": "人工智能",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-03 12:00:01",
+      "tags": [
+        "人工智能"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "summary_original": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.1,
+        "authority": 7.5,
+        "impact": 5.0,
+        "total": 47.3,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "全部信源均为境外英文媒体",
+          "发布时间距今约 43 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 CNBC · Markets公开报道：比特币本轮熊市可能反映华尔街正在发生的更大格局变化。",
+      "sources": [
+        {
+          "name": "CNBC · Markets",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+          "pub_time": "2026-12-03 12:00:01",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261205-tech-004",
+      "date": "2026-12-05",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
   "edition": {
     "id": "tech",
     "name": "科技",
