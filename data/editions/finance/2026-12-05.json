@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05 07:00:38",
+  "is_demo": false,
+  "meta": {
+    "count": 2,
+    "avg_score": 85.5,
+    "top_category": "宏观政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "以标准之治 赋能行业高质量发展迈上新台阶——新注册会计师法系列解读之九",
+      "one_liner": "以标准之治 赋能行业高质量发展迈上新台阶——新注册会计师法系列解读之九",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "标准"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 85.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 31 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：以标准之治 赋能行业高质量发展迈上新台阶——新注册会计师法系列解读之九。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261130_4005632.htm",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261205-fin-001",
+      "date": "2026-12-05",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+      "one_liner": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "货币政策"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "人民银行"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 85.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 31 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261205-fin-002",
+      "date": "2026-12-05",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}
