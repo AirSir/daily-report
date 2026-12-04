@@ -56,14 +56,17 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
+  // 防抖：连续触发只执行最后一次，用于搜索框输入
   function debounce(fn, ms) {
     let t; return function () { clearTimeout(t); const a = arguments, c = this;
       t = setTimeout(() => fn.apply(c, a), ms); };
   }
+  // 右下角轻提示，3 秒自动消失
   function toast(msg) {
     const el = $('#toast'); el.textContent = msg; el.classList.add('show');
     clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 2200);
   }
+  // 生成某条情报的固定链接（?id=），可直接分享
   function articleURL(a) {
     const u = new URL(location.href);
     u.searchParams.set('date', a._day || a.date || state.date);
@@ -74,12 +77,14 @@
     u.hash = params.toString();
     return u.href;
   }
+  // 生成某天日报的链接（?date=），用于分享与回跳
   function dayURL() {
     const u = new URL(location.href);
     u.searchParams.set('date', state.date);
     u.hash = '';
     return u.href;
   }
+  // 复制文本到剪贴板；非 https 环境降级为选中文本
   async function copyText(text, successMsg) {
     try {
       await navigator.clipboard.writeText(text);
@@ -91,6 +96,7 @@
       setTimeout(() => toast('这是本机链接；手机请使用已部署的公开站点地址'), 1800);
     }
   }
+  // 当前视图的分享链接：全量视图带 scope=all，否则带日期
   async function shareURL(url, title, text) {
     if (navigator.share) {
       try {
@@ -102,26 +108,32 @@
     }
     await copyText(url, '链接已复制，可粘贴分享');
   }
+  // 把 ISO 时间格式化成「MM-DD HH:MM」，解析失败就原样返回
   function fmtTime(s) {
     if (!s) return '时间未标注';
     const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
     return m ? `${m[2]}-${m[3]} ${m[4]}:${m[5]}` : String(s).slice(0, 16);
   }
+  // 分数 → 颜色档位：≥85 优 / ≥75 良 / ≥65 中 / 其余弱
   function scoreColor(n) {
     if (n >= 85) return '#b45309';
     if (n >= 70) return '#1d4ed8';
     return '#64748b';
   }
+  // 利好/利空/中性的方向 → CSS 类名，决定箭头颜色
   function dirClass(d) {
     if (d === '利好') return 'dir-up';       // 中国习惯：利好=红
     if (d === '利空') return 'dir-down';     // 利空=绿
     if (d === '分化') return 'dir-mixed';
     return 'dir-neutral';
   }
+  // 置信度数值 → 高中低文字标签
   function confText(c) { return c === 'high' ? '高' : c === 'medium' ? '中' : '低'; }
+  // 取版本元信息（中文名、主题色、图标）
   function editionMeta(id) {
     return (state.index && (state.index.editions || []).find((e) => e.id === id)) || null;
   }
+  // 取版本中文名，未知版本原样返回
   function editionName(id) {
     const m = editionMeta(id);
     return m ? m.name : (id || '');
@@ -136,16 +148,19 @@
       document.head.appendChild(s);
     });
   }
+  // 带超时与错误提示的 JSON 请求，失败返回 null 而不是抛异常
   async function fetchJSON(url) {
     const r = await fetch(url, { cache: 'no-store' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }
+  // 加载 site/data/index.json：有哪些日期、每天几条
   async function loadIndex() {
     if (window.__FINANCE_INDEX__) return window.__FINANCE_INDEX__;
     try { return await fetchJSON('data/index.json'); }
     catch (e) { throw new Error('索引数据未找到：请确认 site/data/index.js 或 index.json 存在'); }
   }
+  // 加载某天的数据脚本并缓存到 state.days，避免重复请求
   async function loadDay(d) {
     if (state.days[d]) return state.days[d];
     if (window.__FINANCE_DAY__ && window.__FINANCE_DAY__[d]) {
@@ -164,6 +179,7 @@
       console.warn('加载日期数据失败', d, e); return null;
     }
   }
+  // 把索引里的所有日期都加载进来，供「全部时间」使用
   async function preloadAllDays(dates) {
     await Promise.all(dates.map((d) => loadDay(d).catch(() => null)));
   }
@@ -205,6 +221,7 @@
     if (h.id) focusArticle(h.id, false);
   }
 
+  // 解析 #article-xxx，用于从分享链接直达某条
   function parseHash() {
     const raw = location.hash.replace(/^#/, '');
     if (!raw) return {};
@@ -230,6 +247,7 @@
       eds.map((e) => item(e.id, e.icon, e.name, e.color, counts[e.id] || 0)).join('');
   }
 
+  // 统计当前数据里各版本的条数，用于顶部导航角标
   function countByEdition(pool) {
     const out = {};
     (pool || []).forEach((a) => { out[a.edition] = (out[a.edition] || 0) + 1; });
@@ -245,6 +263,7 @@
     sel.value = state.scope === 'all' ? '__ALL__' : state.date;
     updateDateButtons();
   }
+  // 更新上一天/下一天按钮：跨日视图下禁用，单日视图按索引边界禁用
   function updateDateButtons() {
     const dates = state.index.dates || [];
     const i = dates.indexOf(state.date);
@@ -279,6 +298,7 @@
     history.replaceState(null, '', u.pathname + u.search + location.hash);
   }
 
+  // 生成/更新「跨日期搜索」按钮及其选中态
   function buildScopeButton() {
     if ($('#scopeBtn')) return;
     const btn = document.createElement('button');
@@ -350,6 +370,7 @@
     renderEditionStats(idx);
   }
 
+  // 渲染版本分布条形图（各版本条数与平均分）
   function renderEditionStats(idx) {
     const counts = countByEdition(currentPool());
     const eds = idx.editions || [];
@@ -376,6 +397,7 @@
     return idx.categories || [];
   }
 
+  // 渲染分类筛选标签，带条数角标
   function renderChips() {
     const cats = availableCategories();
     const pool = editionPool(currentPool());
@@ -414,6 +436,7 @@
     return out;
   }
 
+  // 当前筛选池：版本 + 分类 + 搜索关键词三重过滤
   function currentPool() {
     return state.scope === 'all' ? allArticles() : (state.days[state.date]?.articles || []);
   }
@@ -424,6 +447,7 @@
     return pool.filter((a) => a.edition === state.edition);
   }
 
+  // 渲染主列表：空态提示、排序、分组标题、卡片
   function renderList() {
     const pool = editionPool(currentPool());
     const kw = state.keyword.trim().toLowerCase();
@@ -456,6 +480,7 @@
     });
   }
 
+  // 搜索命中高亮：把关键词包成 <mark>
   function markHTML(a) {
     let out = '';
     if (a.is_policy) out += '<span class="mark policy">政策</span>';
@@ -465,6 +490,7 @@
     return out;
   }
 
+  // 单张卡片的 HTML：版本色条、标题、分数、来源数、摘要、标签
   function cardHTML(a, i) {
     const s = a.score || {};
     const total = Number(s.total || 0);
@@ -545,6 +571,7 @@
     openDetail(id, updateHash);
   }
 
+  // 打开右侧详情抽屉，写入内容并锁住页面滚动
   function openDetail(id, updateHash) {
     const a = findArticle(id);
     if (!a) { toast('未找到该条情报'); return; }
@@ -568,6 +595,7 @@
     }
     setTimeout(() => $('#detailOverlay .close-btn')?.focus(), 60);
   }
+  // 关闭详情抽屉并释放页面滚动
   function closeDetail() {
     $('#detailOverlay').hidden = true;
     document.body.style.overflow = '';
@@ -575,6 +603,7 @@
     if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   }
 
+  // 组装详情抽屉全文：概览、评分明细、摘要、影响矩阵、人群影响、溯源、免责声明
   function detailHTML(a) {
     const s = a.score || {}, cc = a.cross_check || {};
     const interp = a.interpretation || {};
@@ -751,6 +780,7 @@
     }
   }
 
+  // 切换版本并重渲染整个视图
   function switchEdition(eid) {
     if (!eid || eid === state.edition) return;
     state.edition = eid;
@@ -868,11 +898,13 @@
     const saved = localStorage.getItem('finance-theme');
     if (saved === 'dark') applyTheme('dark');
   }
+  // 应用主题（跟随系统 / 亮 / 暗），写 localStorage
   function applyTheme(t) {
     document.documentElement.setAttribute('data-theme', t);
     $('.theme-label').textContent = t === 'dark' ? '浅色' : '暗色';
     $('.theme-icon').textContent = t === 'dark' ? '◑' : '◐';
   }
+  // 在亮色与暗色之间切换
   function toggleTheme() {
     const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
     const next = cur === 'dark' ? 'light' : 'dark';

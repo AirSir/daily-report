@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 11:45:04",
+  "generated_at": "2026-12-04 17:10:49",
   "latest_date": "2026-12-04",
   "dates": [
     "2026-11-28",
@@ -84,15 +84,15 @@
       }
     },
     "2026-12-04": {
-      "count": 15,
-      "avg_score": 68.5,
+      "count": 13,
+      "avg_score": 70.8,
       "top_category": "教育与就业",
       "is_demo": false,
       "by_edition": {
         "livelihood": 3,
         "politics": 1,
         "finance": 6,
-        "tech": 5
+        "tech": 3
       }
     }
   },
@@ -105,7 +105,7 @@
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
       "count": 33,
-      "avg_score": 87.6,
+      "avg_score": 87.4,
       "categories": [
         "宏观政策",
         "宏观数据",
@@ -123,8 +123,8 @@
       "color": "#4f46e5",
       "tagline": "产业政策与科技监管",
       "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。",
-      "count": 22,
-      "avg_score": 80.5,
+      "count": 20,
+      "avg_score": 83.4,
       "categories": [
         "产业政策",
         "人工智能",
@@ -162,7 +162,7 @@
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
       "count": 19,
-      "avg_score": 89.5,
+      "avg_score": 89.8,
       "categories": [
         "社保与养老",
         "医保与医疗",
@@ -221,7 +221,7 @@
       {
         "name": "人工智能",
         "color": "#7c3aed",
-        "count": 5
+        "count": 4
       },
       {
         "name": "半导体与算力",
@@ -256,7 +256,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 3
+        "count": 2
       }
     ],
     "politics": [
@@ -438,12 +438,12 @@
     {
       "name": "综合要闻",
       "color": "#64748b",
-      "count": 5
+      "count": 4
     },
     {
       "name": "人工智能",
       "color": "#64748b",
-      "count": 5
+      "count": 4
     },
     {
       "name": "对外开放",
@@ -462,8 +462,8 @@
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "stats": {
-    "total_articles": 91,
+    "total_articles": 89,
     "days": 7,
-    "avg_score": 88.0
+    "avg_score": 88.8
   }
 }
