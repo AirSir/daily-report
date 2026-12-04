@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 17:10:49",
+  "generated_at": "2026-12-04 18:01:43",
   "is_demo": false,
   "meta": {
-    "count": 1,
-    "avg_score": 89.0,
+    "count": 2,
+    "avg_score": 77.5,
     "top_category": "部委发布",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -47,7 +47,7 @@
           "含官方/一手出处",
           "中国境内政策/官方发布，按版本偏好加权",
           "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 65 小时，时效轻微衰减"
+          "发布时间距今约 66 小时，时效轻微衰减"
         ]
       },
       "details": "公开信息显示：财政部将于12月在香港发行90亿元人民币国债。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
@@ -131,6 +131,84 @@
         "confidence": "low",
         "evidence_gap": "仅取得标题，未获得本次发行的期限结构、中标利率与认购情况",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "四川财政构建“四维联动”监管体系 护航中省转移支付资金安全高效运行",
+      "one_liner": "四川财政构建“四维联动”监管体系 护航中省转移支付资金安全高效运行",
+      "category": "地方政策",
+      "category_color": "#0891b2",
+      "pub_time": "2026-12-02 00:00:00",
+      "tags": [
+        "地方政策",
+        "省"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 66.0,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 66 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：四川财政构建“四维联动”监管体系 护航中省转移支付资金安全高效运行。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://www.mof.gov.cn/xinwenlianbo/sichuancaizhengxinxilianbo/202611/t20261106_4004173.htm",
+          "pub_time": "2026-12-02 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-pol-002",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
       }
     }
   ],

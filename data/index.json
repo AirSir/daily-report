@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 17:10:49",
+  "generated_at": "2026-12-04 18:01:43",
   "latest_date": "2026-12-04",
   "dates": [
     "2026-11-28",
@@ -85,13 +85,13 @@
     },
     "2026-12-04": {
       "count": 13,
-      "avg_score": 70.8,
+      "avg_score": 71.2,
       "top_category": "教育与就业",
       "is_demo": false,
       "by_edition": {
         "livelihood": 3,
-        "politics": 1,
-        "finance": 6,
+        "politics": 2,
+        "finance": 5,
         "tech": 3
       }
     }
@@ -104,8 +104,8 @@
       "color": "#1d4ed8",
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
-      "count": 33,
-      "avg_score": 87.4,
+      "count": 32,
+      "avg_score": 88.2,
       "categories": [
         "宏观政策",
         "宏观数据",
@@ -144,13 +144,14 @@
       "color": "#be185d",
       "tagline": "官方政策发布与部署",
       "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。",
-      "count": 17,
-      "avg_score": 96.9,
+      "count": 18,
+      "avg_score": 95.2,
       "categories": [
         "中央政策",
         "国务院部署",
         "部委发布",
         "法治与规章",
+        "地方政策",
         "对外开放"
       ]
     },
@@ -189,7 +190,7 @@
       {
         "name": "金融监管",
         "color": "#7c3aed",
-        "count": 7
+        "count": 6
       },
       {
         "name": "汇率与债市",
@@ -281,6 +282,11 @@
         "count": 1
       },
       {
+        "name": "地方政策",
+        "color": "#0891b2",
+        "count": 1
+      },
+      {
         "name": "对外开放",
         "color": "#b45309",
         "count": 1
@@ -358,7 +364,7 @@
     {
       "name": "金融监管",
       "color": "#64748b",
-      "count": 7
+      "count": 6
     },
     {
       "name": "热点观察",
@@ -454,6 +460,11 @@
       "name": "科技与产业",
       "color": "#64748b",
       "count": 1
+    },
+    {
+      "name": "地方政策",
+      "color": "#64748b",
+      "count": 1
     }
   ],
   "site": {
@@ -464,6 +475,6 @@
   "stats": {
     "total_articles": 89,
     "days": 7,
-    "avg_score": 88.8
+    "avg_score": 88.9
   }
 }
