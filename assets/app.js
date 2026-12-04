@@ -198,6 +198,7 @@
     renderDateNav();
     await preloadAllDays(idx.dates || []);
     await showDate(state.date, false);
+    if (params.get('scope') === 'all') await enterAllScope();   // 直接进全部时间视图
 
     // 深链：推送消息点进来时自动切版本并打开该条详情
     const h = parseHash();
@@ -239,16 +240,43 @@
   function renderDateNav() {
     const dates = state.index.dates || [];
     const sel = $('#dateSelect');
-    sel.innerHTML = dates.map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join('');
-    sel.value = state.date;
+    const head = '<option value="__ALL__">全部时间</option>';   // ★ 新增：跨日总览
+    sel.innerHTML = head + dates.map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join('');
+    sel.value = state.scope === 'all' ? '__ALL__' : state.date;
     updateDateButtons();
   }
   function updateDateButtons() {
     const dates = state.index.dates || [];
     const i = dates.indexOf(state.date);
-    $('#prevDay').disabled = i <= 0;
-    $('#nextDay').disabled = i < 0 || i >= dates.length - 1;
-    $('#dateSelect').disabled = state.scope === 'all';
+    const all = state.scope === 'all';
+    $('#prevDay').disabled = all || i <= 0;                        // 全部时间视图下不翻页
+    $('#nextDay').disabled = all || i < 0 || i >= dates.length - 1;
+    $('#dateSelect').disabled = false;                             // 始终可切换回具体日期
+  }
+
+  /* 进入「全部时间」：跨日汇总 + 按发布时间倒序 */
+  async function enterAllScope() {
+    const dates = state.index.dates || [];
+    await preloadAllDays(dates).catch(() => null);          // 缺数据的日期跳过，不影响其余
+    state.scope = 'all';
+    state.categories.clear();
+    state.sort = 'time';                                     // 默认按时间倒序
+    if ($('#sortSelect')) $('#sortSelect').value = 'time';
+    renderDateNav();                                        // 下拉显示「全部时间」
+    renderEditionNav();
+    renderOverview(state.index, state.days[state.date]);
+    renderChips();
+    renderList();
+    const u = new URL(location.href); u.searchParams.set('scope', 'all');
+    history.replaceState(null, '', u.pathname + u.search + location.hash);
+    toast(`已汇总 ${dates.length} 天，按发布时间倒序`);
+  }
+
+  /* 退出「全部时间」，回到单日 */
+  function exitAllScope() {
+    state.scope = 'day';
+    const u = new URL(location.href); u.searchParams.delete('scope');
+    history.replaceState(null, '', u.pathname + u.search + location.hash);
   }
 
   function buildScopeButton() {
@@ -257,10 +285,13 @@
     btn.id = 'scopeBtn'; btn.className = 'chip'; btn.type = 'button';
     btn.textContent = '跨日期搜索';
     btn.addEventListener('click', () => {
-      state.scope = state.scope === 'day' ? 'all' : 'day';
-      state.categories.clear();
-      updateDateButtons(); renderEditionNav(); renderChips(); renderList();
-      toast(state.scope === 'all' ? '已切换到全部日期搜索' : '已回到当日日报');
+      if (state.scope === 'all') {
+        exitAllScope(); renderDateNav();
+        renderEditionNav(); renderChips(); renderList();
+        toast('已回到当日日报');
+      } else {
+        enterAllScope();
+      }
     });
     $('.toolbar-right').prepend(btn);
   }
@@ -377,7 +408,7 @@
   /* ------------------------- 渲染：列表 ------------------------- */
   function allArticles() {
     const out = [];
-    Object.keys(state.days).sort().forEach((d) => {
+    Object.keys(state.days).sort().reverse().forEach((d) => {   // 新日期在前
       (state.days[d]?.articles || []).forEach((a) => out.push(Object.assign({ _day: d }, a)));
     });
     return out;
@@ -409,7 +440,7 @@
 
     const sorters = {
       score: (x, y) => (y.score?.total || 0) - (x.score?.total || 0),
-      time: (x, y) => String(y.pub_time || '').localeCompare(String(x.pub_time || '')),
+      time: (x, y) => String(y.pub_time || y._day || '').localeCompare(String(x.pub_time || x._day || '')),
       impact: (x, y) => (y.score?.impact || 0) - (x.score?.impact || 0),
       credibility: (x, y) => (y.score?.credibility || 0) - (x.score?.credibility || 0),
     };
@@ -706,6 +737,7 @@
   async function showDate(d, updateHash) {
     if (!d) return;
     state.date = d;
+    state.scope = 'day';                                     // 选具体日期即退出全部时间
     $('#dateSelect').value = d;
     updateDateButtons();
     const payload = await loadDay(d);
@@ -745,7 +777,12 @@
       $('#searchInput').focus();
     });
 
-    $('#dateSelect').addEventListener('change', (e) => showDate(e.target.value, true));
+    $('#dateSelect').addEventListener('change', (e) => {
+      const v = e.target.value;
+      if (v === '__ALL__') { enterAllScope(); return; }
+      if (state.scope === 'all') exitAllScope();
+      showDate(v, true);
+    });
     $('#prevDay').addEventListener('click', () => {
       const ds = state.index.dates, i = ds.indexOf(state.date);
       if (i > 0) showDate(ds[i - 1], true);
@@ -775,6 +812,7 @@
       state.categories.clear(); state.scope = 'day'; state.sort = 'score';
       state.edition = 'all';
       $('#sortSelect').value = 'score';
+      renderDateNav();                                        // 下拉从「全部时间」切回具体日期
       updateDateButtons();
       renderEditionNav();
       renderOverview(state.index, state.days[state.date]);
