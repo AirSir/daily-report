@@ -1,0 +1,641 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 5,
+    "avg_score": 87.3,
+    "top_category": "宏观政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "央行开展 8000 亿元 MLF 操作，中标利率下调 10 个基点",
+      "one_liner": "中期借贷便利规模 8000 亿元、利率下调 10BP，中长期流动性继续加量投放。",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-11-30 09:20:00",
+      "tags": [
+        "宏观政策",
+        "MLF",
+        "降息",
+        "8000亿"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.5,
+        "authority": 10.0,
+        "impact": 9.5,
+        "total": 96.0,
+        "reasons": [
+          "4 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国人民银行等 4 家来源公开报道：中国人民银行公告，为保持银行体系流动性合理充裕，2026 年 11 月 30 日开展中期借贷便利（MLF）操作 8000 亿元，中标利率较上期下调 10 个基点。新华社报道称本次为年内第二次下调政策利率；财联社快讯指出，叠加本月到期量，本次净投放约 2500 亿元；第一财经报道提及市场对后续 LPR 跟降的预期升温。以上均为各来源公开表述。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/",
+          "pub_time": "2026-11-30 09:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/",
+          "pub_time": "2026-11-30 09:08:00",
+          "authority": 9.8,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-30 09:05:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-30 09:22:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 4,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "价格与数量同时发力，政策取向明确转向稳增长，但能否传导到实体融资需求仍需观察信贷结构。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "分化",
+            "short_term": "资产端收益下行快于负债端，息差继续承压",
+            "long_term": "规模扩张与负债成本改善可部分对冲"
+          },
+          {
+            "sector": "房地产",
+            "direction": "利好",
+            "short_term": "按揭利率跟降预期升温，看房与成交情绪改善",
+            "long_term": "能否形成销售回款正循环才是关键"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "房贷家庭",
+            "effect": "存量与新增房贷利率均有下行预期",
+            "action_hint": "建议核对本人贷款合同的重定价日与加点数"
+          },
+          {
+            "group": "储户",
+            "effect": "存款利率可能跟随下行",
+            "action_hint": "建议核对不同期限挂牌利率，不盲目追逐高息替代品"
+          },
+          {
+            "group": "小微企业主",
+            "effect": "中长期资金可得性提升",
+            "action_hint": "建议关注本行续贷政策与担保方式变化"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：LPR 报价日前后，利率敏感板块与地产链情绪最容易先反应。",
+          "long_term": "长期：政策利率中枢下移会持续压低无风险收益，改变居民与机构的资产配置基准。"
+        },
+        "layers": {
+          "surface": "表层：8000 亿元、10 个基点、净投放 2500 亿元这几个数字。",
+          "deep": "深层：MLF 利率是贷款定价的锚。锚下移意味着整条利率曲线要重定价，影响的不只是新增贷款，还包括存量房贷、存款、理财与保险的定价逻辑。"
+        },
+        "people_impact": {
+          "affected": "房贷家庭、储户、小微企业主",
+          "short_term": "贷款重定价预期升温，存款收益可能小幅下行",
+          "long_term": "低利率环境延续，储蓄回报中枢下移，贷款成本长期偏低",
+          "what_to_check": "关注每月 LPR 报价、本人贷款合同的重定价日、各银行挂牌存款利率"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-fin-001",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "证监会就《上市公司分红指引（征求意见稿）》公开征求意见",
+      "one_liner": "对多年不分红或分红比例明显偏低的公司提出约束，引导提升投资者回报。",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-11-30 16:05:00",
+      "tags": [
+        "金融监管",
+        "分红",
+        "证监会",
+        "征求意见"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "金融监管"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.8,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 9.0,
+        "total": 93.5,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国证监会等 3 家来源公开报道：证监会就《上市公司分红指引（征求意见稿）》公开征求意见，拟对最近三年未进行现金分红、或分红比例明显偏低的公司作出约束性安排，并要求在定期报告中披露未分红原因。证券时报报道提及，指引同时鼓励一年多次分红；上海证券报报道指出，意见反馈期为一个月。具体条款以证监会原文为准。",
+      "sources": [
+        {
+          "name": "中国证监会",
+          "url": "https://www.csrc.gov.cn/",
+          "pub_time": "2026-11-30 16:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/",
+          "pub_time": "2026-11-30 16:10:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/",
+          "pub_time": "2026-11-30 16:20:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "分红约束从「倡导」走向「有代价」，长期资金定价逻辑会更看重现金回报而非单纯成长故事。",
+        "by_sector": [
+          {
+            "sector": "券商",
+            "direction": "中性",
+            "short_term": "分红导向可能降低部分标的交易活跃度",
+            "long_term": "研究定价体系更重视股息与自由现金流"
+          },
+          {
+            "sector": "高股息板块",
+            "direction": "利好",
+            "short_term": "资金关注度提升",
+            "long_term": "取决于盈利稳定性而非一次性分红"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "长期持有型投资者",
+            "effect": "现金回报的确定性提升",
+            "action_hint": "建议核对持仓公司的分红历史与披露口径"
+          },
+          {
+            "group": "偏好成长的投资者",
+            "effect": "部分公司可能被迫调整留存策略",
+            "action_hint": "建议关注再投资回报率是否被牺牲"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：征求意见稿发布后，市场先交易「谁不分红」的预期，题材波动大于实质。",
+          "long_term": "长期：分红成为硬约束后，A 股的估值锚会从「成长溢价」部分转向「现金回报」。"
+        },
+        "layers": {
+          "surface": "表层：征求意见稿、反馈期、分红比例这些程序性信息。",
+          "deep": "深层：这是在用规则改变上市公司的资金分配权。留存利润必须给出理由，等于把「公司替股东决定怎么花钱」的默认权力收了回来。"
+        },
+        "people_impact": {
+          "affected": "长期持股的普通投资者、以分红为现金流的退休人群",
+          "short_term": "持仓公司的分红政策可能被重新讨论",
+          "long_term": "现金分红更规范，长期持有的可预期回报提高",
+          "what_to_check": "证监会征求意见稿原文、持仓公司近三年分红公告"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-fin-002",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "财政部提前下达 2027 年新增专项债额度 2 万亿元",
+      "one_liner": "提前批额度用于明年一季度项目开工，稳投资节奏前移。",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-11-30 11:40:00",
+      "tags": [
+        "宏观政策",
+        "专项债",
+        "财政",
+        "2万亿"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.7,
+        "accuracy": 9.3,
+        "authority": 10.0,
+        "impact": 9.6,
+        "total": 94.2,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据财政部等 3 家来源公开报道：财政部提前下达 2027 年新增地方政府专项债券额度 2 万亿元，用于支持交通、市政、产业园区等在建及拟开工项目。21 世纪经济报道指出，提前批要求在一季度形成实物工作量；第一财经报道提及，资金投向继续向城市更新与水利倾斜。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "https://www.mof.gov.cn/",
+          "pub_time": "2026-11-30 11:20:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "21世纪经济报道",
+          "url": "https://www.21jingji.com/",
+          "pub_time": "2026-11-30 11:45:00",
+          "authority": 8.0,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-30 12:05:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政节奏前移是对冲一季度需求走弱的关键动作，效果取决于项目储备质量而非额度大小。",
+        "by_sector": [
+          {
+            "sector": "建筑与基建",
+            "direction": "利好",
+            "short_term": "一季度订单与开工率预期改善",
+            "long_term": "取决于地方项目落地与资金拨付速度"
+          },
+          {
+            "sector": "城投平台",
+            "direction": "中性",
+            "short_term": "项目资金到位改善现金流",
+            "long_term": "债务约束仍在，扩张空间有限"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "建筑从业者",
+            "effect": "一季度开工项目可能增加",
+            "action_hint": "建议关注本地重点项目招投标信息"
+          },
+          {
+            "group": "地方财政相关岗位",
+            "effect": "资金拨付节奏加快",
+            "action_hint": "建议核对本项目资金到位与结算安排"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：额度下达后，一季度基建开工与相关大宗需求预期改善。",
+          "long_term": "长期：专项债仍是逆周期主力工具，但项目收益率偏低的问题会持续约束其规模扩张。"
+        },
+        "layers": {
+          "surface": "表层：2 万亿元、提前下达、一季度实物工作量。",
+          "deep": "深层：提前批本质是把明年的财政空间挪到今年用，属于跨周期调节。它能在数据上托住一季度投资，但也意味着后续年度的可用额度被前置消耗。"
+        },
+        "people_impact": {
+          "affected": "建筑与基建从业者、地方项目相关企业",
+          "short_term": "一季度开工项目增加，用工与材料需求上升",
+          "long_term": "基建投资仍是稳增长主力，但项目收益约束会越来越明显",
+          "what_to_check": "财政部提前批文件、本省重点项目清单与资金拨付公告"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-fin-003",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "国有大行下调三年期定期存款挂牌利率至 1.55%",
+      "one_liner": "三年期定存挂牌利率由 1.80% 降至 1.55%，其他期限同步调整。",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-11-30 14:10:00",
+      "tags": [
+        "金融监管",
+        "存款利率",
+        "净息差",
+        "1.55%"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "金融监管"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.2,
+        "accuracy": 9.0,
+        "authority": 9.0,
+        "impact": 8.2,
+        "total": 86.5,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据上海证券报等 3 家来源公开报道：某大型银行公告下调人民币存款挂牌利率，三年期定期由 1.80% 下调至 1.55%，一年期与五年期同步调整。证券时报报道提及，此前已有多家中小银行跟随调整；第一财经报道指出，银行净息差压力是本次调整的主要背景。具体执行口径以该行公告为准。",
+      "sources": [
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/",
+          "pub_time": "2026-11-30 14:00:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/",
+          "pub_time": "2026-11-30 14:12:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-30 14:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "负债端成本下压是资产端让利的前提，本质是银行息差的再平衡，而不是独立事件。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "利好",
+            "short_term": "负债成本下行缓解净息差压力",
+            "long_term": "若贷款重定价更快，压力仍会反复"
+          },
+          {
+            "sector": "保险与理财",
+            "direction": "分化",
+            "short_term": "储蓄型产品相对吸引力上升",
+            "long_term": "预定利率与净值波动会限制替代速度"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "退休人群",
+            "effect": "以存款为主的现金回报进一步收窄",
+            "action_hint": "建议重新核对现金流安排，不追逐高息替代"
+          },
+          {
+            "group": "储户",
+            "effect": "长期存款利息收入下降",
+            "action_hint": "建议核对不同期限与不同银行的实际挂牌利率"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：存款利率下调会推动部分资金寻找替代，理财与保险关注度上升。",
+          "long_term": "长期：低利率环境持续改变居民资产配置结构与金融机构负债久期。"
+        },
+        "layers": {
+          "surface": "表层：1.55% 这个数字与调整幅度。",
+          "deep": "深层：存款利率是货币政策传导链条的最后一环。银行不先降负债成本，资产端让利就不可持续——所以这类公告往往是后续贷款端调整的前置信号。"
+        },
+        "people_impact": {
+          "affected": "以存款为主要资产的中老年群体、储户",
+          "short_term": "存款利息收入下降",
+          "long_term": "无风险收益中枢下移，需要重新规划长期现金流",
+          "what_to_check": "各银行官网挂牌利率、大额存单发行公告"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-fin-004",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "美联储官员释放「耐心观望」信号，市场降息预期降温",
+      "one_liner": "多位美联储官员表示通胀回落仍需确认，短期内不急于调整利率。",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-11-30 07:10:00",
+      "tags": [
+        "全球市场",
+        "美联储",
+        "降息预期"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Fed officials signal patience on rate cuts as inflation cools",
+      "summary_original": "Several Federal Reserve officials said they are in no rush to adjust policy rates until inflation is confirmed to be cooling sustainably, according to CNBC.",
+      "score": {
+        "credibility": 8.5,
+        "accuracy": 8.2,
+        "authority": 8.0,
+        "impact": 7.0,
+        "total": 66.5,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "单源，未交叉验证"
+        ]
+      },
+      "details": "据 CNBC 公开报道：多位美联储官员表示，在确认通胀持续回落之前，不急于调整政策利率；报道提及市场对明年一季度降息的定价有所降温。本条为英文报道的中文译文，具体表述以英文原文与美联储官方声明为准。",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/",
+          "pub_time": "2026-11-30 07:00:00",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "仅有单家境外媒体报道，未见美联储官方声明原文",
+      "warnings": [
+        "英文原文"
+      ],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "境外利率预期的边际变化，对国内政策的直接约束有限，更多影响跨境资金与汇率情绪。",
+        "by_sector": [
+          {
+            "sector": "汇率",
+            "direction": "分化",
+            "short_term": "美元走强时人民币承压",
+            "long_term": "取决于中美利差与贸易顺差"
+          },
+          {
+            "sector": "出口企业",
+            "direction": "中性",
+            "short_term": "结汇时点选择更敏感",
+            "long_term": "订单需求才是主变量"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "A股投资者",
+            "effect": "外围情绪可能带来短期波动",
+            "action_hint": "建议关注汇率与北向资金，而非单看隔夜美股"
+          },
+          {
+            "group": "有换汇需求的家庭",
+            "effect": "换汇成本随汇率波动",
+            "action_hint": "建议分批操作，避免单点押注"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：决议与官员讲话前后，美元与美债收益率的波动最容易传导到汇率。",
+          "long_term": "长期：中美利差决定跨境资金的方向，但国内政策仍以内部目标为主。"
+        },
+        "layers": {
+          "surface": "表层：官员讲话、降息概率、美元指数。",
+          "deep": "深层：这条信息本身对国内政策没有约束力，它的价值在于提示外部流动性环境的变化，以及由此带来的汇率与跨境资金波动。"
+        },
+        "people_impact": {
+          "affected": "有换汇需求的家庭、出口企业",
+          "short_term": "汇率波动加大，换汇成本变化",
+          "long_term": "外部利率环境仍是影响跨境资金的重要变量",
+          "what_to_check": "美联储官方声明原文、人民币中间价"
+        },
+        "confidence": "medium",
+        "evidence_gap": "仅有单家境外媒体报道，未见美联储官方声明原文",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-fin-005",
+      "date": "2026-11-30"
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}

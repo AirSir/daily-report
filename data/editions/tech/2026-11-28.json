@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 2,
+    "avg_score": 80.5,
+    "top_category": "数据与网安",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "国家网信办公布第二批深度合成服务算法备案清单",
+      "one_liner": "新增一批深度合成算法备案，涉及图像、语音与文本生成。",
+      "category": "数据与网安",
+      "category_color": "#0891b2",
+      "pub_time": "2026-11-28 16:00:00",
+      "tags": [
+        "数据与网安",
+        "算法备案",
+        "深度合成"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": true,
+      "policy_hits": [
+        "数据与网安"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.5,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 8.2,
+        "total": 90.0,
+        "reasons": [
+          "2 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家互联网信息办公室等 2 家来源公开报道：网信办公布第二批深度合成服务算法备案清单，新增算法涉及图像生成、语音合成与文本生成等场景。备案信息包含算法名称、应用产品与主体单位。具体清单以官方公布为准。",
+      "sources": [
+        {
+          "name": "国家互联网信息办公室",
+          "url": "https://www.cac.gov.cn/",
+          "pub_time": "2026-11-28 15:50:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/",
+          "pub_time": "2026-11-28 16:10:00",
+          "authority": 7.0,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "备案清单是「谁在做、做什么」的公开台账，也是判断行业格局的一份索引。",
+        "by_sector": [
+          {
+            "sector": "AI 应用",
+            "direction": "中性",
+            "short_term": "合规门槛明确，持牌者受益",
+            "long_term": "未备案产品面临下架风险"
+          },
+          {
+            "sector": "内容平台",
+            "direction": "中性",
+            "short_term": "需核验合作方备案情况",
+            "long_term": "合规成本上升"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "普通用户",
+            "effect": "使用的 AI 产品更可追溯",
+            "action_hint": "建议核对产品是否公示备案号"
+          },
+          {
+            "group": "开发者",
+            "effect": "上架前需完成备案",
+            "action_hint": "建议核对备案材料与周期"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：清单公布后，未备案产品面临整改压力。",
+          "long_term": "长期：算法备案成为 AI 服务的常规准入条件。"
+        },
+        "layers": {
+          "surface": "表层：第二批、备案清单、算法名称。",
+          "deep": "深层：备案制的实际效果取决于「动态核查」。清单是一次性快照，真正的约束力来自后续的抽查与处罚。"
+        },
+        "people_impact": {
+          "affected": "AI 产品用户、开发者",
+          "short_term": "未备案产品可能下架整改",
+          "long_term": "算法备案成为行业常规",
+          "what_to_check": "网信办备案清单、产品页公示的备案号"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261128-tech-001",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "某开源模型登顶权威榜单引热议，中文能力成讨论焦点",
+      "one_liner": "某开源模型在第三方榜单排名上升，中文理解与推理能力引发讨论。",
+      "category": "热点观察",
+      "category_color": "#ea580c",
+      "pub_time": "2026-11-28 22:10:00",
+      "tags": [
+        "热点观察",
+        "开源模型",
+        "榜单"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": true,
+      "heat_score": 7,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 6.8,
+        "accuracy": 7.0,
+        "authority": 6.6,
+        "impact": 7.0,
+        "total": 71.0,
+        "reasons": [
+          "2 个独立信源相互印证",
+          "高热但非政策新闻，按热度加成收录（受配额限制）"
+        ]
+      },
+      "details": "据36氪等 2 家来源公开报道：某开源模型在第三方评测榜单排名上升，中文理解与推理能力成为开发者讨论焦点。报道提及，榜单成绩与实际体验可能存在差异，不同评测集结论并不一致。本条为行业动态，不代表官方评价。",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://36kr.com/",
+          "pub_time": "2026-11-28 21:50:00",
+          "authority": 7.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "cnBeta",
+          "url": "https://www.cnbeta.com.tw/",
+          "pub_time": "2026-11-28 22:20:00",
+          "authority": 6.8,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "榜单评测方法与样本未公开，结论存在争议",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "榜单是「可比性」的妥协产物，真正的判断标准是你的业务场景跑得通不通。",
+        "by_sector": [
+          {
+            "sector": "AI 应用",
+            "direction": "中性",
+            "short_term": "可选模型增多",
+            "long_term": "取决于推理成本与稳定性"
+          },
+          {
+            "sector": "云服务",
+            "direction": "中性",
+            "short_term": "开源模型带来托管需求",
+            "long_term": "价格竞争加剧"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "开发者",
+            "effect": "多了一个可试用的开源选项",
+            "action_hint": "建议在自己的数据集上做小规模评测"
+          },
+          {
+            "group": "企业技术负责人",
+            "effect": "选型空间扩大",
+            "action_hint": "建议核对许可协议与商用限制"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：榜单热度带来试用潮。",
+          "long_term": "长期：开源与闭源的差距在缩小，模型本身会越来越像商品。"
+        },
+        "layers": {
+          "surface": "表层：榜单排名、开源、中文能力。",
+          "deep": "深层：模型能力趋于同质化后，竞争会转向数据、场景与工程化能力。榜单排名能带来关注，但带不来护城河。"
+        },
+        "people_impact": {
+          "affected": "开发者、企业技术负责人",
+          "short_term": "试用与评测增多",
+          "long_term": "模型商品化，竞争转向场景与工程能力",
+          "what_to_check": "第三方评测方法与数据集、模型许可协议"
+        },
+        "confidence": "low",
+        "evidence_gap": "榜单评测方法与样本未公开，结论存在争议",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261128-tech-002",
+      "date": "2026-11-28"
+    }
+  ],
+  "edition": {
+    "id": "tech",
+    "name": "科技",
+    "icon": "◈",
+    "color": "#4f46e5",
+    "tagline": "产业政策与科技监管",
+    "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。"
+  }
+}

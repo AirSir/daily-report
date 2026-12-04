@@ -1,0 +1,275 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 2,
+    "avg_score": 92.8,
+    "top_category": "中央政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "国务院办公厅印发《关于优化政务服务提升行政效能的意见》",
+      "one_liner": "提出「高效办成一件事」清单化管理，压减重复材料与办理时限。",
+      "category": "中央政策",
+      "category_color": "#be185d",
+      "pub_time": "2026-11-29 10:05:00",
+      "tags": [
+        "中央政策",
+        "政务服务",
+        "高效办成一件事"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "中央政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.8,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 9.0,
+        "total": 93.8,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国政府网等 3 家来源公开报道：国务院办公厅印发《关于优化政务服务提升行政效能的意见》，提出以「高效办成一件事」为抓手，压减重复材料、压缩办理时限，并要求各地区公布事项清单与办理标准。新华社报道提及，意见强调数据共享与跨部门协同。",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/",
+          "pub_time": "2026-11-29 09:55:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/",
+          "pub_time": "2026-11-29 10:00:00",
+          "authority": 9.8,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民网",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-29 10:20:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "「高效办成一件事」的关键不是减少材料，而是打破部门间的数据壁垒。",
+        "by_sector": [
+          {
+            "sector": "政务服务外包",
+            "direction": "利好",
+            "short_term": "系统改造与运维需求上升",
+            "long_term": "取决于地方财政"
+          },
+          {
+            "sector": "数据共享服务",
+            "direction": "利好",
+            "short_term": "跨部门数据接口需求增加",
+            "long_term": "安全合规是前提"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "办事群众",
+            "effect": "重复提交材料的情况应减少",
+            "action_hint": "建议核对本地政务服务平台的事项清单"
+          },
+          {
+            "group": "企业办事人员",
+            "effect": "开办、变更等事项时限压缩",
+            "action_hint": "建议关注本地「一件事」套餐"
+          },
+          {
+            "group": "基层窗口人员",
+            "effect": "流程简化但考核更细",
+            "action_hint": "建议核对新的事项标准与操作手册"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：各地会在一个季度内公布事项清单。",
+          "long_term": "长期：政务服务从「部门视角」转向「用户视角」，是治理方式的变化。"
+        },
+        "layers": {
+          "surface": "表层：意见、一件事、压减材料。",
+          "deep": "深层：过去办事难，难在不同部门各有一套材料要求。「一件事」本质是让数据跑代替群众跑，考验的是部门之间愿不愿意共享。"
+        },
+        "people_impact": {
+          "affected": "办事群众、企业办事人员、基层窗口人员",
+          "short_term": "部分事项材料与时限压缩",
+          "long_term": "政务服务标准化，跨省通办范围扩大",
+          "what_to_check": "国办意见原文、本地政务服务平台事项清单"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-pol-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "国家发改委就进一步完善居民阶梯电价制度征求意见",
+      "one_liner": "拟优化阶梯电量分档与季节性调整机制，保持居民基本用电价格稳定。",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-11-29 14:30:00",
+      "tags": [
+        "部委发布",
+        "阶梯电价",
+        "发改委",
+        "征求意见"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "部委发布"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 8.8,
+        "total": 91.8,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家发展改革委等 3 家来源公开报道：发改委就进一步完善居民阶梯电价制度公开征求意见，拟优化阶梯电量分档标准，并研究建立季节性调整机制，同时明确居民基本用电价格保持稳定。意见反馈期为一个月，具体方案以正式文件为准。",
+      "sources": [
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/",
+          "pub_time": "2026-11-29 14:20:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "中国经济网",
+          "url": "http://www.ce.cn/",
+          "pub_time": "2026-11-29 14:40:00",
+          "authority": 8.8,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-29 15:00:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "征求意见稿未给出具体分档数值，影响程度待定",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "第一档电量是居民最敏感的变量，只要它不动，多数家庭的账单不会变。",
+        "by_sector": [
+          {
+            "sector": "电力",
+            "direction": "中性",
+            "short_term": "分档调整影响售电结构",
+            "long_term": "居民电价总体稳定"
+          },
+          {
+            "sector": "家电",
+            "direction": "中性",
+            "short_term": "高耗能家电使用成本可能微调",
+            "long_term": "影响有限"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "多人口家庭",
+            "effect": "分档标准可能更贴近实际用电",
+            "action_hint": "建议核对本地多人口家庭的电量基数申请"
+          },
+          {
+            "group": "夏季高用电家庭",
+            "effect": "季节性机制可能缓解夏季电费跳档",
+            "action_hint": "建议核对本地季节性电价政策"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：征求意见期内，讨论集中在第一档电量是否提高。",
+          "long_term": "长期：阶梯电价会与新能源消纳、分时电价结合，居民用电成本结构更复杂。"
+        },
+        "layers": {
+          "surface": "表层：阶梯电价、分档、季节性调整。",
+          "deep": "深层：阶梯电价的本质是「基本用电保供 + 超额用电反映成本」。调整分档，实际上是在重新划定「基本生活用电」的边界。"
+        },
+        "people_impact": {
+          "affected": "多人口家庭、夏季高用电家庭",
+          "short_term": "分档与季节机制讨论中，账单暂不变",
+          "long_term": "居民电价结构更精细，节能激励更强",
+          "what_to_check": "发改委征求意见稿、本地阶梯电价分档标准"
+        },
+        "confidence": "medium",
+        "evidence_gap": "征求意见稿未给出具体分档数值，影响程度待定",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-pol-002",
+      "date": "2026-11-29"
+    }
+  ],
+  "edition": {
+    "id": "politics",
+    "name": "时政",
+    "icon": "§",
+    "color": "#be185d",
+    "tagline": "官方政策发布与部署",
+    "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。"
+  }
+}

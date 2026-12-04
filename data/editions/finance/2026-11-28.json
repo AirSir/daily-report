@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 2,
+    "avg_score": 89.5,
+    "top_category": "宏观政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "央行三季度货币政策执行报告：保持流动性合理充裕",
+      "one_liner": "报告强调支持性货币政策立场，提出推动社会综合融资成本稳中有降。",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-11-28 18:00:00",
+      "tags": [
+        "宏观政策",
+        "货币政策",
+        "执行报告"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.8,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 9.0,
+        "total": 93.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国人民银行等 3 家来源公开报道：央行发布三季度货币政策执行报告，强调保持流动性合理充裕，推动社会综合融资成本稳中有降，并提出防范资金空转、盘活存量信贷。财联社报道提及，报告专栏讨论了利率传导效率。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/",
+          "pub_time": "2026-11-28 17:40:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-28 18:05:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-28 18:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "「盘活存量」是这次报告最值得注意的表述，意味着信贷扩张从增量转向结构调整。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "存量盘活要求提高资产周转",
+            "long_term": "息差压力延续"
+          },
+          {
+            "sector": "实体经济",
+            "direction": "利好",
+            "short_term": "综合融资成本稳中有降",
+            "long_term": "取决于传导效率"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "贷款企业",
+            "effect": "融资成本有望继续下降",
+            "action_hint": "建议核对续贷与利率重定价安排"
+          },
+          {
+            "group": "储户",
+            "effect": "存款利率仍有下行压力",
+            "action_hint": "建议核对长期存款与替代产品"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：报告定调后，市场对后续降准降息仍有预期。",
+          "long_term": "长期：货币政策从总量宽松转向结构优化，信贷增速中枢下移。"
+        },
+        "layers": {
+          "surface": "表层：报告、合理充裕、稳中有降。",
+          "deep": "深层：报告提「盘活存量」，说明新增信贷的边际效果在下降。未来的政策重心不是放更多水，而是让已有的钱转得更快。"
+        },
+        "people_impact": {
+          "affected": "贷款企业、储户",
+          "short_term": "融资成本稳中有降",
+          "long_term": "信贷增速中枢下移，结构优化为主",
+          "what_to_check": "央行报告全文与专栏、LPR 报价"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261128-fin-001",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "证监会同意 2 家企业科创板 IPO 注册",
+      "one_liner": "两家硬科技企业获准注册，拟募集资金投向研发与产能建设。",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-11-28 19:20:00",
+      "tags": [
+        "金融监管",
+        "科创板",
+        "IPO",
+        "注册制"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "金融监管"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.4,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 7.6,
+        "total": 86.0,
+        "reasons": [
+          "2 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国证监会等 2 家来源公开报道：证监会同意 2 家企业科创板首次公开发行股票注册，两家企业均属硬科技领域，募集资金拟投向研发与产能建设。具体发行安排以企业公告为准。",
+      "sources": [
+        {
+          "name": "中国证监会",
+          "url": "https://www.csrc.gov.cn/",
+          "pub_time": "2026-11-28 19:10:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/",
+          "pub_time": "2026-11-28 19:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "IPO 节奏是资本市场功能的温度计，注册通过说明发行窗口仍然开着。",
+        "by_sector": [
+          {
+            "sector": "券商",
+            "direction": "利好",
+            "short_term": "投行项目储备释放",
+            "long_term": "取决于发行节奏"
+          },
+          {
+            "sector": "硬科技板块",
+            "direction": "中性",
+            "short_term": "供给增加可能分流资金",
+            "long_term": "优质标的提升板块关注度"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "打新投资者",
+            "effect": "新股供给增加",
+            "action_hint": "建议核对发行价与询价规则"
+          },
+          {
+            "group": "行业从业者",
+            "effect": "同行业公司获得融资",
+            "action_hint": "建议关注招股书披露的研发方向"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：注册生效后进入发行流程。",
+          "long_term": "长期：科创板对硬科技的融资支持持续，但估值分化会加剧。"
+        },
+        "layers": {
+          "surface": "表层：2 家、科创板、注册生效。",
+          "deep": "深层：注册制的意义在于「可预期」——企业知道满足什么条件就能上市。节奏可以调节，但规则稳定才是我市场化的核心。"
+        },
+        "people_impact": {
+          "affected": "打新投资者、硬科技从业者",
+          "short_term": "新股发行安排公布",
+          "long_term": "硬科技融资渠道更通畅",
+          "what_to_check": "证监会注册公告、企业招股说明书"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261128-fin-002",
+      "date": "2026-11-28"
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}

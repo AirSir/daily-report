@@ -1,0 +1,507 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 4,
+    "avg_score": 86.4,
+    "top_category": "宏观政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "央行开展 3000 亿元 7 天期逆回购，当日净投放 1200 亿元",
+      "one_liner": "临近月末资金面偏紧，公开市场操作加量对冲。",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-11-29 09:15:00",
+      "tags": [
+        "宏观政策",
+        "逆回购",
+        "流动性"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.4,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 8.4,
+        "total": 89.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国人民银行等 3 家来源公开报道：央行以利率招标方式开展 3000 亿元 7 天期逆回购操作，当日有 1800 亿元逆回购到期，净投放 1200 亿元。财联社快讯指出，月末财政支出与缴税因素叠加，资金面短期偏紧。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/",
+          "pub_time": "2026-11-29 09:10:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-29 09:16:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        },
+        {
+          "name": "华尔街见闻",
+          "url": "https://wallstcn.com/",
+          "pub_time": "2026-11-29 09:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "缺少当日 DR007 收盘数据，无法判断偏离程度",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "月末净投放属于常规操作，重点是资金利率是否回到政策利率附近。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "短期资金压力缓解",
+            "long_term": "跨月后自然回落"
+          },
+          {
+            "sector": "债券市场",
+            "direction": "利好",
+            "short_term": "资金面转松支撑短端",
+            "long_term": "长端仍看基本面"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "货币基金持有人",
+            "effect": "收益率短期波动",
+            "action_hint": "建议不必因单日波动调整"
+          },
+          {
+            "group": "贷款企业",
+            "effect": "月末放款节奏可能更顺",
+            "action_hint": "建议与主办行确认放款时点"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：跨月前后资金利率波动最大，过后通常回归。",
+          "long_term": "长期：逆回购是日常工具，不构成趋势信号。"
+        },
+        "layers": {
+          "surface": "表层：3000 亿元、净投放 1200 亿元。",
+          "deep": "深层：要看的是 DR007 与政策利率的偏离度，而不是单次操作规模。偏离收窄说明流动性管理有效，持续偏离才说明有结构性缺口。"
+        },
+        "people_impact": {
+          "affected": "短期理财持有人、需要月末放款的企业",
+          "short_term": "资金面偏紧缓解",
+          "long_term": "对个人影响有限，主要是机构层面",
+          "what_to_check": "央行公开市场业务公告、银行间资金利率"
+        },
+        "confidence": "medium",
+        "evidence_gap": "缺少当日 DR007 收盘数据，无法判断偏离程度",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "金融监管总局发布《商业银行代理销售业务管理办法》",
+      "one_liner": "规范银行代销理财、保险、基金的行为，强化适当性管理。",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-11-29 17:00:00",
+      "tags": [
+        "金融监管",
+        "代销",
+        "适当性管理"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "金融监管"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.7,
+        "accuracy": 9.3,
+        "authority": 10.0,
+        "impact": 8.6,
+        "total": 91.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家金融监督管理总局等 3 家来源公开报道：金融监管总局发布《商业银行代理销售业务管理办法》，对代销产品的准入、销售适当性、信息披露与投诉处理提出要求，明确不得将代销产品与存款混淆宣传。证券时报报道提及，办法设置过渡期。",
+      "sources": [
+        {
+          "name": "国家金融监督管理总局",
+          "url": "https://www.nfra.gov.cn/",
+          "pub_time": "2026-11-29 16:50:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/",
+          "pub_time": "2026-11-29 17:10:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/",
+          "pub_time": "2026-11-29 17:25:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "「存款变理财」的销售误导有了明确罚则，对老年客户保护意义最大。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "代销合规成本上升",
+            "long_term": "中间业务收入结构可能调整"
+          },
+          {
+            "sector": "保险与基金",
+            "direction": "中性",
+            "short_term": "渠道准入更规范",
+            "long_term": "取决于产品适配与培训"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "老年储户",
+            "effect": "被误导购买高风险产品的概率下降",
+            "action_hint": "建议办理时确认产品类型与风险等级"
+          },
+          {
+            "group": "理财购买者",
+            "effect": "信息披露更充分",
+            "action_hint": "建议保留销售过程录音与风险测评记录"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：过渡期内银行需完成系统与话术改造。",
+          "long_term": "长期：代销从「卖产品」转向「做适当性」，销售导向的考核会被削弱。"
+        },
+        "layers": {
+          "surface": "表层：办法、过渡期、不得混淆宣传。",
+          "deep": "深层：问题的根源是考核机制——网点背着中间业务收入指标，就有动机把理财说成存款。办法堵住话术，但要真正改变行为，还得改考核。"
+        },
+        "people_impact": {
+          "affected": "老年储户、理财购买者",
+          "short_term": "销售话术与风险提示更规范",
+          "long_term": "代销行为更透明，误导销售减少",
+          "what_to_check": "办法全文、产品说明书与风险测评结果"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-002",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "10 月社融增量 1.8 万亿元，M2 同比增长 7.6%",
+      "one_liner": "社融与信贷数据公布，政府债券贡献较大，企业中长期贷款仍偏弱。",
+      "category": "宏观数据",
+      "category_color": "#0e7490",
+      "pub_time": "2026-11-29 16:20:00",
+      "tags": [
+        "宏观数据",
+        "社融",
+        "M2",
+        "信贷"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观数据"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 8.8,
+        "total": 91.5,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国人民银行等 3 家来源公开报道：10 月社会融资规模增量为 1.8 万亿元，广义货币（M2）同比增长 7.6%。财联社报道指出，政府债券净融资是主要支撑；第一财经报道提及，企业中长期贷款同比少增，居民中长期贷款有所回暖。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/",
+          "pub_time": "2026-11-29 16:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-29 16:05:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-29 16:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "总量不差、结构偏弱：政府加杠杆撑住了社融，企业自发融资需求仍未恢复。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "对公投放压力仍大",
+            "long_term": "零售与按揭相对改善"
+          },
+          {
+            "sector": "基建",
+            "direction": "利好",
+            "short_term": "政府债券资金到位",
+            "long_term": "项目收益率约束仍在"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "购房者",
+            "effect": "居民中长期贷款回暖，说明按揭需求边际改善",
+            "action_hint": "建议核对本地房贷利率与放款周期"
+          },
+          {
+            "group": "中小企业主",
+            "effect": "企业中长期贷款偏弱，融资仍偏紧",
+            "action_hint": "建议关注普惠小微政策与续贷安排"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：数据公布后，市场对后续降准的预期升温。",
+          "long_term": "长期：社融结构决定经济复苏的质量，政府加杠杆的可持续性有限。"
+        },
+        "layers": {
+          "surface": "表层：1.8 万亿元、7.6%、同比多增少增。",
+          "deep": "深层：社融是「谁在借钱」的账本。政府借、企业不借，说明利率不是主要约束，预期和订单才是。这也解释了为什么货币宽松的效果总是不如预期。"
+        },
+        "people_impact": {
+          "affected": "购房者、中小企业主",
+          "short_term": "按揭投放边际改善",
+          "long_term": "企业融资需求恢复是经济回暖的关键信号",
+          "what_to_check": "央行社融数据原文、信贷收支表结构"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-003",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "离岸人民币兑美元升破 7.05，创近半年新高",
+      "one_liner": "美元走弱叠加结汇需求，人民币汇率阶段性走强。",
+      "category": "汇率与债市",
+      "category_color": "#0891b2",
+      "pub_time": "2026-11-29 21:30:00",
+      "tags": [
+        "汇率与债市",
+        "人民币",
+        "离岸",
+        "7.05"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.6,
+        "accuracy": 8.4,
+        "authority": 8.2,
+        "impact": 7.4,
+        "total": 74.0,
+        "reasons": [
+          "2 个独立信源相互印证"
+        ]
+      },
+      "details": "据华尔街见闻等 2 家来源公开报道：离岸人民币兑美元汇率升破 7.05，为近半年新高。报道提及，美元指数走弱与年末结汇需求是主要推动因素。汇率波动受多重因素影响，具体报价以银行间市场为准。",
+      "sources": [
+        {
+          "name": "华尔街见闻",
+          "url": "https://wallstcn.com/",
+          "pub_time": "2026-11-29 21:20:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-29 21:35:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "缺少结汇与跨境资金流动数据，驱动因素判断待验证",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "汇率短期走强更多是美元回落与结汇的季节性因素，不宜外推为趋势。",
+        "by_sector": [
+          {
+            "sector": "出口企业",
+            "direction": "利空",
+            "short_term": "结汇价格改善但报价竞争力下降",
+            "long_term": "取决于订单币种结构"
+          },
+          {
+            "sector": "进口企业",
+            "direction": "利好",
+            "short_term": "采购成本下降",
+            "long_term": "取决于美元计价比例"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "有换汇需求的家庭",
+            "effect": "换汇成本下降",
+            "action_hint": "建议分批操作，避免追涨杀跌"
+          },
+          {
+            "group": "出口企业主",
+            "effect": "结汇窗口改善",
+            "action_hint": "建议核对远期结汇与订单币种"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：年末结汇需求集中，汇率易升难跌。",
+          "long_term": "长期：汇率由中美利差与贸易顺差共同决定，单月波动不代表趋势。"
+        },
+        "layers": {
+          "surface": "表层：7.05、半年新高。",
+          "deep": "深层：年末结汇是季节性因素，真正决定中期方向的是中美利差与出口结汇意愿。企业如果持续选择持汇，汇率走强就难以延续。"
+        },
+        "people_impact": {
+          "affected": "有换汇需求的家庭、出口与进口企业",
+          "short_term": "换汇成本下降，出口报价竞争力略降",
+          "long_term": "汇率双向波动成为常态，企业需做套保",
+          "what_to_check": "人民币中间价、银行远期结汇报价"
+        },
+        "confidence": "medium",
+        "evidence_gap": "缺少结汇与跨境资金流动数据，驱动因素判断待验证",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-004",
+      "date": "2026-11-29"
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="每日情报 · 财经 / 科技 / 时政 / 民生 四版本，境内政策优先，多源交叉、四维评选、AI 结构化解读">
+  <title>每日情报 · 财经 / 科技 / 时政 / 民生</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+
+<!-- ==========================================================================
+     顶部栏：品牌 / 全局搜索 / 日期切换 / 主题切换
+     下面是版本导航条（全部 / 财经 / 科技 / 时政 / 民生），手机端可横向滑动
+     ========================================================================== -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#" id="brandHome" aria-label="回到今日">
+      <span class="brand-mark">情</span>
+      <span class="brand-text">
+        <strong>每日情报</strong>
+        <small>境内政策优先 · 四维评选 · AI 解读</small>
+      </span>
+    </a>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false"
+             placeholder="搜索标题、要点、详情、来源、标签…" aria-label="搜索情报">
+      <kbd class="search-kbd">/</kbd>
+      <button class="search-clear" id="searchClear" hidden aria-label="清空搜索">✕</button>
+    </div>
+
+    <div class="topbar-actions">
+      <div class="date-nav" role="group" aria-label="日期切换">
+        <button id="prevDay" class="icon-btn" aria-label="前一天">‹</button>
+        <select id="dateSelect" aria-label="选择日期"></select>
+        <button id="nextDay" class="icon-btn" aria-label="后一天">›</button>
+      </div>
+      <button id="themeToggle" class="theme-btn" aria-label="切换深浅色" title="切换深浅色">
+        <span class="theme-icon">◐</span><span class="theme-label">暗色</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 版本导航：由 app.js 根据 index.editions 渲染，不在 HTML 里写死 -->
+  <nav class="edition-nav" id="editionNav" aria-label="版本切换"></nav>
+</header>
+
+<!-- ==========================================================================
+     主体：左侧栏（桌面） + 内容区
+     ========================================================================== -->
+<div class="workspace">
+
+  <aside class="sidebar">
+    <section class="side-card overview-card">
+      <div class="side-card-title">今日概览</div>
+      <div id="overview" class="overview"></div>
+    </section>
+
+    <!-- 版本分布：一眼看出今天哪一版有硬料 -->
+    <section class="side-card">
+      <div class="side-card-title">四版本分布</div>
+      <div id="editionStats" class="edition-stats"></div>
+    </section>
+
+    <section class="side-card">
+      <div class="side-card-title" id="catNavTitle">分类导航</div>
+      <nav id="catNav" class="cat-nav" aria-label="分类筛选"></nav>
+    </section>
+
+    <section class="side-card legend-card">
+      <div class="side-card-title">标记与评分</div>
+      <ul class="legend-list">
+        <li><span class="legend-dot" style="background:#1d4ed8"></span>可信度<small>多源交叉、是否一手出处</small></li>
+        <li><span class="legend-dot" style="background:#0e7490"></span>准确度<small>数字机构时间是否明确</small></li>
+        <li><span class="legend-dot" style="background:#7c3aed"></span>权威性<small>来源本身的权威等级</small></li>
+        <li><span class="legend-dot" style="background:#b45309"></span>影响大小<small>波及面与政策级别</small></li>
+      </ul>
+      <ul class="legend-list legend-marks">
+        <li><span class="mark-demo policy">政策</span><small>境内官方发布，评分加权</small></li>
+        <li><span class="mark-demo heat">热点</span><small>高热非政策，受配额限制</small></li>
+        <li><span class="mark-demo trans">已译</span><small>英文原文已翻成中文</small></li>
+      </ul>
+      <p class="legend-note">综合分 = 四维加权 + 多源加成 − 惩罚 + 政策加权 − 英文降权</p>
+    </section>
+  </aside>
+
+  <main class="main">
+    <!-- 演示数据提示：真实运行时由脚本生成的数据 is_demo=false，此条自动隐藏 -->
+    <div id="demoBanner" class="demo-banner" hidden>
+      <strong>演示数据</strong>
+      <span>当前展示的是用于预览版式与交互的示例情报，并非真实新闻。运行每日任务后会自动替换为真实采集数据。</span>
+    </div>
+
+    <div class="page-head">
+      <div>
+        <div class="eyebrow" id="dateEyebrow">DAILY POLICY BRIEF</div>
+        <h1 id="pageTitle">今日情报</h1>
+        <p class="page-sub" id="pageSub">正在载入数据…</p>
+      </div>
+      <div class="head-actions">
+        <button id="shareDayBtn" class="ghost-btn" type="button" title="分享当前日报">分享日报</button>
+        <div class="head-stat" id="headStat"></div>
+      </div>
+    </div>
+
+    <!-- 概览条：手机端替代左侧栏 -->
+    <div class="stat-strip" id="statStrip"></div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="分类筛选"></div>
+      <div class="toolbar-right">
+        <label class="sort-label">
+          <span>排序</span>
+          <select id="sortSelect" aria-label="排序方式">
+            <option value="score">综合分</option>
+            <option value="time">最新发布</option>
+            <option value="impact">影响大小</option>
+            <option value="credibility">可信度</option>
+          </select>
+        </label>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+    </div>
+
+    <div id="list" class="list" aria-live="polite"></div>
+
+    <div id="empty" class="empty" hidden>
+      <div class="empty-icon">⌕</div>
+      <h3>没有找到匹配的情报</h3>
+      <p>试试更换关键词、切换版本、清空分类筛选，或切换到其他日期。</p>
+      <button id="resetBtn" class="btn-primary">重置筛选</button>
+    </div>
+
+    <footer class="footer">
+      <p id="footerDisclaimer">本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。</p>
+      <p class="footer-meta">数据源以每条情报内的「溯源列表」为准 · 点击标题查看详情整合与 AI 解读</p>
+    </footer>
+  </main>
+</div>
+
+<!-- ==========================================================================
+     详情面板：桌面从右侧滑入，手机为全屏底部抽屉
+     支持 #edition=xxx&id=yyy 深链 —— 推送消息点标题即可直达该条
+     ========================================================================== -->
+<div class="detail-overlay" id="detailOverlay" hidden>
+  <div class="detail-mask" data-close="1"></div>
+  <section class="detail-panel" role="dialog" aria-modal="true" aria-label="情报详情">
+    <header class="detail-topbar">
+      <span class="detail-cat" id="detailCat"></span>
+      <div class="detail-actions">
+        <button id="shareBtn" class="ghost-btn" type="button" title="分享本条情报">分享</button>
+        <button id="copyLinkBtn" class="ghost-btn" title="复制本条深链">复制链接</button>
+        <button class="close-btn" data-close="1" aria-label="关闭详情">✕</button>
+      </div>
+    </header>
+    <div class="detail-scroll" id="detailBody"></div>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<!-- 数据以 JS 包装文件加载，保证 file:// 双击打开也能显示（fetch 会被浏览器拦截） -->
+<script src="data/index.js"></script>
+<script src="assets/app.js?v=20261204b"></script>
+</body>
+</html>

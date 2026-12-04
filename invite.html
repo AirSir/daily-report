@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta name="description" content="邀请好友一起看每日情报，解锁专属权益">
+  <title>邀请好友 · 每日情报</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --gold: #f59e0b;
+      --text: #0f172a;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --card: #ffffff;
+      --bg: #f1f5f9;
+      --radius: 18px;
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.5;
+    }
+    button { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+
+    .app {
+      max-width: 480px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background: var(--bg);
+      overflow: hidden;
+      position: relative;
+      padding-bottom: calc(94px + env(safe-area-inset-bottom));
+    }
+
+    .hero {
+      position: relative;
+      padding: 22px 20px 64px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 85% 8%, rgba(250, 204, 21, .28), transparent 28%),
+        linear-gradient(145deg, #1e40af 0%, #2563eb 52%, #38bdf8 100%);
+      overflow: hidden;
+    }
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, .18);
+      pointer-events: none;
+    }
+    .hero::before { width: 220px; height: 220px; right: -90px; top: 20px; }
+    .hero::after { width: 150px; height: 150px; right: 8px; top: 88px; }
+
+    .hero-top {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+    .brand-mark {
+      width: 27px;
+      height: 27px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .2);
+      font-size: 14px;
+    }
+    .hero-tag {
+      padding: 4px 10px;
+      border: 1px solid rgba(255, 255, 255, .35);
+      border-radius: 99px;
+      background: rgba(255, 255, 255, .12);
+    }
+
+    .hero-main { position: relative; z-index: 1; padding-top: 26px; }
+    .hero h1 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.25;
+      letter-spacing: -.02em;
+    }
+    .hero p {
+      margin: 10px 0 0;
+      max-width: 310px;
+      color: rgba(255, 255, 255, .82);
+      font-size: 14px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .hero-stat strong {
+      display: block;
+      font-size: 21px;
+      line-height: 1.2;
+    }
+    .hero-stat span { font-size: 12px; color: rgba(255, 255, 255, .72); }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      margin-top: -44px;
+      padding: 0 14px 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(226, 232, 240, .9);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .progress-card { padding: 18px; }
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+    .progress-head h2 { margin: 0; font-size: 16px; }
+    .progress-head p { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+    .progress-count { color: var(--primary); font-size: 13px; font-weight: 700; white-space: nowrap; }
+    .progress-count strong { font-size: 26px; }
+    .progress-track {
+      height: 9px;
+      margin-top: 16px;
+      border-radius: 99px;
+      background: #e8eef7;
+      overflow: hidden;
+    }
+    .progress-fill {
+      width: 40%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--primary), #60a5fa);
+    }
+    .reward-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .reward {
+      padding: 10px 8px;
+      border-radius: 12px;
+      background: #f8fafc;
+      text-align: center;
+      border: 1px solid transparent;
+    }
+    .reward.done { background: #eff6ff; border-color: #bfdbfe; }
+    .reward.current { background: #fffbeb; border-color: #fcd34d; }
+    .reward b { display: block; font-size: 12px; }
+    .reward span { display: block; margin-top: 3px; font-size: 11px; color: var(--muted); }
+
+    .section { margin-top: 14px; padding: 18px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .section-head h2 { margin: 0; font-size: 16px; }
+    .section-head span { font-size: 12px; color: var(--muted); }
+
+    .code-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px;
+      border: 1px dashed #93c5fd;
+      border-radius: 14px;
+      background: #f8fbff;
+    }
+    .code-label { font-size: 11px; color: var(--muted); }
+    .code-value { margin-top: 2px; font-size: 20px; font-weight: 800; letter-spacing: .08em; color: var(--primary-dark); }
+    .mini-btn {
+      flex: none;
+      padding: 8px 14px;
+      border: 0;
+      border-radius: 10px;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .link-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .link-text {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      padding: 11px 12px;
+      border-radius: 10px;
+      background: #f1f5f9;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+    .action-btn {
+      min-height: 46px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .action-btn.primary {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: #fff;
+    }
+    .action-btn:active { transform: scale(.985); }
+
+    .steps { display: grid; gap: 14px; }
+    .step { display: flex; gap: 12px; align-items: flex-start; }
+    .step-num {
+      flex: none;
+      width: 25px;
+      height: 25px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #eff6ff;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .step div:last-child { padding-top: 2px; }
+    .step b { display: block; font-size: 14px; }
+    .step span { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); }
+
+    .records { display: grid; gap: 12px; }
+    .record { display: flex; align-items: center; gap: 10px; }
+    .avatar {
+      flex: none;
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #bfdbfe, #93c5fd);
+      color: #1e3a8a;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .record-info { flex: 1; min-width: 0; }
+    .record-info b { display: block; font-size: 13px; }
+    .record-info span { font-size: 11px; color: var(--muted); }
+    .record-status { font-size: 12px; font-weight: 700; color: #16a34a; }
+
+    details.rules { margin-top: 14px; padding: 0 18px; }
+    details.rules summary {
+      padding: 16px 0;
+      list-style: none;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    details.rules summary::-webkit-details-marker { display: none; }
+    details.rules summary::after {
+      content: "+";
+      float: right;
+      color: var(--muted);
+    }
+    details.rules[open] summary::after { content: "−"; }
+    .rules-body { padding-bottom: 16px; font-size: 12px; color: var(--muted); }
+    .rules-body p { margin: 8px 0; }
+
+    .invite-tip {
+      display: none;
+      margin: 14px 14px 0;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #ecfdf5;
+      color: #047857;
+      font-size: 12px;
+    }
+    .invite-tip.show { display: block; }
+
+    .bottom-bar {
+      position: fixed;
+      z-index: 20;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(255, 255, 255, .94);
+      border-top: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .bottom-btn {
+      width: 100%;
+      min-height: 50px;
+      border: 0;
+      border-radius: 14px;
+      background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      font-size: 16px;
+      font-weight: 800;
+      box-shadow: 0 8px 18px rgba(37, 99, 235, .25);
+      cursor: pointer;
+    }
+    .bottom-btn:active { transform: scale(.99); }
+
+    .toast {
+      position: fixed;
+      z-index: 50;
+      left: 50%;
+      bottom: calc(100px + env(safe-area-inset-bottom));
+      transform: translate(-50%, 12px);
+      max-width: 80vw;
+      padding: 10px 16px;
+      border-radius: 99px;
+      background: rgba(15, 23, 42, .92);
+      color: #fff;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s, transform .2s;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (min-width: 520px) {
+      body { padding: 20px 0; }
+      .app { min-height: calc(100vh - 40px); border-radius: 24px; box-shadow: 0 20px 50px rgba(15, 23, 42, .12); }
+      .hero { border-radius: 24px 24px 0 0; }
+      .bottom-bar { bottom: 20px; border-radius: 0 0 24px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand"><span class="brand-mark">情</span>每日情报</div>
+        <span class="hero-tag">好友邀请活动</span>
+      </div>
+      <div class="hero-main">
+        <h1>邀请好友<br>一起看懂每一天</h1>
+        <p>把值得看的财经情报分享给朋友，双方都能领取专属权益。</p>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>2</strong><span>已邀请好友</span></div>
+          <div class="hero-stat"><strong>5</strong><span>最高可邀人数</span></div>
+          <div class="hero-stat"><strong>7 天</strong><span>会员权益</span></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="inviteTip" class="invite-tip"></div>
+
+    <div class="content">
+      <section class="card progress-card">
+        <div class="progress-head">
+          <div>
+            <h2>邀请进度</h2>
+            <p>再邀请 1 位，解锁 3 人礼包</p>
+          </div>
+          <div class="progress-count"><strong>2</strong> / 3</div>
+        </div>
+        <div class="progress-track" aria-label="邀请进度 40%">
+          <div class="progress-fill"></div>
+        </div>
+        <div class="reward-list">
+          <div class="reward done"><b>1 人</b><span>单篇解锁券</span></div>
+          <div class="reward current"><b>3 人</b><span>7 天会员</span></div>
+          <div class="reward"><b>5 人</b><span>专属报告</span></div>
+        </div>
+      </section>
+
+      <section class="card section">
+        <div class="section-head">
+          <h2>我的邀请码</h2>
+          <span>好友填写后可绑定关系</span>
+        </div>
+        <div class="code-box">
+          <div>
+            <div class="code-label">INVITE CODE</div>
+            <div id="inviteCode" class="code-value">FIN2026</div>
+          </div>
+          <button id="copyCode" class="mini-btn" type="button">复制</button>
+        </div>
+        <div class="link-row">
+          <div id="inviteLink" class="link-text"></div>
+          <button id="copyLink" class="mini-btn" type="button">复制链接</button>
+        </div>
+        <div class="actions">
+          <button id="shareBtn" class="action-btn primary" type="button">系统分享</button>
+          <button id="copyAll" class="action-btn" type="button">复制邀请文案</button>
+        </div>
+      </section>
+
+      <section class="card section">
+        <div class="section-head"><h2>怎么参与</h2></div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <div><b>分享链接</b><span>把邀请链接或邀请码发给好友</span></div>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <div><b>好友完成注册</b><span>通过你的链接进入并绑定邀请关系</span></div>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <div><b>领取奖励</b><span>达到人数后自动解锁对应权益</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section">
+        <div class="section-head">
+          <h2>最近邀请</h2>
+          <span>示例记录</span>
+        </div>
+        <div class="records">
+          <div class="record">
+            <span class="avatar">林</span>
+            <div class="record-info"><b>林**</b><span>今天 09:24 完成注册</span></div>
+            <span class="record-status">已生效</span>
+          </div>
+          <div class="record">
+            <span class="avatar">陈</span>
+            <div class="record-info"><b>陈**</b><span>昨天 18:06 完成注册</span></div>
+            <span class="record-status">已生效</span>
+          </div>
+        </div>
+      </section>
+
+      <details class="card rules">
+        <summary>活动规则</summary>
+        <div class="rules-body">
+          <p>1. 好友通过邀请链接完成注册后计入邀请人数，同一设备或账号仅计一次。</p>
+          <p>2. 奖励按达成的最高档位发放，不累计叠加；权益到账时间以页面提示为准。</p>
+          <p>3. 当前页面为前端演示版，邀请关系与奖励发放需接入后端接口后生效。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="bottom-bar">
+      <button id="bottomInvite" class="bottom-btn" type="button">立即邀请好友</button>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var code = 'FIN2026';
+      var params = new URLSearchParams(window.location.search);
+      var from = (params.get('code') || '').trim().slice(0, 20);
+      var baseUrl = window.location.href.split('?')[0].split('#')[0];
+      var inviteUrl = baseUrl + '?code=' + encodeURIComponent(code);
+      var shareText = '我每天都在看「每日情报」，财经、科技、民生一条线看懂。点这里注册，我们一起看：' + inviteUrl;
+
+      document.getElementById('inviteCode').textContent = code;
+      document.getElementById('inviteLink').textContent = inviteUrl;
+
+      if (from && from !== code) {
+        var tip = document.getElementById('inviteTip');
+        tip.textContent = '你来自好友 ' + from + ' 的邀请，注册后将自动绑定邀请关系。';
+        tip.classList.add('show');
+      }
+
+      var toastTimer;
+      function showToast(message) {
+        var toast = document.getElementById('toast');
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+      }
+
+      function fallbackCopy(text) {
+        var input = document.createElement('textarea');
+        input.value = text;
+        input.setAttribute('readonly', '');
+        input.style.position = 'fixed';
+        input.style.opacity = '0';
+        document.body.appendChild(input);
+        input.select();
+        input.setSelectionRange(0, input.value.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(input);
+        return ok;
+      }
+
+      async function copy(text, message) {
+        var ok = false;
+        if (navigator.clipboard && window.isSecureContext) {
+          try {
+            await navigator.clipboard.writeText(text);
+            ok = true;
+          } catch (e) { ok = false; }
+        }
+        if (!ok) ok = fallbackCopy(text);
+        showToast(ok ? message : '复制失败，请手动选择文本复制');
+      }
+
+      document.getElementById('copyCode').addEventListener('click', function () {
+        copy(code, '邀请码已复制');
+      });
+      document.getElementById('copyLink').addEventListener('click', function () {
+        copy(inviteUrl, '邀请链接已复制');
+      });
+      document.getElementById('copyAll').addEventListener('click', function () {
+        copy(shareText, '邀请文案已复制');
+      });
+
+      async function share() {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: '每日情报 · 好友邀请', text: '邀请你一起看每日情报', url: inviteUrl });
+            return;
+          } catch (e) {
+            if (e && e.name === 'AbortError') return;
+          }
+        }
+        copy(shareText, '当前浏览器不支持系统分享，已复制邀请文案');
+      }
+
+      document.getElementById('shareBtn').addEventListener('click', share);
+      document.getElementById('bottomInvite').addEventListener('click', share);
+    })();
+  </script>
+</body>
+</html>

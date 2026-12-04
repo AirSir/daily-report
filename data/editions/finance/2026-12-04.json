@@ -1,0 +1,754 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 10:48:52",
+  "is_demo": false,
+  "meta": {
+    "count": 6,
+    "avg_score": 77.0,
+    "top_category": "宏观政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "财政部有关负责人就“1+10”对话会答记者问",
+      "one_liner": "财政部有关负责人就“1+10”对话会答记者问",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-03 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "财政部",
+        "10",
+        "1"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 88.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 35 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部有关负责人就“1+10”对话会答记者问。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://www.mof.gov.cn/202612/t20261203_4005820.htm",
+          "pub_time": "2026-12-03 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-fin-001",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部负责人就 1+10 对话会答记者问，属于对既定财金对话成果的官方口径说明。这类答问通常承载三件事：确认对话达成的共识、解释中方在宏观政策与金融开放上的立场、回应外界对具体措施的疑问。判断价值在于口径措辞的松紧，而不在于单条信息本身。",
+        "by_sector": [
+          {
+            "sector": "跨境金融与外资机构",
+            "direction": "中性",
+            "short_term": "对话机制延续，外资机构在华展业的政策预期保持稳定",
+            "long_term": "若答问涉及市场准入、互认安排等表述，会逐步影响外资金融机构的布局节奏"
+          },
+          {
+            "sector": "宏观政策与债券市场",
+            "direction": "中性",
+            "short_term": "官方对财政政策取向的表述会影响市场对后续发债与支出节奏的预期",
+            "long_term": "对话机制的常态化有助于降低政策沟通的不确定性溢价"
+          },
+          {
+            "sector": "外贸与跨境投资",
+            "direction": "中性",
+            "short_term": "对话成果中涉及经贸便利化的部分会逐步落地",
+            "long_term": "双边财金对话是长期机制，对具体行业的影响需要看后续配套文件"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "外资在华机构与跨境投资者",
+            "effect": "获得官方对政策连续性的表态，减少对监管收紧的猜测",
+            "action_hint": "以财政部官网答问全文为准，区分原则性表述与具体承诺"
+          },
+          {
+            "group": "出口企业与跨境经营主体",
+            "effect": "对话涉及经贸议题时，可能带来结算与投资便利的边际改善",
+            "action_hint": "跟踪后续配套细则，不要以答问中的原则表述作为经营决策唯一依据"
+          },
+          {
+            "group": "普通投资者",
+            "effect": "宏观政策口径的稳定性有助于降低市场对政策突变的担忧",
+            "action_hint": "关注官方全文，避免只看标题或二手解读"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "答问本身是沟通动作，短期影响主要在预期层面",
+          "long_term": "对话机制的持续运行对跨境资本流动与制度型开放有累积作用"
+        },
+        "layers": {
+          "surface": "一场对话会后的答记者问",
+          "deep": "在国际经贸摩擦背景下，财金对话是维持沟通渠道、管理外部预期的基础设施，其价值在于渠道不断，而非单次成果"
+        },
+        "people_impact": {
+          "affected": "跨境投资者、外贸企业经营者、关注宏观政策的普通投资者",
+          "short_term": "政策预期更明确，但不会直接改变个人收支",
+          "long_term": "制度型开放的推进节奏会影响就业结构与商品价格，传导链条较长",
+          "what_to_check": "财政部官网答问全文、对话会联合成果清单"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅取得标题，未获取答问具体内容，无法判断其中是否包含新的政策承诺",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "财政部发行2026年记账式贴现（七十八期）国债",
+      "one_liner": "财政部发行2026年记账式贴现（七十八期）国债",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-01 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "财政部",
+        "2026"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 84.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 83 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部发行2026年记账式贴现（七十八期）国债。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261202_4005775.htm",
+          "pub_time": "2026-12-02 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财政部",
+          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261201_4005659.htm",
+          "pub_time": "2026-12-01 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-fin-002",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部发行 2026 年记账式贴现（七十八期）国债，属于国库现金管理与短端收益率曲线建设的常规操作。贴现国债以低于面值发行、到期按面值兑付，期限通常在一年以内，主要作用是滚动短期资金、为货币市场提供无风险短端基准。发行量、期限与中标利率需看发行公告。",
+        "by_sector": [
+          {
+            "sector": "货币市场基金与现金管理产品",
+            "direction": "中性",
+            "short_term": "短端高等级资产供给增加，现金管理类产品的可配标的变多",
+            "long_term": "短端国债的连续发行有助于完善短端收益率曲线，提高货币市场定价效率"
+          },
+          {
+            "sector": "银行流动性管理",
+            "direction": "中性",
+            "short_term": "贴现在银行间市场可质押、可交易，为流动性摆布提供工具",
+            "long_term": "短端基准的完善有利于同业存单等产品的定价锚定"
+          },
+          {
+            "sector": "债券市场整体",
+            "direction": "中性",
+            "short_term": "单期发行对市场利率影响有限，需结合同期到期量看净融资",
+            "long_term": "国债期限结构更完整，是利率市场化定价的基础设施"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "银行间市场机构投资者",
+            "effect": "获得新的短久期无风险资产，可用于流动性头寸管理",
+            "action_hint": "查阅财政部发行公告与中国债券信息网的招标结果"
+          },
+          {
+            "group": "货币基金持有人",
+            "effect": "底层资产选择增加，但收益率取决于整体短端利率水平，不由单期发行决定",
+            "action_hint": "看基金季报的持仓结构，不以单次国债发行推断收益变化"
+          },
+          {
+            "group": "普通储户",
+            "effect": "基本无直接影响，短端国债不面向个人销售",
+            "action_hint": "无需特别关注，储蓄类产品的利率跟随整体政策利率"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "发行与缴款在数日内完成，对短端资金面有轻微扰动",
+          "long_term": "贴现国债的常态化发行是短端基准建设的一部分，属于技术性、累积性影响"
+        },
+        "layers": {
+          "surface": "一期记账式贴现国债发行",
+          "deep": "国债管理从 merely 融资转向收益率曲线建设与流动性管理，短端品种的密度决定了货币市场的定价精度"
+        },
+        "people_impact": {
+          "affected": "银行间机构交易员、货币基金持有人",
+          "short_term": "对个人几乎无感，机构层面多了一个可交易券种",
+          "long_term": "短端利率传导更顺畅，间接影响理财与存款产品的定价效率",
+          "what_to_check": "财政部发行公告、中国债券信息网招标结果"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅取得标题，未获得本期发行量、期限与中标利率",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "one_liner": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-01 00:00:00",
+      "tags": [
+        "金融监管",
+        "政策",
+        "征求意见",
+        "2"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "意见",
+        "征求意见"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 83.1,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 83 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+          "pub_time": "2026-12-01 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-fin-003",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部与生态环境部联合就《企业可持续披露准则第2号——生物多样性（试行）》征求意见，反馈截止 2026 年 12 月 18 日，意见交财政部会计司。这是继气候相关披露之后，可持续披露准则体系向生物多样性议题的延伸：把生态影响从企业社会责任的软叙述，变成可核算、可比较的披露项。当前仍是征求意见稿，尚无强制实施时间表。",
+        "by_sector": [
+          {
+            "sector": "上市公司与大型企业",
+            "direction": "中性",
+            "short_term": "需评估自身是否落在披露范围内，梳理用地、取水、排放对生态的影响数据",
+            "long_term": "若正式发布并分步实施，生物多样性信息将与财务报告并列进入定期披露，增加合规与数据治理成本"
+          },
+          {
+            "sector": "农林牧渔、矿业、能源、基建",
+            "direction": "利空",
+            "short_term": "这些行业对土地与生态的直接影响最集中，披露压力最先显现",
+            "long_term": "项目选址与环评之外，再叠加一层披露约束，融资端的尽调会引用这些信息"
+          },
+          {
+            "sector": "ESG 服务与鉴证机构",
+            "direction": "利好",
+            "short_term": "准则征求意见阶段即产生解读、培训与预评估需求",
+            "long_term": "披露一旦落地，第三方鉴证、数据服务与咨询市场随之扩容"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "上市公司投资者关系与财务人员",
+            "effect": "需要提前理解准则口径，评估披露范围与数据可得性",
+            "action_hint": "在 12 月 18 日前通过财政部会计司渠道反馈实操难点，同时跟踪正式稿"
+          },
+          {
+            "group": "企业 ESG 与合规负责人",
+            "effect": "披露清单增加生物多样性维度，现有 ESG 报告框架需扩充",
+            "action_hint": "对照征求意见稿的披露项做差距分析，优先补关键指标的数据链"
+          },
+          {
+            "group": "关注 ESG 产品的投资者",
+            "effect": "未来可获得更可比的企业生态影响信息，但短期数据仍稀缺",
+            "action_hint": "以正式发布的准则与监管实施范围为准，不依据征求意见稿做投资判断"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "12 月 18 日意见反馈截止，年内完成意见征集",
+          "long_term": "参照气候相关准则的推进节奏，从试行到分步强制实施通常需要数年，企业有准备窗口但不宽裕"
+        },
+        "layers": {
+          "surface": "一份关于生物多样性信息披露的征求意见稿",
+          "deep": "可持续披露正在从单一气候议题扩展为完整的生态账本，谁承担披露成本、披露结果如何进入融资定价，是这一体系真正的分配效应所在"
+        },
+        "people_impact": {
+          "affected": "相关行业上市公司股东、企业财务与 ESG 从业者、生态敏感地区的居民",
+          "short_term": "对普通个人几乎无直接影响，主要体现在企业合规成本与信息披露工作量",
+          "long_term": "若披露推动企业改变选址与生产方式，生态敏感地区居民的生活环境可能间接受益",
+          "what_to_check": "财政部会计司发布的征求意见稿全文与反馈渠道、后续正式稿的实施范围与时间表"
+        },
+        "confidence": "low",
+        "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+      "one_liner": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+      "category": "宏观数据",
+      "category_color": "#0e7490",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "宏观数据",
+        "2026",
+        "11"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 72.6,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）"
+        ]
+      },
+      "details": "公开信息显示：2026年11月下旬流通领域重要生产资料市场价格变动情况。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/202612/t20261203_1966001.html",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-fin-004",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国家统计局发布 2026 年 11 月下旬流通领域重要生产资料市场价格变动情况，这是旬度高频价格监测，覆盖钢材、有色、化工、煤炭、成品油、农产品等大类。它的价值不在单点价格，而在环比方向：上中旬与下旬连续同向，才构成对 PPI 与工业成本的真实指向。具体涨跌幅需看原表。",
+        "by_sector": [
+          {
+            "sector": "中上游工业",
+            "direction": "中性",
+            "short_term": "原材料价格环比变化直接影响企业采购成本与库存计价",
+            "long_term": "连续多旬的价格趋势会传导至 PPI，进而影响工业企业的利润分配"
+          },
+          {
+            "sector": "农业与食品加工",
+            "direction": "中性",
+            "short_term": "农产品类价格变动影响饲料与食品加工成本",
+            "long_term": "若上游价格持续上行，成本压力会在两个季度内向下游消费品传导"
+          },
+          {
+            "sector": "宏观政策与债券市场",
+            "direction": "中性",
+            "short_term": "价格数据是判断通缩压力与政策空间的高频依据",
+            "long_term": "价格中枢的位置决定了名义利率与实际利率的关系"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "制造业采购与供应链人员",
+            "effect": "获得官方口径的原材料价格参照，可用于比价与合同调价谈判",
+            "action_hint": "查看统计局原表的品种分项，区分环比与同比，避免只看总数"
+          },
+          {
+            "group": "普通消费者",
+            "effect": "生产资料价格不直接等于零售价，传导有时滞且会被渠道吸收",
+            "action_hint": "关注后续 CPI 与成品油调价窗口，不以旬报单项推断物价"
+          },
+          {
+            "group": "宏观研究与投资人员",
+            "effect": "为 PPI 预测提供月末高频锚点",
+            "action_hint": "把本旬数据与上旬、上月同期并列比较，单旬波动噪声较大"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "数据反映 11 月下旬，12 月上旬的 PPI 公布即可验证其方向",
+          "long_term": "旬度数据的连续序列比单期值更有意义，可用于判断工业品价格中枢的移动"
+        },
+        "layers": {
+          "surface": "一份旬度生产资料价格变动表",
+          "deep": "在需求偏弱的阶段，上游价格的每一次反弹都同时包含成本推动与补库预期两种解释，需要结合库存与开工率才能区分"
+        },
+        "people_impact": {
+          "affected": "制造业从业者、农产品加工企业、宏观投资者",
+          "short_term": "影响企业采购与库存决策，对居民消费价格的传导有限",
+          "long_term": "价格中枢若持续偏低，会影响企业投资意愿与就业岗位的增长",
+          "what_to_check": "国家统计局原表分品种涨跌幅、后续 PPI 月度数据、成品油调价公告"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅取得标题，未获取本次旬报的具体品种涨跌幅数据",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "四川财政构建“四维联动”监管体系 护航中省转移支付资金安全高效运行",
+      "one_liner": "四川财政构建“四维联动”监管体系 护航中省转移支付资金安全高效运行",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-02 00:00:00",
+      "tags": [
+        "宏观政策"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.5,
+        "total": 68.5,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 59 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：四川财政构建“四维联动”监管体系 护航中省转移支付资金安全高效运行。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://www.mof.gov.cn/xinwenlianbo/sichuancaizhengxinxilianbo/202611/t20261106_4004173.htm",
+          "pub_time": "2026-12-02 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-fin-005",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "ready",
+        "summary": "四川财政构建四维联动监管体系，用于保障中省转移支付资金安全高效运行。这类地方实践的核心是把资金分配、拨付、使用、绩效四个环节串起来监管，重点在防止资金沉淀、挪用与低效使用。它是地方财政管理经验的总结，不构成全国性新政策。",
+        "by_sector": [
+          {
+            "sector": "地方财政与预算单位",
+            "direction": "中性",
+            "short_term": "转移支付资金的拨付进度与使用合规要求更具体，基层单位需配合台账与绩效报送",
+            "long_term": "若经验被推广，专项资金的全流程监控会成为常态，基层财务工作量上升"
+          },
+          {
+            "sector": "基建与公共服务项目承接方",
+            "direction": "中性",
+            "short_term": "资金到位节奏更可预期，但用款审核与绩效约束同步收紧",
+            "long_term": "项目回款依赖财政资金的项目，合规资料要求会更严格"
+          },
+          {
+            "sector": "财政信息化服务商",
+            "direction": "利好",
+            "short_term": "四维联动通常依赖系统支撑，产生监管平台与数据对接需求",
+            "long_term": "财政一体化系统的地方建设与运维市场持续存在"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "四川基层预算单位财务人员",
+            "effect": "需按四维联动要求完善资金台账、拨付凭证与绩效材料",
+            "action_hint": "关注四川省财政厅的具体实施办法与填报口径"
+          },
+          {
+            "group": "承接政府项目的企业",
+            "effect": "资金拨付更规范，但审核环节增多可能拉长回款周期",
+            "action_hint": "在合同中明确付款节点与资料清单，预留审核时间"
+          },
+          {
+            "group": "其他省份财政部门",
+            "effect": "获得可借鉴的地方样本",
+            "action_hint": "跟踪是否有全国层面的推广文件，地方经验本身不具约束力"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "属于经验总结与机制建设，短期影响集中在四川省内资金拨付流程",
+          "long_term": "转移支付监管趋严是既定方向，地方实践会逐步被吸收进全国性制度"
+        },
+        "layers": {
+          "surface": "四川的一套财政资金监管做法",
+          "deep": "转移支付是中央资金落地的主要通道，监管的重心从分钱转向钱花得对不对，绩效导向正在替代单纯的合规导向"
+        },
+        "people_impact": {
+          "affected": "四川基层财政与项目单位、依赖财政资金的公共服务从业者",
+          "short_term": "资金拨付流程更规范，个别项目可能因审核变严而延后",
+          "long_term": "资金使用效率提升，公共服务项目的落地质量间接受益",
+          "what_to_check": "四川省财政厅发布的实施办法、财政部关于转移支付监管的相关通知"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅取得标题，未获取四维联动的具体机制设计与实施范围",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
+      "one_liner": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
+      "category": "宏观数据",
+      "category_color": "#0e7490",
+      "pub_time": "2026-11-30 00:00:00",
+      "tags": [
+        "宏观数据",
+        "2021",
+        "2030"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 64.6,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 107 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：《中国妇女发展纲要（2021—2030年）》中期统计监测报告。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/202611/t20261130_1965972.html",
+          "pub_time": "2026-11-30 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261204-fin-006",
+      "date": "2026-12-04",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国家统计局发布《中国妇女发展纲要（2021—2030年）》中期统计监测报告，对纲要设定的健康、教育、经济、参与决策、社会保障、环境、法律等领域指标做中期盘点。这类报告的价值在于暴露哪些指标进度落后，从而影响下一阶段的政策与预算投向。具体达标情况需看报告原文。",
+        "by_sector": [
+          {
+            "sector": "公共卫生与妇幼保健",
+            "direction": "中性",
+            "short_term": "孕产妇死亡率、两癌筛查等健康指标若未达标，相关服务投入会加强",
+            "long_term": "妇幼健康服务的可及性会影响生育支持政策的实际效果"
+          },
+          {
+            "sector": "教育与职业培训",
+            "direction": "中性",
+            "short_term": "女性高等教育毛入学率、职业教育参与等指标反映教育公平进展",
+            "long_term": "教育差距的缩小会逐步改变女性在劳动力市场的位置"
+          },
+          {
+            "sector": "就业与社会保障",
+            "direction": "中性",
+            "short_term": "女性就业率、生育保险覆盖、灵活就业保障是中期评估的重点短板",
+            "long_term": "生育支持与托育服务的完善程度决定女性劳动参与率的走向"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "育龄女性与职场女性",
+            "effect": "报告暴露的短板会成为下一轮政策的着力点，托育、生育保险、就业歧视治理可能加码",
+            "action_hint": "关注本地妇联与人社局发布的配套措施，不以纲要指标直接推断个人待遇"
+          },
+          {
+            "group": "女性创业者与灵活就业者",
+            "effect": "社会保障覆盖与金融服务可得性是评估项，可能带来针对性支持",
+            "action_hint": "关注地方创业担保贷款、灵活就业社保补贴的具体申领条件"
+          },
+          {
+            "group": "公共服务研究者与社会组织",
+            "effect": "获得官方口径的分领域中期数据，可用于评估政策进展",
+            "action_hint": "以统计局原报告的分项指标为准，注意统计口径与基期"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "中期报告发布后，各部门会针对落后指标调整年度工作重点",
+          "long_term": "纲要执行到 2030 年，剩余五年的补短板力度决定终期目标能否达成"
+        },
+        "layers": {
+          "surface": "一份关于妇女发展纲要的中期统计监测报告",
+          "deep": "指标监测是把性别平等从原则变成可考核的行政任务，真正的博弈在于哪些指标被纳入考核、资源向哪里倾斜"
+        },
+        "people_impact": {
+          "affected": "育龄女性、职场女性、女性创业者",
+          "short_term": "对个人暂无直接改变，主要体现在政策关注点的调整",
+          "long_term": "托育、生育保障、就业歧视治理的推进程度会实质影响女性的职业选择与家庭安排",
+          "what_to_check": "国家统计局报告原文分项指标、国务院妇儿工委的后续工作部署"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅取得标题，未获取报告中各领域指标的具体达标情况",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}

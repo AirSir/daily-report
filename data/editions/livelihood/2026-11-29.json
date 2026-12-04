@@ -1,0 +1,280 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 2,
+    "avg_score": 91.4,
+    "top_category": "教育与就业",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "教育部发布义务教育阶段作业与考试管理新规",
+      "one_liner": "明确作业总量与考试频次上限，强调不得公布成绩排名。",
+      "category": "教育与就业",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-11-29 11:20:00",
+      "tags": [
+        "教育与就业",
+        "作业管理",
+        "教育部",
+        "减负"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "教育与就业"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 9.0,
+        "total": 92.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据教育部等 3 家来源公开报道：教育部发布义务教育阶段作业与考试管理新规，对作业总量、考试频次作出上限规定，明确不得公布学生考试成绩排名，并要求学校建立作业公示制度。人民日报报道提及，新规自下学期起执行。",
+      "sources": [
+        {
+          "name": "教育部",
+          "url": "http://www.moe.gov.cn/",
+          "pub_time": "2026-11-29 11:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民日报",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-29 11:15:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "央视新闻",
+          "url": "https://news.cctv.com/",
+          "pub_time": "2026-11-29 11:30:00",
+          "authority": 9.5,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "新规未涉及中考高考选拔方式，长期效果存在不确定性",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "减负的关键不在学校布置多少作业，而在家长愿不愿意少报一个班。",
+        "by_sector": [
+          {
+            "sector": "校外培训",
+            "direction": "利空",
+            "short_term": "学科类培训需求进一步压缩",
+            "long_term": "转向素质类与托管服务"
+          },
+          {
+            "sector": "教育硬件",
+            "direction": "中性",
+            "short_term": "学习机等产品需求结构变化",
+            "long_term": "取决于学校信息化采购"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "小学生家长",
+            "effect": "孩子作业与考试压力下降",
+            "action_hint": "建议核对学校的作业公示与考试安排"
+          },
+          {
+            "group": "初中生家长",
+            "effect": "升学焦虑与减负存在张力",
+            "action_hint": "建议关注本地中考政策与指标分配"
+          },
+          {
+            "group": "教师",
+            "effect": "作业设计与批改要求更细",
+            "action_hint": "建议核对本校作业管理细则"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：下学期起执行，学校需调整作业与考试安排。",
+          "long_term": "长期：评价体系不改，减负容易反弹；中考与高考的选拔方式才是根本变量。"
+        },
+        "layers": {
+          "surface": "表层：作业总量、考试频次、不得排名。",
+          "deep": "深层：作业和考试是选拔体系的末端表现。只要升学仍按分数排序，学校减下去的负担就会转移到家庭。这也是过去多轮减负效果有限的原因。"
+        },
+        "people_impact": {
+          "affected": "中小学生家长、教师",
+          "short_term": "作业与考试安排调整",
+          "long_term": "减负效果取决于评价体系改革",
+          "what_to_check": "教育部新规原文、本地学校作业公示"
+        },
+        "confidence": "medium",
+        "evidence_gap": "新规未涉及中考高考选拔方式，长期效果存在不确定性",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-live-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "国家医保局：跨省异地就医直接结算范围进一步扩大",
+      "one_liner": "门诊慢特病跨省直接结算病种增加，覆盖更多统筹地区。",
+      "category": "医保与医疗",
+      "category_color": "#0e7490",
+      "pub_time": "2026-11-29 09:40:00",
+      "tags": [
+        "医保与医疗",
+        "异地就医",
+        "直接结算"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "医保与医疗"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.5,
+        "accuracy": 9.2,
+        "authority": 9.8,
+        "impact": 8.6,
+        "total": 90.8,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家医保局等 3 家来源公开报道：国家医保局扩大跨省异地就医直接结算范围，新增若干门诊慢特病病种纳入直接结算，覆盖统筹地区进一步增加。央视新闻报道提及，参保人需先完成异地就医备案。",
+      "sources": [
+        {
+          "name": "国家医保局",
+          "url": "https://www.nhsa.gov.cn/",
+          "pub_time": "2026-11-29 09:20:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "央视新闻",
+          "url": "https://news.cctv.com/",
+          "pub_time": "2026-11-29 09:30:00",
+          "authority": 9.5,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民日报",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-29 09:50:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "直接结算是「少跑腿」，但报销比例仍按参保地政策，异地看病未必更便宜。",
+        "by_sector": [
+          {
+            "sector": "医疗服务",
+            "direction": "利好",
+            "short_term": "异地就医需求释放",
+            "long_term": "取决于接诊能力"
+          },
+          {
+            "sector": "商业健康险",
+            "direction": "中性",
+            "short_term": "基础保障提升，补位需求仍在",
+            "long_term": "取决于目录外费用"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "异地养老的退休人员",
+            "effect": "门诊慢特病可直接结算",
+            "action_hint": "建议先完成异地就医备案并核对病种范围"
+          },
+          {
+            "group": "随迁老人",
+            "effect": "垫资压力下降",
+            "action_hint": "建议核对参保地与就医地的报销比例差异"
+          },
+          {
+            "group": "慢病患者",
+            "effect": "取药与复诊更便利",
+            "action_hint": "建议核对定点医院与药品目录"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：备案与系统对接需要时间，各地落地节奏不同。",
+          "long_term": "长期：医保全国统筹推进，地区间待遇差异会逐步缩小但仍将长期存在。"
+        },
+        "layers": {
+          "surface": "表层：跨省结算、病种增加、备案。",
+          "deep": "深层：直接结算解决的是「垫资 + 跑腿」，不解决「待遇差」。只要筹资水平按地区划分，异地就医的报销比例差异就会一直存在。"
+        },
+        "people_impact": {
+          "affected": "异地养老的退休人员、随迁老人、慢病患者",
+          "short_term": "垫资与跑腿减少",
+          "long_term": "医保全国统筹推进，待遇差异逐步缩小",
+          "what_to_check": "医保局结算范围公告、参保地异地就医备案流程"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-live-002",
+      "date": "2026-11-29"
+    }
+  ],
+  "edition": {
+    "id": "livelihood",
+    "name": "民生",
+    "icon": "☗",
+    "color": "#059669",
+    "tagline": "政策如何影响你我的日子",
+    "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。"
+  }
+}

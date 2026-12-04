@@ -1,0 +1,1285 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30 17:01:15",
+  "is_demo": true,
+  "meta": {
+    "count": 10,
+    "avg_score": 87.8,
+    "top_category": "中央政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。",
+    "by_edition": [
+      {
+        "id": "finance",
+        "name": "财经",
+        "icon": "¥",
+        "color": "#1d4ed8",
+        "count": 4,
+        "avg_score": 86.4
+      },
+      {
+        "id": "tech",
+        "name": "科技",
+        "icon": "◈",
+        "color": "#4f46e5",
+        "count": 2,
+        "avg_score": 82.0
+      },
+      {
+        "id": "politics",
+        "name": "时政",
+        "icon": "§",
+        "color": "#be185d",
+        "count": 2,
+        "avg_score": 92.8
+      },
+      {
+        "id": "livelihood",
+        "name": "民生",
+        "icon": "☗",
+        "color": "#059669",
+        "count": 2,
+        "avg_score": 91.4
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "国务院办公厅印发《关于优化政务服务提升行政效能的意见》",
+      "one_liner": "提出「高效办成一件事」清单化管理，压减重复材料与办理时限。",
+      "category": "中央政策",
+      "category_color": "#be185d",
+      "pub_time": "2026-11-29 10:05:00",
+      "tags": [
+        "中央政策",
+        "政务服务",
+        "高效办成一件事"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "中央政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.8,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 9.0,
+        "total": 93.8,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国政府网等 3 家来源公开报道：国务院办公厅印发《关于优化政务服务提升行政效能的意见》，提出以「高效办成一件事」为抓手，压减重复材料、压缩办理时限，并要求各地区公布事项清单与办理标准。新华社报道提及，意见强调数据共享与跨部门协同。",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/",
+          "pub_time": "2026-11-29 09:55:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/",
+          "pub_time": "2026-11-29 10:00:00",
+          "authority": 9.8,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民网",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-29 10:20:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "「高效办成一件事」的关键不是减少材料，而是打破部门间的数据壁垒。",
+        "by_sector": [
+          {
+            "sector": "政务服务外包",
+            "direction": "利好",
+            "short_term": "系统改造与运维需求上升",
+            "long_term": "取决于地方财政"
+          },
+          {
+            "sector": "数据共享服务",
+            "direction": "利好",
+            "short_term": "跨部门数据接口需求增加",
+            "long_term": "安全合规是前提"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "办事群众",
+            "effect": "重复提交材料的情况应减少",
+            "action_hint": "建议核对本地政务服务平台的事项清单"
+          },
+          {
+            "group": "企业办事人员",
+            "effect": "开办、变更等事项时限压缩",
+            "action_hint": "建议关注本地「一件事」套餐"
+          },
+          {
+            "group": "基层窗口人员",
+            "effect": "流程简化但考核更细",
+            "action_hint": "建议核对新的事项标准与操作手册"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：各地会在一个季度内公布事项清单。",
+          "long_term": "长期：政务服务从「部门视角」转向「用户视角」，是治理方式的变化。"
+        },
+        "layers": {
+          "surface": "表层：意见、一件事、压减材料。",
+          "deep": "深层：过去办事难，难在不同部门各有一套材料要求。「一件事」本质是让数据跑代替群众跑，考验的是部门之间愿不愿意共享。"
+        },
+        "people_impact": {
+          "affected": "办事群众、企业办事人员、基层窗口人员",
+          "short_term": "部分事项材料与时限压缩",
+          "long_term": "政务服务标准化，跨省通办范围扩大",
+          "what_to_check": "国办意见原文、本地政务服务平台事项清单"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-pol-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "教育部发布义务教育阶段作业与考试管理新规",
+      "one_liner": "明确作业总量与考试频次上限，强调不得公布成绩排名。",
+      "category": "教育与就业",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-11-29 11:20:00",
+      "tags": [
+        "教育与就业",
+        "作业管理",
+        "教育部",
+        "减负"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "教育与就业"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 9.0,
+        "total": 92.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据教育部等 3 家来源公开报道：教育部发布义务教育阶段作业与考试管理新规，对作业总量、考试频次作出上限规定，明确不得公布学生考试成绩排名，并要求学校建立作业公示制度。人民日报报道提及，新规自下学期起执行。",
+      "sources": [
+        {
+          "name": "教育部",
+          "url": "http://www.moe.gov.cn/",
+          "pub_time": "2026-11-29 11:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民日报",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-29 11:15:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "央视新闻",
+          "url": "https://news.cctv.com/",
+          "pub_time": "2026-11-29 11:30:00",
+          "authority": 9.5,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "新规未涉及中考高考选拔方式，长期效果存在不确定性",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "减负的关键不在学校布置多少作业，而在家长愿不愿意少报一个班。",
+        "by_sector": [
+          {
+            "sector": "校外培训",
+            "direction": "利空",
+            "short_term": "学科类培训需求进一步压缩",
+            "long_term": "转向素质类与托管服务"
+          },
+          {
+            "sector": "教育硬件",
+            "direction": "中性",
+            "short_term": "学习机等产品需求结构变化",
+            "long_term": "取决于学校信息化采购"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "小学生家长",
+            "effect": "孩子作业与考试压力下降",
+            "action_hint": "建议核对学校的作业公示与考试安排"
+          },
+          {
+            "group": "初中生家长",
+            "effect": "升学焦虑与减负存在张力",
+            "action_hint": "建议关注本地中考政策与指标分配"
+          },
+          {
+            "group": "教师",
+            "effect": "作业设计与批改要求更细",
+            "action_hint": "建议核对本校作业管理细则"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：下学期起执行，学校需调整作业与考试安排。",
+          "long_term": "长期：评价体系不改，减负容易反弹；中考与高考的选拔方式才是根本变量。"
+        },
+        "layers": {
+          "surface": "表层：作业总量、考试频次、不得排名。",
+          "deep": "深层：作业和考试是选拔体系的末端表现。只要升学仍按分数排序，学校减下去的负担就会转移到家庭。这也是过去多轮减负效果有限的原因。"
+        },
+        "people_impact": {
+          "affected": "中小学生家长、教师",
+          "short_term": "作业与考试安排调整",
+          "long_term": "减负效果取决于评价体系改革",
+          "what_to_check": "教育部新规原文、本地学校作业公示"
+        },
+        "confidence": "medium",
+        "evidence_gap": "新规未涉及中考高考选拔方式，长期效果存在不确定性",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-live-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "国家发改委就进一步完善居民阶梯电价制度征求意见",
+      "one_liner": "拟优化阶梯电量分档与季节性调整机制，保持居民基本用电价格稳定。",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-11-29 14:30:00",
+      "tags": [
+        "部委发布",
+        "阶梯电价",
+        "发改委",
+        "征求意见"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "部委发布"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 8.8,
+        "total": 91.8,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家发展改革委等 3 家来源公开报道：发改委就进一步完善居民阶梯电价制度公开征求意见，拟优化阶梯电量分档标准，并研究建立季节性调整机制，同时明确居民基本用电价格保持稳定。意见反馈期为一个月，具体方案以正式文件为准。",
+      "sources": [
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/",
+          "pub_time": "2026-11-29 14:20:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "中国经济网",
+          "url": "http://www.ce.cn/",
+          "pub_time": "2026-11-29 14:40:00",
+          "authority": 8.8,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-29 15:00:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "征求意见稿未给出具体分档数值，影响程度待定",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "第一档电量是居民最敏感的变量，只要它不动，多数家庭的账单不会变。",
+        "by_sector": [
+          {
+            "sector": "电力",
+            "direction": "中性",
+            "short_term": "分档调整影响售电结构",
+            "long_term": "居民电价总体稳定"
+          },
+          {
+            "sector": "家电",
+            "direction": "中性",
+            "short_term": "高耗能家电使用成本可能微调",
+            "long_term": "影响有限"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "多人口家庭",
+            "effect": "分档标准可能更贴近实际用电",
+            "action_hint": "建议核对本地多人口家庭的电量基数申请"
+          },
+          {
+            "group": "夏季高用电家庭",
+            "effect": "季节性机制可能缓解夏季电费跳档",
+            "action_hint": "建议核对本地季节性电价政策"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：征求意见期内，讨论集中在第一档电量是否提高。",
+          "long_term": "长期：阶梯电价会与新能源消纳、分时电价结合，居民用电成本结构更复杂。"
+        },
+        "layers": {
+          "surface": "表层：阶梯电价、分档、季节性调整。",
+          "deep": "深层：阶梯电价的本质是「基本用电保供 + 超额用电反映成本」。调整分档，实际上是在重新划定「基本生活用电」的边界。"
+        },
+        "people_impact": {
+          "affected": "多人口家庭、夏季高用电家庭",
+          "short_term": "分档与季节机制讨论中，账单暂不变",
+          "long_term": "居民电价结构更精细，节能激励更强",
+          "what_to_check": "发改委征求意见稿、本地阶梯电价分档标准"
+        },
+        "confidence": "medium",
+        "evidence_gap": "征求意见稿未给出具体分档数值，影响程度待定",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-pol-002",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "10 月社融增量 1.8 万亿元，M2 同比增长 7.6%",
+      "one_liner": "社融与信贷数据公布，政府债券贡献较大，企业中长期贷款仍偏弱。",
+      "category": "宏观数据",
+      "category_color": "#0e7490",
+      "pub_time": "2026-11-29 16:20:00",
+      "tags": [
+        "宏观数据",
+        "社融",
+        "M2",
+        "信贷"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观数据"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 8.8,
+        "total": 91.5,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国人民银行等 3 家来源公开报道：10 月社会融资规模增量为 1.8 万亿元，广义货币（M2）同比增长 7.6%。财联社报道指出，政府债券净融资是主要支撑；第一财经报道提及，企业中长期贷款同比少增，居民中长期贷款有所回暖。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/",
+          "pub_time": "2026-11-29 16:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-29 16:05:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/",
+          "pub_time": "2026-11-29 16:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "总量不差、结构偏弱：政府加杠杆撑住了社融，企业自发融资需求仍未恢复。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "对公投放压力仍大",
+            "long_term": "零售与按揭相对改善"
+          },
+          {
+            "sector": "基建",
+            "direction": "利好",
+            "short_term": "政府债券资金到位",
+            "long_term": "项目收益率约束仍在"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "购房者",
+            "effect": "居民中长期贷款回暖，说明按揭需求边际改善",
+            "action_hint": "建议核对本地房贷利率与放款周期"
+          },
+          {
+            "group": "中小企业主",
+            "effect": "企业中长期贷款偏弱，融资仍偏紧",
+            "action_hint": "建议关注普惠小微政策与续贷安排"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：数据公布后，市场对后续降准的预期升温。",
+          "long_term": "长期：社融结构决定经济复苏的质量，政府加杠杆的可持续性有限。"
+        },
+        "layers": {
+          "surface": "表层：1.8 万亿元、7.6%、同比多增少增。",
+          "deep": "深层：社融是「谁在借钱」的账本。政府借、企业不借，说明利率不是主要约束，预期和订单才是。这也解释了为什么货币宽松的效果总是不如预期。"
+        },
+        "people_impact": {
+          "affected": "购房者、中小企业主",
+          "short_term": "按揭投放边际改善",
+          "long_term": "企业融资需求恢复是经济回暖的关键信号",
+          "what_to_check": "央行社融数据原文、信贷收支表结构"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-003",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "科技部启动「人工智能+」重大专项第二批申报",
+      "one_liner": "面向工业、医疗、教育等场景，支持共性技术与行业模型研发。",
+      "category": "科研与专项",
+      "category_color": "#059669",
+      "pub_time": "2026-11-29 15:10:00",
+      "tags": [
+        "科研与专项",
+        "人工智能",
+        "科技部",
+        "专项"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": true,
+      "policy_hits": [
+        "科研与专项"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.6,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 8.6,
+        "total": 91.5,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据科学技术部等 3 家来源公开报道：科技部启动「人工智能+」重大专项第二批项目申报，重点支持工业、医疗、教育等场景的共性技术与行业模型研发，申报主体包括高校、科研院所与企业联合体。科技日报报道提及，本批强调应用落地与数据合规。",
+      "sources": [
+        {
+          "name": "科学技术部",
+          "url": "https://www.most.gov.cn/",
+          "pub_time": "2026-11-29 15:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "科技日报",
+          "url": "https://www.stdaily.com/",
+          "pub_time": "2026-11-29 15:20:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "36氪",
+          "url": "https://36kr.com/",
+          "pub_time": "2026-11-29 15:45:00",
+          "authority": 7.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "专项的钱不是重点，重点是国家在给「行业模型」定技术路线和应用场景。",
+        "by_sector": [
+          {
+            "sector": "AI 企业",
+            "direction": "利好",
+            "short_term": "联合体申报带来项目机会",
+            "long_term": "取决于场景数据可得性"
+          },
+          {
+            "sector": "工业与医疗信息化",
+            "direction": "利好",
+            "short_term": "行业模型需求上升",
+            "long_term": "落地周期长"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "科研人员",
+            "effect": "申报与经费机会增加",
+            "action_hint": "建议核对申报指南与截止时间"
+          },
+          {
+            "group": "行业从业者",
+            "effect": "所在行业可能引入 AI 工具",
+            "action_hint": "建议关注本行业试点项目"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：申报窗口期内，联合体组建活跃。",
+          "long_term": "长期：专项会沉淀一批行业标准与数据集，形成路径依赖。"
+        },
+        "layers": {
+          "surface": "表层：第二批、申报、重点场景。",
+          "deep": "深层：重大专项的真正产出不是论文，而是「标准 + 数据集 + 示范工程」。谁进了这批项目，谁就参与了行业规则的制定。"
+        },
+        "people_impact": {
+          "affected": "科研人员、AI 企业、工业与医疗从业者",
+          "short_term": "申报与联合体组建活跃",
+          "long_term": "行业 AI 应用加速，标准逐步统一",
+          "what_to_check": "科技部申报指南、本领域试点名单"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-tech-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "金融监管总局发布《商业银行代理销售业务管理办法》",
+      "one_liner": "规范银行代销理财、保险、基金的行为，强化适当性管理。",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-11-29 17:00:00",
+      "tags": [
+        "金融监管",
+        "代销",
+        "适当性管理"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "金融监管"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.7,
+        "accuracy": 9.3,
+        "authority": 10.0,
+        "impact": 8.6,
+        "total": 91.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家金融监督管理总局等 3 家来源公开报道：金融监管总局发布《商业银行代理销售业务管理办法》，对代销产品的准入、销售适当性、信息披露与投诉处理提出要求，明确不得将代销产品与存款混淆宣传。证券时报报道提及，办法设置过渡期。",
+      "sources": [
+        {
+          "name": "国家金融监督管理总局",
+          "url": "https://www.nfra.gov.cn/",
+          "pub_time": "2026-11-29 16:50:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/",
+          "pub_time": "2026-11-29 17:10:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/",
+          "pub_time": "2026-11-29 17:25:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "「存款变理财」的销售误导有了明确罚则，对老年客户保护意义最大。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "代销合规成本上升",
+            "long_term": "中间业务收入结构可能调整"
+          },
+          {
+            "sector": "保险与基金",
+            "direction": "中性",
+            "short_term": "渠道准入更规范",
+            "long_term": "取决于产品适配与培训"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "老年储户",
+            "effect": "被误导购买高风险产品的概率下降",
+            "action_hint": "建议办理时确认产品类型与风险等级"
+          },
+          {
+            "group": "理财购买者",
+            "effect": "信息披露更充分",
+            "action_hint": "建议保留销售过程录音与风险测评记录"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：过渡期内银行需完成系统与话术改造。",
+          "long_term": "长期：代销从「卖产品」转向「做适当性」，销售导向的考核会被削弱。"
+        },
+        "layers": {
+          "surface": "表层：办法、过渡期、不得混淆宣传。",
+          "deep": "深层：问题的根源是考核机制——网点背着中间业务收入指标，就有动机把理财说成存款。办法堵住话术，但要真正改变行为，还得改考核。"
+        },
+        "people_impact": {
+          "affected": "老年储户、理财购买者",
+          "short_term": "销售话术与风险提示更规范",
+          "long_term": "代销行为更透明，误导销售减少",
+          "what_to_check": "办法全文、产品说明书与风险测评结果"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-002",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "国家医保局：跨省异地就医直接结算范围进一步扩大",
+      "one_liner": "门诊慢特病跨省直接结算病种增加，覆盖更多统筹地区。",
+      "category": "医保与医疗",
+      "category_color": "#0e7490",
+      "pub_time": "2026-11-29 09:40:00",
+      "tags": [
+        "医保与医疗",
+        "异地就医",
+        "直接结算"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "医保与医疗"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.5,
+        "accuracy": 9.2,
+        "authority": 9.8,
+        "impact": 8.6,
+        "total": 90.8,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据国家医保局等 3 家来源公开报道：国家医保局扩大跨省异地就医直接结算范围，新增若干门诊慢特病病种纳入直接结算，覆盖统筹地区进一步增加。央视新闻报道提及，参保人需先完成异地就医备案。",
+      "sources": [
+        {
+          "name": "国家医保局",
+          "url": "https://www.nhsa.gov.cn/",
+          "pub_time": "2026-11-29 09:20:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "央视新闻",
+          "url": "https://news.cctv.com/",
+          "pub_time": "2026-11-29 09:30:00",
+          "authority": 9.5,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民日报",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-29 09:50:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "直接结算是「少跑腿」，但报销比例仍按参保地政策，异地看病未必更便宜。",
+        "by_sector": [
+          {
+            "sector": "医疗服务",
+            "direction": "利好",
+            "short_term": "异地就医需求释放",
+            "long_term": "取决于接诊能力"
+          },
+          {
+            "sector": "商业健康险",
+            "direction": "中性",
+            "short_term": "基础保障提升，补位需求仍在",
+            "long_term": "取决于目录外费用"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "异地养老的退休人员",
+            "effect": "门诊慢特病可直接结算",
+            "action_hint": "建议先完成异地就医备案并核对病种范围"
+          },
+          {
+            "group": "随迁老人",
+            "effect": "垫资压力下降",
+            "action_hint": "建议核对参保地与就医地的报销比例差异"
+          },
+          {
+            "group": "慢病患者",
+            "effect": "取药与复诊更便利",
+            "action_hint": "建议核对定点医院与药品目录"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：备案与系统对接需要时间，各地落地节奏不同。",
+          "long_term": "长期：医保全国统筹推进，地区间待遇差异会逐步缩小但仍将长期存在。"
+        },
+        "layers": {
+          "surface": "表层：跨省结算、病种增加、备案。",
+          "deep": "深层：直接结算解决的是「垫资 + 跑腿」，不解决「待遇差」。只要筹资水平按地区划分，异地就医的报销比例差异就会一直存在。"
+        },
+        "people_impact": {
+          "affected": "异地养老的退休人员、随迁老人、慢病患者",
+          "short_term": "垫资与跑腿减少",
+          "long_term": "医保全国统筹推进，待遇差异逐步缩小",
+          "what_to_check": "医保局结算范围公告、参保地异地就医备案流程"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-live-002",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "央行开展 3000 亿元 7 天期逆回购，当日净投放 1200 亿元",
+      "one_liner": "临近月末资金面偏紧，公开市场操作加量对冲。",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-11-29 09:15:00",
+      "tags": [
+        "宏观政策",
+        "逆回购",
+        "流动性"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "宏观政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.4,
+        "accuracy": 9.2,
+        "authority": 10.0,
+        "impact": 8.4,
+        "total": 89.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国人民银行等 3 家来源公开报道：央行以利率招标方式开展 3000 亿元 7 天期逆回购操作，当日有 1800 亿元逆回购到期，净投放 1200 亿元。财联社快讯指出，月末财政支出与缴税因素叠加，资金面短期偏紧。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/",
+          "pub_time": "2026-11-29 09:10:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-29 09:16:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        },
+        {
+          "name": "华尔街见闻",
+          "url": "https://wallstcn.com/",
+          "pub_time": "2026-11-29 09:30:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "缺少当日 DR007 收盘数据，无法判断偏离程度",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "月末净投放属于常规操作，重点是资金利率是否回到政策利率附近。",
+        "by_sector": [
+          {
+            "sector": "银行",
+            "direction": "中性",
+            "short_term": "短期资金压力缓解",
+            "long_term": "跨月后自然回落"
+          },
+          {
+            "sector": "债券市场",
+            "direction": "利好",
+            "short_term": "资金面转松支撑短端",
+            "long_term": "长端仍看基本面"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "货币基金持有人",
+            "effect": "收益率短期波动",
+            "action_hint": "建议不必因单日波动调整"
+          },
+          {
+            "group": "贷款企业",
+            "effect": "月末放款节奏可能更顺",
+            "action_hint": "建议与主办行确认放款时点"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：跨月前后资金利率波动最大，过后通常回归。",
+          "long_term": "长期：逆回购是日常工具，不构成趋势信号。"
+        },
+        "layers": {
+          "surface": "表层：3000 亿元、净投放 1200 亿元。",
+          "deep": "深层：要看的是 DR007 与政策利率的偏离度，而不是单次操作规模。偏离收窄说明流动性管理有效，持续偏离才说明有结构性缺口。"
+        },
+        "people_impact": {
+          "affected": "短期理财持有人、需要月末放款的企业",
+          "short_term": "资金面偏紧缓解",
+          "long_term": "对个人影响有限，主要是机构层面",
+          "what_to_check": "央行公开市场业务公告、银行间资金利率"
+        },
+        "confidence": "medium",
+        "evidence_gap": "缺少当日 DR007 收盘数据，无法判断偏离程度",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-001",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "离岸人民币兑美元升破 7.05，创近半年新高",
+      "one_liner": "美元走弱叠加结汇需求，人民币汇率阶段性走强。",
+      "category": "汇率与债市",
+      "category_color": "#0891b2",
+      "pub_time": "2026-11-29 21:30:00",
+      "tags": [
+        "汇率与债市",
+        "人民币",
+        "离岸",
+        "7.05"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.6,
+        "accuracy": 8.4,
+        "authority": 8.2,
+        "impact": 7.4,
+        "total": 74.0,
+        "reasons": [
+          "2 个独立信源相互印证"
+        ]
+      },
+      "details": "据华尔街见闻等 2 家来源公开报道：离岸人民币兑美元汇率升破 7.05，为近半年新高。报道提及，美元指数走弱与年末结汇需求是主要推动因素。汇率波动受多重因素影响，具体报价以银行间市场为准。",
+      "sources": [
+        {
+          "name": "华尔街见闻",
+          "url": "https://wallstcn.com/",
+          "pub_time": "2026-11-29 21:20:00",
+          "authority": 8.5,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/",
+          "pub_time": "2026-11-29 21:35:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "缺少结汇与跨境资金流动数据，驱动因素判断待验证",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "汇率短期走强更多是美元回落与结汇的季节性因素，不宜外推为趋势。",
+        "by_sector": [
+          {
+            "sector": "出口企业",
+            "direction": "利空",
+            "short_term": "结汇价格改善但报价竞争力下降",
+            "long_term": "取决于订单币种结构"
+          },
+          {
+            "sector": "进口企业",
+            "direction": "利好",
+            "short_term": "采购成本下降",
+            "long_term": "取决于美元计价比例"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "有换汇需求的家庭",
+            "effect": "换汇成本下降",
+            "action_hint": "建议分批操作，避免追涨杀跌"
+          },
+          {
+            "group": "出口企业主",
+            "effect": "结汇窗口改善",
+            "action_hint": "建议核对远期结汇与订单币种"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：年末结汇需求集中，汇率易升难跌。",
+          "long_term": "长期：汇率由中美利差与贸易顺差共同决定，单月波动不代表趋势。"
+        },
+        "layers": {
+          "surface": "表层：7.05、半年新高。",
+          "deep": "深层：年末结汇是季节性因素，真正决定中期方向的是中美利差与出口结汇意愿。企业如果持续选择持汇，汇率走强就难以延续。"
+        },
+        "people_impact": {
+          "affected": "有换汇需求的家庭、出口与进口企业",
+          "short_term": "换汇成本下降，出口报价竞争力略降",
+          "long_term": "汇率双向波动成为常态，企业需做套保",
+          "what_to_check": "人民币中间价、银行远期结汇报价"
+        },
+        "confidence": "medium",
+        "evidence_gap": "缺少结汇与跨境资金流动数据，驱动因素判断待验证",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-fin-004",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "某厂商折叠屏新机预约量破百万，供应链备货受关注",
+      "one_liner": "新机发布后预约量快速破百万，市场关注铰链与屏幕供应能力。",
+      "category": "科技企业",
+      "category_color": "#dc2626",
+      "pub_time": "2026-11-29 19:50:00",
+      "tags": [
+        "科技企业",
+        "折叠屏",
+        "预约",
+        "供应链"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": true,
+      "heat_score": 6,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 7.0,
+        "accuracy": 7.0,
+        "authority": 6.6,
+        "impact": 7.2,
+        "total": 72.5,
+        "reasons": [
+          "2 个独立信源相互印证",
+          "高热但非政策新闻，按热度加成收录（受配额限制）"
+        ]
+      },
+      "details": "据 IT之家等 2 家来源公开报道：某厂商折叠屏新机开启预约后，预约量突破百万，市场关注铰链、柔性屏等关键部件的供应能力。报道提及，实际销量与预约量可能存在差异。本条为产品类信息，具体销量以厂商公告为准。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/",
+          "pub_time": "2026-11-29 19:30:00",
+          "authority": 7.0,
+          "role": "补充报道",
+          "translated": false
+        },
+        {
+          "name": "cnBeta",
+          "url": "https://www.cnbeta.com.tw/",
+          "pub_time": "2026-11-29 20:00:00",
+          "authority": 6.8,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "medium",
+      "evidence_gap": "预约量不等于销量，缺少首销与退货数据",
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "预约量是营销指标，不是销量；真正值得看的是首销后的退货率与复购口碑。",
+        "by_sector": [
+          {
+            "sector": "消费电子",
+            "direction": "利好",
+            "short_term": "折叠屏渗透率提升",
+            "long_term": "取决于价格与耐用性"
+          },
+          {
+            "sector": "供应链",
+            "direction": "利好",
+            "short_term": "铰链与柔性屏订单增加",
+            "long_term": "产能爬坡是瓶颈"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "消费者",
+            "effect": "折叠屏选择增多",
+            "action_hint": "建议关注铰链寿命与保修条款"
+          },
+          {
+            "group": "供应链从业者",
+            "effect": "订单增加",
+            "action_hint": "建议关注产能与良率"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：首销数据与口碑会快速出炉。",
+          "long_term": "长期：折叠屏能否从「尝鲜」走向「主力机」，取决于重量与价格。"
+        },
+        "layers": {
+          "surface": "表层：预约破百万、铰链、柔性屏。",
+          "deep": "深层：折叠屏的核心成本在铰链与屏幕，良率决定价格。预约量能造势，但能不能盈利要看供应链的良率曲线。"
+        },
+        "people_impact": {
+          "affected": "消费者、供应链从业者",
+          "short_term": "首销口碑与退货率待观察",
+          "long_term": "折叠屏价格下探，渗透率提升",
+          "what_to_check": "厂商首销公告、第三方拆解与耐用性测试"
+        },
+        "confidence": "medium",
+        "evidence_gap": "预约量不等于销量，缺少首销与退货数据",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261129-tech-002",
+      "date": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 17:01:16",
+  "is_demo": true,
+  "meta": {
+    "count": 2,
+    "avg_score": 94.8,
+    "top_category": "国务院部署",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "国务院常务会议部署进一步降低全社会物流成本",
+      "one_liner": "会议提出优化运输结构、清理不合理收费、推进多式联运等举措。",
+      "category": "国务院部署",
+      "category_color": "#dc2626",
+      "pub_time": "2026-11-30 19:10:00",
+      "tags": [
+        "国务院部署",
+        "物流成本",
+        "多式联运"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "国务院部署"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.8,
+        "accuracy": 9.4,
+        "authority": 10.0,
+        "impact": 9.2,
+        "total": 94.5,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国政府网等 3 家来源公开报道：国务院常务会议部署进一步降低全社会物流成本，提出优化运输结构、清理规范不合理收费、推进多式联运与信息互联等举措，并要求相关部门明确分工与时间表。新华社报道提及，会议同时听取了落实情况汇报。具体举措以会议通稿为准。",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/",
+          "pub_time": "2026-11-30 19:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/",
+          "pub_time": "2026-11-30 19:05:00",
+          "authority": 9.8,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "人民网",
+          "url": "http://www.people.com.cn/",
+          "pub_time": "2026-11-30 19:20:00",
+          "authority": 9.3,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "降物流成本是少见的「企业端与居民端同时受益」的政策方向，难点在公路收费与地方利益。",
+        "by_sector": [
+          {
+            "sector": "物流与快递",
+            "direction": "利好",
+            "short_term": "通行与中转成本有望下降",
+            "long_term": "取决于收费清理的实际执行力度"
+          },
+          {
+            "sector": "制造业",
+            "direction": "利好",
+            "short_term": "运输成本占比高的行业受益更明显",
+            "long_term": "影响幅度取决于区域与品类"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "普通消费者",
+            "effect": "部分商品价格与快递费有下行空间",
+            "action_hint": "建议关注电商与快递的调价公告"
+          },
+          {
+            "group": "货车司机与物流从业者",
+            "effect": "通行费与执法环境可能改善",
+            "action_hint": "建议核对本地通行费与超限认定标准"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：会议通稿发布后，物流板块情绪先反应。",
+          "long_term": "长期：物流成本占 GDP 比重的下降，是统一大市场建设的关键指标。"
+        },
+        "layers": {
+          "surface": "表层：会议、举措数量、部门分工。",
+          "deep": "深层：物流成本高的根源往往不是运输效率，而是地方收费与重复检查。会议点名「清理不合理收费」，触动的正是这部分利益。"
+        },
+        "people_impact": {
+          "affected": "消费者、货车司机、物流与制造企业",
+          "short_term": "部分线路通行与中转费用可能下调",
+          "long_term": "全社会物流成本占比下降，商品价格获得下行空间",
+          "what_to_check": "国务院常务会议通稿、各省通行费与收费清理公告"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-pol-001",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "国务院印发《关于促进服务消费高质量发展的意见》",
+      "one_liner": "围绕文旅、养老、育幼、家政等领域提出扩大服务消费的具体举措。",
+      "category": "中央政策",
+      "category_color": "#be185d",
+      "pub_time": "2026-11-30 11:00:00",
+      "tags": [
+        "中央政策",
+        "服务消费",
+        "文旅",
+        "养老"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "中央政策"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 9.8,
+        "accuracy": 9.5,
+        "authority": 10.0,
+        "impact": 9.4,
+        "total": 95.0,
+        "reasons": [
+          "3 个独立信源相互印证",
+          "含官方/一手出处",
+          "中国境内政策，按版本偏好加权"
+        ]
+      },
+      "details": "据中国政府网等 3 家来源公开报道：国务院印发《关于促进服务消费高质量发展的意见》，围绕文旅、养老、育幼、家政、体育等领域提出扩大服务消费的举措，包括放宽准入、完善标准、优化支付与休假衔接等。新华社报道提及，意见要求各地区结合实际制定配套措施。具体条款以文件原文为准。",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/",
+          "pub_time": "2026-11-30 10:50:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/",
+          "pub_time": "2026-11-30 10:55:00",
+          "authority": 9.8,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "经济日报",
+          "url": "http://www.ce.cn/",
+          "pub_time": "2026-11-30 11:15:00",
+          "authority": 8.8,
+          "role": "补充报道",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 3,
+        "consistency": "一致",
+        "conflicts": []
+      },
+      "confidence": "high",
+      "evidence_gap": null,
+      "warnings": [],
+      "is_demo": true,
+      "interpretation": {
+        "status": "ready",
+        "summary": "服务消费的堵点不在需求，而在供给质量与准入限制，放宽准入比发补贴更关键。",
+        "by_sector": [
+          {
+            "sector": "文旅与体育",
+            "direction": "利好",
+            "short_term": "准入放宽带来供给增加",
+            "long_term": "取决于地方配套与用地政策"
+          },
+          {
+            "sector": "养老与家政",
+            "direction": "利好",
+            "short_term": "标准化与培训支持提升供给质量",
+            "long_term": "人力短缺仍是长期约束"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "有娃家庭",
+            "effect": "托育与家政服务选择增多",
+            "action_hint": "建议核对本地普惠托育机构名单与收费标准"
+          },
+          {
+            "group": "退休人群",
+            "effect": "养老服务供给改善",
+            "action_hint": "建议核对社区养老服务的申请条件"
+          },
+          {
+            "group": "服务业从业者",
+            "effect": "岗位与培训机会增加",
+            "action_hint": "建议关注本地技能培训补贴政策"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "短期：地方配套措施会在一个季度内陆续出台。",
+          "long_term": "长期：服务消费占比提升是消费结构转型的主线，但需要收入预期支撑。"
+        },
+        "layers": {
+          "surface": "表层：意见、领域清单、放宽准入。",
+          "deep": "深层：商品消费已经相对饱和，服务消费的瓶颈是「供给不足 + 标准缺失」。放宽准入等于把供给端的闸门打开，但价格与质量能否同步改善，要看监管能力。"
+        },
+        "people_impact": {
+          "affected": "有娃家庭、退休人群、服务业从业者",
+          "short_term": "本地服务供给与补贴政策陆续落地",
+          "long_term": "服务消费占比提升，相关岗位需求增长",
+          "what_to_check": "国务院文件原文、本省配套实施细则"
+        },
+        "confidence": "high",
+        "evidence_gap": null,
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成任何投资建议。"
+      },
+      "id": "20261130-pol-002",
+      "date": "2026-11-30"
+    }
+  ],
+  "edition": {
+    "id": "politics",
+    "name": "时政",
+    "icon": "§",
+    "color": "#be185d",
+    "tagline": "官方政策发布与部署",
+    "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。"
+  }
+}
