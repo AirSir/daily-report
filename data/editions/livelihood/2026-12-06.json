@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06 07:01:06",
+  "is_demo": false,
+  "meta": {
+    "count": 2,
+    "avg_score": 83.2,
+    "top_category": "综合要闻",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "靶向发力 精准问效 ——财政部甘肃监管局扎实开展高海拔地区医疗服务能力提升绩效评价",
+      "one_liner": "靶向发力 精准问效 ——财政部甘肃监管局扎实开展高海拔地区医疗服务能力提升绩效评价",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "综合要闻",
+        "政策"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.7,
+        "authority": 10.0,
+        "impact": 6.0,
+        "total": 83.4,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 55 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：靶向发力 精准问效 ——财政部甘肃监管局扎实开展高海拔地区医疗服务能力提升绩效评价。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://gs.mof.gov.cn/dcyj/202611/t20261117_4004851.htm",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-live-001",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "财政部有关负责人就“1+10”对话会答记者问",
+      "one_liner": "财政部有关负责人就“1+10”对话会答记者问",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-03 00:00:00",
+      "tags": [
+        "综合要闻",
+        "政策",
+        "10",
+        "1"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 6.0,
+        "total": 83.0,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 79 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部有关负责人就“1+10”对话会答记者问。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://www.mof.gov.cn/202612/t20261203_4005820.htm",
+          "pub_time": "2026-12-03 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-live-002",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "livelihood",
+    "name": "民生",
+    "icon": "☗",
+    "color": "#059669",
+    "tagline": "政策如何影响你我的日子",
+    "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。"
+  }
+}

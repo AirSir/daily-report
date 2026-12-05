@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 18:01:05",
-  "latest_date": "2026-12-05",
+  "generated_at": "2026-12-06 07:01:06",
+  "latest_date": "2026-12-06",
   "dates": [
     "2026-11-28",
     "2026-11-29",
@@ -9,7 +9,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "date_meta": {
     "2026-11-28": {
@@ -97,15 +98,26 @@
       }
     },
     "2026-12-05": {
-      "count": 10,
-      "avg_score": 75.6,
+      "count": 13,
+      "avg_score": 71.3,
       "top_category": "综合要闻",
       "is_demo": false,
       "by_edition": {
         "politics": 4,
-        "livelihood": 2,
+        "livelihood": 3,
         "finance": 2,
-        "tech": 2
+        "tech": 4
+      }
+    },
+    "2026-12-06": {
+      "count": 8,
+      "avg_score": 81.5,
+      "top_category": "宏观政策",
+      "is_demo": false,
+      "by_edition": {
+        "finance": 4,
+        "politics": 2,
+        "livelihood": 2
       }
     }
   },
@@ -117,8 +129,8 @@
       "color": "#1d4ed8",
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
-      "count": 34,
-      "avg_score": 88.0,
+      "count": 38,
+      "avg_score": 87.2,
       "categories": [
         "宏观政策",
         "宏观数据",
@@ -136,8 +148,8 @@
       "color": "#4f46e5",
       "tagline": "产业政策与科技监管",
       "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。",
-      "count": 22,
-      "avg_score": 80.3,
+      "count": 24,
+      "avg_score": 77.9,
       "categories": [
         "产业政策",
         "人工智能",
@@ -157,8 +169,8 @@
       "color": "#be185d",
       "tagline": "官方政策发布与部署",
       "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。",
-      "count": 22,
-      "avg_score": 93.0,
+      "count": 24,
+      "avg_score": 92.3,
       "categories": [
         "中央政策",
         "国务院部署",
@@ -176,8 +188,8 @@
       "color": "#059669",
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
-      "count": 21,
-      "avg_score": 88.6,
+      "count": 24,
+      "avg_score": 87.1,
       "categories": [
         "社保与养老",
         "医保与医疗",
@@ -194,7 +206,7 @@
       {
         "name": "宏观政策",
         "color": "#1d4ed8",
-        "count": 17
+        "count": 20
       },
       {
         "name": "宏观数据",
@@ -204,7 +216,7 @@
       {
         "name": "金融监管",
         "color": "#7c3aed",
-        "count": 6
+        "count": 7
       },
       {
         "name": "汇率与债市",
@@ -236,7 +248,7 @@
       {
         "name": "人工智能",
         "color": "#7c3aed",
-        "count": 4
+        "count": 5
       },
       {
         "name": "半导体与算力",
@@ -271,7 +283,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 4
+        "count": 5
       }
     ],
     "politics": [
@@ -288,7 +300,7 @@
       {
         "name": "部委发布",
         "color": "#7c3aed",
-        "count": 5
+        "count": 6
       },
       {
         "name": "法治与规章",
@@ -308,7 +320,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 1
+        "count": 2
       }
     ],
     "livelihood": [
@@ -325,7 +337,7 @@
       {
         "name": "教育与就业",
         "color": "#4f46e5",
-        "count": 8
+        "count": 9
       },
       {
         "name": "住房与公积金",
@@ -345,7 +357,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 2
+        "count": 4
       }
     ]
   },
@@ -358,7 +370,7 @@
     {
       "name": "宏观政策",
       "color": "#64748b",
-      "count": 17
+      "count": 20
     },
     {
       "name": "法治与规章",
@@ -378,12 +390,12 @@
     {
       "name": "教育与就业",
       "color": "#64748b",
-      "count": 8
+      "count": 9
     },
     {
       "name": "金融监管",
       "color": "#64748b",
-      "count": 6
+      "count": 7
     },
     {
       "name": "热点观察",
@@ -393,7 +405,7 @@
     {
       "name": "部委发布",
       "color": "#64748b",
-      "count": 5
+      "count": 6
     },
     {
       "name": "宏观数据",
@@ -463,12 +475,12 @@
     {
       "name": "综合要闻",
       "color": "#64748b",
-      "count": 8
+      "count": 12
     },
     {
       "name": "人工智能",
       "color": "#64748b",
-      "count": 4
+      "count": 5
     },
     {
       "name": "对外开放",
@@ -492,8 +504,8 @@
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "stats": {
-    "total_articles": 99,
-    "days": 8,
-    "avg_score": 87.5
+    "total_articles": 110,
+    "days": 9,
+    "avg_score": 86.2
   }
 }
