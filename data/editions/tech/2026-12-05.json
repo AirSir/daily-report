@@ -1,23 +1,22 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 07:30:22",
+  "generated_at": "2026-12-05 18:01:04",
   "is_demo": false,
   "meta": {
-    "count": 4,
-    "avg_score": 50.4,
+    "count": 2,
+    "avg_score": 50.0,
     "top_category": "综合要闻",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "articles": [
     {
-      "title": "主要加密行业政治捐款方借给特朗普媒体 4.5 亿美元用于偿债",
-      "one_liner": "Coinbase 与 Blockchain.com 通过关联公司合计向特朗普媒体借出 4.5 亿美元，帮助其偿还与比特币投资相关的债务",
+      "title": "中国多家顶级高尔夫球场在“最大规模”整治中突然关闭",
+      "one_liner": "高尔夫与北京的关系长期微妙：一方面希望培养国际冠军，另一方面限制高尔夫球场开发",
       "category": "综合要闻",
       "category_color": "#64748b",
-      "pub_time": "2026-12-03 16:13:18",
+      "pub_time": "2026-12-04 05:17:33",
       "tags": [
-        "综合要闻",
-        "4.5"
+        "综合要闻"
       ],
       "edition": "tech",
       "edition_name": "科技",
@@ -30,27 +29,27 @@
       "language": "zh",
       "original_language": "en",
       "translated": true,
-      "title_original": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "summary_original": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+      "title_original": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "summary_original": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
       "score": {
         "credibility": 8.0,
-        "accuracy": 7.1,
+        "accuracy": 6.2,
         "authority": 7.5,
         "impact": 6.0,
-        "total": 52.3,
+        "total": 50.4,
         "reasons": [
           "原文为英文报道，已译成中文并降权（境内政策优先）",
           "来源为境外媒体，按版本偏好降权",
           "全部信源均为境外英文媒体",
-          "发布时间距今约 39 小时，时效轻微衰减"
+          "发布时间距今约 37 小时，时效轻微衰减"
         ]
       },
-      "details": "据 CNBC · Markets公开报道：Coinbase 与 Blockchain.com 通过关联公司合计向特朗普媒体借出 4.5 亿美元，帮助其偿还与比特币投资相关的债务。",
+      "details": "据 CNBC · Markets公开报道：高尔夫与北京的关系长期微妙：一方面希望培养国际冠军，另一方面限制高尔夫球场开发。",
       "sources": [
         {
           "name": "CNBC · Markets",
-          "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "pub_time": "2026-12-03 16:13:18",
+          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+          "pub_time": "2026-12-04 05:17:33",
           "authority": 8.5,
           "role": "境外交叉",
           "translated": true
@@ -130,11 +129,11 @@
       }
     },
     {
-      "title": "中国多家顶级高尔夫球场在“最大规模”整治中突然关闭",
-      "one_liner": "高尔夫与北京的关系长期微妙：一方面希望培养国际冠军，另一方面限制高尔夫球场开发",
+      "title": "国会作证后，黄仁勋再次离开英伟达的概率上升",
+      "one_liner": "黄仁勋因与前 Megaspeed 高管 Alice Huang 的关系，遭到两党议员的严厉质询",
       "category": "综合要闻",
       "category_color": "#64748b",
-      "pub_time": "2026-12-04 05:17:33",
+      "pub_time": "2026-12-04 22:49:18",
       "tags": [
         "综合要闻"
       ],
@@ -149,27 +148,27 @@
       "language": "zh",
       "original_language": "en",
       "translated": true,
-      "title_original": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-      "summary_original": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+      "title_original": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "summary_original": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
       "score": {
         "credibility": 8.0,
         "accuracy": 6.2,
         "authority": 7.5,
-        "impact": 6.0,
-        "total": 51.4,
+        "impact": 5.0,
+        "total": 49.5,
         "reasons": [
           "原文为英文报道，已译成中文并降权（境内政策优先）",
           "来源为境外媒体，按版本偏好降权",
           "全部信源均为境外英文媒体",
-          "发布时间距今约 26 小时，时效轻微衰减"
+          "发布时间距今约 19 小时，时效轻微衰减"
         ]
       },
-      "details": "据 CNBC · Markets公开报道：高尔夫与北京的关系长期微妙：一方面希望培养国际冠军，另一方面限制高尔夫球场开发。",
+      "details": "据 CNBC · Markets公开报道：黄仁勋因与前 Megaspeed 高管 Alice Huang 的关系，遭到两党议员的严厉质询。",
       "sources": [
         {
           "name": "CNBC · Markets",
-          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-          "pub_time": "2026-12-04 05:17:33",
+          "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "pub_time": "2026-12-04 22:49:18",
           "authority": 8.5,
           "role": "境外交叉",
           "translated": true
@@ -245,243 +244,6 @@
         },
         "confidence": "low",
         "evidence_gap": "来源为境外单一媒体，未取得具体球场名单、关停依据与官方文件；“最大规模”的表述为媒体说法，未经官方确认。",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "国会作证后，黄仁勋再次离开英伟达的概率上升",
-      "one_liner": "黄仁勋因与前 Megaspeed 高管 Alice Huang 的关系，遭到两党议员的严厉质询",
-      "category": "综合要闻",
-      "category_color": "#64748b",
-      "pub_time": "2026-12-04 22:49:18",
-      "tags": [
-        "综合要闻"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "en",
-      "translated": true,
-      "title_original": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "summary_original": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 6.2,
-        "authority": 7.5,
-        "impact": 5.0,
-        "total": 50.5,
-        "reasons": [
-          "原文为英文报道，已译成中文并降权（境内政策优先）",
-          "来源为境外媒体，按版本偏好降权",
-          "全部信源均为境外英文媒体"
-        ]
-      },
-      "details": "据 CNBC · Markets公开报道：黄仁勋因与前 Megaspeed 高管 Alice Huang 的关系，遭到两党议员的严厉质询。",
-      "sources": [
-        {
-          "name": "CNBC · Markets",
-          "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "pub_time": "2026-12-04 22:49:18",
-          "authority": 8.5,
-          "role": "境外交叉",
-          "translated": true
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实",
-        "英文原文"
-      ],
-      "is_demo": false,
-      "id": "20261205-tech-003",
-      "date": "2026-12-05",
-      "interpretation": {
-        "status": "ready",
-        "summary": "黄仁勋因与前 Megaspeed 高管的关系在国会作证后遭两党质询，市场对其再度离开英伟达的押注上升，核心风险是公司治理与对华业务合规，而非技术路线。",
-        "by_sector": [
-          {
-            "sector": "半导体与人工智能算力",
-            "direction": "利空",
-            "short_term": "治理不确定性会放大股价波动与供应链谈判的不确定。",
-            "long_term": "美国对华出口管制的合规审查趋严，头部公司的政治风险溢价上升。"
-          },
-          {
-            "sector": "人工智能应用与云服务",
-            "direction": "中性",
-            "short_term": "算力供给格局短期不变。",
-            "long_term": "若治理动荡影响产品路线与交付节奏，下游议价与替代评估会增加。"
-          },
-          {
-            "sector": "服务器与代工供应链",
-            "direction": "中性",
-            "short_term": "订单未变，但客户会关注治理稳定性。",
-            "long_term": "供应链多元化诉求进一步增强。"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "科技股投资者",
-            "effect": "个股波动更多由政治与治理消息驱动。",
-            "action_hint": "查阅公司公告与美国国会听证记录，区分传闻与正式披露。"
-          },
-          {
-            "group": "人工智能与半导体从业者",
-            "effect": "行业不确定性上升，但对人才需求影响有限。",
-            "action_hint": "关注出口管制清单与合规要求的更新。"
-          },
-          {
-            "group": "依赖算力采购的企业",
-            "effect": "采购合同的交付与合规条款需更谨慎。",
-            "action_hint": "核对供应合同中的合规与不可抗力条款。"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "1 天~1 个季度内看听证后续与公司回应。",
-          "long_term": "1 年以上看对华出口管制与公司治理结构是否发生实质变化。"
-        },
-        "layers": {
-          "surface": "一场国会听证引发的人事猜测。",
-          "deep": "中美人工智能竞争把芯片公司推到政治前台，企业领导人的个人关系被纳入国家安全叙事，治理风险与技术风险开始难分。"
-        },
-        "people_impact": {
-          "affected": "科技股投资者、算力采购企业",
-          "short_term": "消息面波动加剧，短期定价受情绪影响。",
-          "long_term": "头部芯片公司的政治风险成为长期估值变量，供应链去单一化加速。",
-          "what_to_check": "英伟达的公司公告与美国国会相关听证记录、以及美国商务部出口管制最新清单。"
-        },
-        "confidence": "low",
-        "evidence_gap": "来源为境外单一媒体，未取得听证记录原文与公司正式回应；“离开概率上升”来自预测市场，非事实。",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "比特币对人工智能：资本争夺战内幕",
-      "one_liner": "比特币本轮熊市可能反映华尔街正在发生的更大格局变化",
-      "category": "人工智能",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-03 12:00:01",
-      "tags": [
-        "人工智能"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "en",
-      "translated": true,
-      "title_original": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "summary_original": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 6.1,
-        "authority": 7.5,
-        "impact": 5.0,
-        "total": 47.3,
-        "reasons": [
-          "原文为英文报道，已译成中文并降权（境内政策优先）",
-          "来源为境外媒体，按版本偏好降权",
-          "全部信源均为境外英文媒体",
-          "发布时间距今约 44 小时，时效轻微衰减"
-        ]
-      },
-      "details": "据 CNBC · Markets公开报道：比特币本轮熊市可能反映华尔街正在发生的更大格局变化。",
-      "sources": [
-        {
-          "name": "CNBC · Markets",
-          "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-          "pub_time": "2026-12-03 12:00:01",
-          "authority": 8.5,
-          "role": "境外交叉",
-          "translated": true
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实",
-        "英文原文"
-      ],
-      "is_demo": false,
-      "id": "20261205-tech-004",
-      "date": "2026-12-05",
-      "interpretation": {
-        "status": "ready",
-        "summary": "比特币走弱被解读为与人工智能争夺资本的直接结果，说明当前市场对风险资产的资金分配正从加密转向人工智能基础设施。",
-        "by_sector": [
-          {
-            "sector": "加密资产",
-            "direction": "利空",
-            "short_term": "资金分流与情绪走弱叠加，波动放大。",
-            "long_term": "若人工智能资本开支周期延续，加密资产的边际资金来源受限。"
-          },
-          {
-            "sector": "人工智能基础设施（数据中心、电力、芯片）",
-            "direction": "利好",
-            "short_term": "资本与订单继续向算力基础设施集中。",
-            "long_term": "需警惕资本开支过热后的回报率检验。"
-          },
-          {
-            "sector": "资产管理",
-            "direction": "中性",
-            "short_term": "产品发行与配置向人工智能主题倾斜。",
-            "long_term": "主题集中度上升，组合分散度的价值重新被重视。"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "加密资产投资者",
-            "effect": "面对的是资金被抽走的流动性问题，而非单纯的行业利空。",
-            "action_hint": "关注资金流向数据与相关基金申赎情况，而非只看价格。"
-          },
-          {
-            "group": "人工智能主题投资者",
-            "effect": "短期受益于资金集中。",
-            "action_hint": "核对相关公司的资本开支与现金流数据，评估回报兑现节奏。"
-          },
-          {
-            "group": "科技从业者",
-            "effect": "行业资源向人工智能倾斜，职业机会结构变化。",
-            "action_hint": "跟踪主要云厂商资本开支指引与招聘方向。"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "1 天~1 个季度内资金分流格局延续。",
-          "long_term": "1 年以上看人工智能投资的回报能否支撑当前资本开支强度。"
-        },
-        "layers": {
-          "surface": "比特币下跌、人工智能相关资产受追捧。",
-          "deep": "这是同一笔风险预算内部的再分配：当人工智能提供更明确的资本开支叙事，纯叙事型资产的边际资金就会枯竭，价格反映的是资金排序而非各自基本面。"
-        },
-        "people_impact": {
-          "affected": "加密资产投资者、人工智能主题投资者",
-          "short_term": "两类资产走势分化加剧，追涨杀跌风险上升。",
-          "long_term": "资产配置需要重新评估主题集中度与相关性假设。",
-          "what_to_check": "主要资产管理机构的资金流向报告与云厂商资本开支指引。"
-        },
-        "confidence": "low",
-        "evidence_gap": "来源为境外单一媒体评论，未提供资金流向的量化数据；因果关系为媒体与分析人士解读，非可验证事实。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }

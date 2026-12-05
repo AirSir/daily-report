@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 07:30:22",
+  "generated_at": "2026-12-05 18:01:04",
   "is_demo": false,
   "meta": {
-    "count": 3,
-    "avg_score": 72.4,
+    "count": 2,
+    "avg_score": 77.3,
     "top_category": "综合要闻",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -18,8 +18,8 @@
       "tags": [
         "综合要闻",
         "政策",
-        "12",
-        "90"
+        "90",
+        "12"
       ],
       "edition": "livelihood",
       "edition_name": "民生",
@@ -41,12 +41,12 @@
         "accuracy": 5.5,
         "authority": 10.0,
         "impact": 7.0,
-        "total": 86.0,
+        "total": 85.0,
         "reasons": [
           "含官方/一手出处",
           "中国境内政策/官方发布，按版本偏好加权",
           "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 80 小时，时效轻微衰减"
+          "发布时间距今约 90 小时，时效轻微衰减"
         ]
       },
       "details": "公开信息显示：财政部将于12月在香港发行90亿元人民币国债。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
@@ -162,11 +162,11 @@
         "accuracy": 4.8,
         "authority": 10.0,
         "impact": 5.0,
-        "total": 70.6,
+        "total": 69.6,
         "reasons": [
           "含官方/一手出处",
           "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 32 小时，时效轻微衰减"
+          "发布时间距今约 42 小时，时效轻微衰减"
         ]
       },
       "details": "公开信息显示：2026年11月下旬流通领域重要生产资料市场价格变动情况。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
@@ -249,118 +249,6 @@
         },
         "confidence": "low",
         "evidence_gap": "仅有标题与原文链接，未取得分品种价格涨跌幅数据；单源未交叉验证。",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "2026年全国“宪法宣传周”活动将启动",
-      "one_liner": "2026年全国“宪法宣传周”活动将启动",
-      "category": "教育与就业",
-      "category_color": "#4f46e5",
-      "pub_time": "2026-11-29 00:00:00",
-      "tags": [
-        "教育与就业",
-        "2026"
-      ],
-      "edition": "livelihood",
-      "edition_name": "民生",
-      "edition_color": "#059669",
-      "edition_icon": "☗",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 10.0,
-        "accuracy": 4.8,
-        "authority": 10.0,
-        "impact": 5.0,
-        "total": 60.6,
-        "reasons": [
-          "含官方/一手出处",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 152 小时，时效轻微衰减"
-        ]
-      },
-      "details": "公开信息显示：2026年全国“宪法宣传周”活动将启动。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
-      "sources": [
-        {
-          "name": "教育部 · 政策与要闻",
-          "url": "http://www.moe.gov.cn/202611/t20261130_1460018.html",
-          "pub_time": "2026-11-29 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261205-live-003",
-      "date": "2026-12-05",
-      "interpretation": {
-        "status": "ready",
-        "summary": "2026 年全国“宪法宣传周”活动将启动，由教育系统参与组织，属于年度例行普法安排，对学校教育与公共服务流程有轻微影响。",
-        "by_sector": [
-          {
-            "sector": "教育（中小学、高校）",
-            "direction": "中性",
-            "short_term": "学校需安排普法宣传、主题活动与课程融入。",
-            "long_term": "法治教育在课程与考核中的比重趋于稳定化。"
-          },
-          {
-            "sector": "公共法律服务",
-            "direction": "中性",
-            "short_term": "宣传周期间咨询、宣讲需求上升。",
-            "action_hint": "关注本地司法行政部门的普法活动安排。"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "学生与家长",
-            "effect": "学校会组织宪法学习与主题活动，课业安排略有调整。",
-            "action_hint": "以学校通知为准，无需额外准备。"
-          },
-          {
-            "group": "教师",
-            "effect": "需承担普法活动组织与课程融入工作。",
-            "action_hint": "查阅教育部门发布的宣传周活动方案与教学素材。"
-          },
-          {
-            "group": "社区与企事业单位",
-            "effect": "可能被组织参加普法宣讲。",
-            "action_hint": "关注本地司法行政部门与单位通知。"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "1 天~1 个季度内集中在宣传周期间。",
-          "long_term": "1 年以上看普法是否进一步制度化进课程。"
-        },
-        "layers": {
-          "surface": "一年一度的宪法宣传周启动。",
-          "deep": "普法从集中宣传转向课程与日常治理的嵌入，形式化活动之外更看是否形成常态化机制。"
-        },
-        "people_impact": {
-          "affected": "学生与家长、教师",
-          "short_term": "学校活动安排增加，正常教学秩序不受实质影响。",
-          "long_term": "法治教育内容在课程体系中更稳定。",
-          "what_to_check": "教育部及本地教育、司法行政部门发布的 2026 年宪法宣传周活动通知。"
-        },
-        "confidence": "low",
-        "evidence_gap": "仅有标题与原文链接，未取得活动方案、参与范围与具体安排；单源未交叉验证。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
