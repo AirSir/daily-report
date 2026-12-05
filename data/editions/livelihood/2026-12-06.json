@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 07:01:34",
+  "generated_at": "2026-12-06 07:02:22",
   "is_demo": false,
   "meta": {
     "count": 2,
@@ -72,22 +72,62 @@
       "id": "20261206-live-001",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部甘肃监管局对高海拔地区医疗服务能力提升开展绩效评价，指向财政资金使用效果的事后核查，而非新增投入。",
+        "by_sector": [
+          {
+            "sector": "基层医疗服务",
+            "direction": "中性",
+            "short_term": "绩效评价属监督环节，不直接增加医疗资源",
+            "long_term": "评价结果可能影响后续资金分配与项目安排"
+          },
+          {
+            "sector": "财政资金绩效管理",
+            "direction": "中性",
+            "short_term": "监管局开展现场评价，被评单位需准备资料",
+            "long_term": "绩效导向的资金分配机制进一步强化"
+          },
+          {
+            "sector": "医疗设备与信息化供应",
+            "direction": "中性",
+            "short_term": "评价聚焦已投入项目，新增采购不确定",
+            "long_term": "若评价发现短板，后续补短板采购可能增加"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "高海拔地区居民",
+            "effect": "服务能力提升的持续性取决于评价后的整改与投入",
+            "action_hint": "建议关注本地卫健部门公开的服务能力建设信息"
+          },
+          {
+            "group": "基层医疗机构与医务人员",
+            "effect": "需配合绩效评价提供台账与数据",
+            "action_hint": "建议核对专项资金管理办法与绩效指标口径"
+          },
+          {
+            "group": "患者与家属",
+            "effect": "短期就医流程无变化",
+            "action_hint": "建议以本地医院公示的科室与转诊安排为准"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "绩效评价实施阶段，被评单位承担资料准备工作",
+          "long_term": "评价结果与后续资金安排挂钩，影响基层医疗投入结构"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一次绩效评价工作报道",
+          "deep": "财政资金从重分配到重效果，监管局属地化监督承担核查职能"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "高海拔地区居民、基层医疗机构与医务人员",
+          "short_term": "就医与报销口径不变，机构端增加评价配合工作",
+          "long_term": "基层服务能力补短板的方向由评价结果决定",
+          "what_to_check": "财政部甘肃监管局与甘肃省卫健委公开的绩效评价与整改信息"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少评价范围、资金规模、评价结论",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -155,22 +195,62 @@
       "id": "20261206-live-002",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部负责人就“1+10”对话会答记者问，属对外经济沟通的政策吹风，具体政策内容需以问答原文为准。",
+        "by_sector": [
+          {
+            "sector": "宏观经济政策沟通",
+            "direction": "中性",
+            "short_term": "对外释疑，稳定国际机构与市场预期",
+            "long_term": "常态化对话机制有助于降低政策误读"
+          },
+          {
+            "sector": "跨境投资与外贸企业",
+            "direction": "中性",
+            "short_term": "关注问答中涉及的关税、投资与宏观政策表述",
+            "long_term": "沟通机制影响外部对中国政策的预期形成"
+          },
+          {
+            "sector": "金融机构研究部门",
+            "direction": "中性",
+            "short_term": "提供政策口径参考",
+            "long_term": "无直接业务影响"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "外贸与出口企业主",
+            "effect": "需以答问原文判断是否有具体措施",
+            "action_hint": "建议核对财政部官网答记者问全文"
+          },
+          {
+            "group": "跨境投资者",
+            "effect": "短期属预期管理，无具体操作变化",
+            "action_hint": "建议跟踪后续部委配套文件"
+          },
+          {
+            "group": "普通居民",
+            "effect": "直接影响很小",
+            "action_hint": "建议以官方发布为准，避免依据二手解读判断"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "问答发布与舆论解读阶段",
+          "long_term": "对话机制延续，影响国际财经合作议程"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一篇答记者问",
+          "deep": "通过常态化对话会管理外部预期，减少政策误读带来的外溢成本"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "外贸与出口企业主、跨境投资者",
+          "short_term": "无直接费用或流程变化，主要是信息判断",
+          "long_term": "对外沟通机制稳定有助于跨境经营预期",
+          "what_to_check": "财政部官网“1+10”对话会答记者问全文及后续通报"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少问答涉及的具体议题与表述",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
   ],

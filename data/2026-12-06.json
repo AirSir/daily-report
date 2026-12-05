@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 07:01:34",
+  "generated_at": "2026-12-06 07:02:22",
   "is_demo": false,
   "meta": {
     "count": 9,
@@ -106,22 +106,73 @@
       "id": "20261206-fin-001",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "发改委就黄河流域生态保护和高质量发展启动重大项目谋划储备，意味着沿黄地区新一轮项目储备与资金申报窗口开启，但规模、时间表尚未公开。",
+        "by_sector": [
+          {
+            "sector": "水利与生态环保工程",
+            "direction": "利好",
+            "short_term": "项目谋划阶段先行，勘察设计与可研需求可能增加",
+            "long_term": "若进入实施，节水、治污、生态修复类工程订单形成持续需求"
+          },
+          {
+            "sector": "建筑与工程承包",
+            "direction": "利好",
+            "short_term": "储备阶段以方案编制为主，施工订单尚未落地",
+            "long_term": "沿黄省区基建与生态工程的项目池扩大"
+          },
+          {
+            "sector": "地方投融资平台",
+            "direction": "分化",
+            "short_term": "项目储备依赖地方配套资金与申报能力",
+            "long_term": "财力强、手续齐的地区更易获得支持，弱资质地区差距可能拉大"
+          },
+          {
+            "sector": "农业与节水灌溉",
+            "direction": "中性",
+            "short_term": "与流域用水指标、灌区改造相关，尚需具体项目清单",
+            "long_term": "水资源约束下的种植结构与灌溉方式调整"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "沿黄地区工程建设从业者",
+            "effect": "项目储备到开工存在时滞，短期岗位与订单变化有限",
+            "action_hint": "建议跟踪本省发改委后续项目清单与招标公告"
+          },
+          {
+            "group": "沿黄地区居民",
+            "effect": "生态治理与防洪能力改善属中长期收益",
+            "action_hint": "建议核对本地生态环境与水利部门公示信息"
+          },
+          {
+            "group": "地方项目单位与城投",
+            "effect": "需提前准备可研、用地、环评等申报要件",
+            "action_hint": "建议关注发改委项目储备申报口径与截止时间"
+          },
+          {
+            "group": "中小企业主",
+            "effect": "生态与水利工程分包机会视项目落地节奏而定",
+            "action_hint": "建议跟踪省级公共资源交易平台"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "以会议部署和项目谋划为主，1 个季度内难见实体工程量",
+          "long_term": "若形成滚动项目库，将影响沿黄地区 1 年以上的投资节奏与产业布局"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一场项目谋划储备工作部署会，公开信息仅到标题层面",
+          "deep": "以流域为单元的生态治理正从单项工程转向项目化、储备化推进，地方需以项目库对接上级资金"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "沿黄地区工程建设从业者、地方项目单位、沿黄居民",
+          "short_term": "下个月到本季度主要是申报与方案编制，居民端无可感知变化",
+          "long_term": "防洪、供水与生态改善带来的居住与生产条件变化",
+          "what_to_check": "本省发改委项目储备通知、后续招标公告与环评公示"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅有标题与原文链接，缺少会议具体部署内容、项目规模、资金安排与时间表",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -187,22 +238,62 @@
       "id": "20261206-pol-001",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部会计司以系列解读方式推进新注册会计师法落地，指向事务所执业标准与监管口径的持续细化。",
+        "by_sector": [
+          {
+            "sector": "会计师事务所与审计服务",
+            "direction": "中性",
+            "short_term": "执业标准解读发布，事务所需对照调整内部质控",
+            "long_term": "执业责任与质量管理要求趋严，行业集中度可能提升"
+          },
+          {
+            "sector": "资本市场信息披露",
+            "direction": "中性",
+            "short_term": "审计意见与披露质量要求延续收紧",
+            "long_term": "财务信息可验证性提高"
+          },
+          {
+            "sector": "企业财务与内审部门",
+            "direction": "中性",
+            "short_term": "需跟进新法配套解读的实务口径",
+            "long_term": "配合审计的资料准备与内控成本上升"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "注册会计师与事务所从业者",
+            "effect": "执业规范细化，需持续跟进系列解读",
+            "action_hint": "建议核对财政部会计司系列解读原文与中注协配套指引"
+          },
+          {
+            "group": "上市公司财务负责人",
+            "effect": "审计配合要求与披露口径可能调整",
+            "action_hint": "建议跟踪财政部与证监会后续配套文件"
+          },
+          {
+            "group": "中小企业主",
+            "effect": "委托审计的规范要求提高，边际合规成本可能上升",
+            "action_hint": "建议向受托事务所确认新口径适用时间"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "系列解读陆续发布，属规则解释层面",
+          "long_term": "新注册会计师法实施后，执业责任与监管框架重构"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一篇系列解读文章，公开信息仅到标题",
+          "deep": "会计审计监管从立法转向标准与解释的细化，强调以标准约束执业质量"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "注册会计师与事务所从业者、上市公司财务负责人",
+          "short_term": "需阅读并对照解读调整底稿与质控流程",
+          "long_term": "执业门槛与责任边界更清晰，行业专业化程度提高",
+          "what_to_check": "财政部会计司新注册会计师法系列解读原文、中注协执业准则更新"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少解读涉及的具体条款、生效时间与过渡安排",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -268,22 +359,51 @@
       "id": "20261206-fin-002",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "人民银行举行新任局处级干部宪法宣誓仪式，属内部人事与履职程序，不构成政策变化。",
+        "by_sector": [
+          {
+            "sector": "金融监管机构",
+            "direction": "中性",
+            "short_term": "内部履职程序，无业务规则调整",
+            "long_term": "干部轮换可能影响具体条线的执行风格"
+          },
+          {
+            "sector": "银行业金融机构",
+            "direction": "中性",
+            "short_term": "对日常监管报送与业务无直接影响",
+            "long_term": "需关注新任干部分管条线的监管重点"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "人民银行系统工作人员",
+            "effect": "属内部仪式性活动",
+            "action_hint": "建议以人民银行官网人事与新闻发布为准"
+          },
+          {
+            "group": "银行合规与同业人员",
+            "effect": "短期无实质影响",
+            "action_hint": "建议跟踪后续人事任免公告与条线监管口径"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "无政策与市场影响",
+          "long_term": "干部配置变化可能体现在后续监管执法节奏上"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一次宪法宣誓仪式",
+          "deep": "监管机构干部制度化履职，人事信息本身不是政策信号"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "人民银行系统工作人员、银行合规人员",
+          "short_term": "无直接可感知影响",
+          "long_term": "分管条线调整可能改变检查与督导的重点",
+          "what_to_check": "人民银行官网人事任免与新闻发布栏目"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少任职人员、分管领域等具体信息",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -349,22 +469,62 @@
       "id": "20261206-live-001",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部甘肃监管局对高海拔地区医疗服务能力提升开展绩效评价，指向财政资金使用效果的事后核查，而非新增投入。",
+        "by_sector": [
+          {
+            "sector": "基层医疗服务",
+            "direction": "中性",
+            "short_term": "绩效评价属监督环节，不直接增加医疗资源",
+            "long_term": "评价结果可能影响后续资金分配与项目安排"
+          },
+          {
+            "sector": "财政资金绩效管理",
+            "direction": "中性",
+            "short_term": "监管局开展现场评价，被评单位需准备资料",
+            "long_term": "绩效导向的资金分配机制进一步强化"
+          },
+          {
+            "sector": "医疗设备与信息化供应",
+            "direction": "中性",
+            "short_term": "评价聚焦已投入项目，新增采购不确定",
+            "long_term": "若评价发现短板，后续补短板采购可能增加"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "高海拔地区居民",
+            "effect": "服务能力提升的持续性取决于评价后的整改与投入",
+            "action_hint": "建议关注本地卫健部门公开的服务能力建设信息"
+          },
+          {
+            "group": "基层医疗机构与医务人员",
+            "effect": "需配合绩效评价提供台账与数据",
+            "action_hint": "建议核对专项资金管理办法与绩效指标口径"
+          },
+          {
+            "group": "患者与家属",
+            "effect": "短期就医流程无变化",
+            "action_hint": "建议以本地医院公示的科室与转诊安排为准"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "绩效评价实施阶段，被评单位承担资料准备工作",
+          "long_term": "评价结果与后续资金安排挂钩，影响基层医疗投入结构"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一次绩效评价工作报道",
+          "deep": "财政资金从重分配到重效果，监管局属地化监督承担核查职能"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "高海拔地区居民、基层医疗机构与医务人员",
+          "short_term": "就医与报销口径不变，机构端增加评价配合工作",
+          "long_term": "基层服务能力补短板的方向由评价结果决定",
+          "what_to_check": "财政部甘肃监管局与甘肃省卫健委公开的绩效评价与整改信息"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少评价范围、资金规模、评价结论",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -432,22 +592,62 @@
       "id": "20261206-live-002",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部负责人就“1+10”对话会答记者问，属对外经济沟通的政策吹风，具体政策内容需以问答原文为准。",
+        "by_sector": [
+          {
+            "sector": "宏观经济政策沟通",
+            "direction": "中性",
+            "short_term": "对外释疑，稳定国际机构与市场预期",
+            "long_term": "常态化对话机制有助于降低政策误读"
+          },
+          {
+            "sector": "跨境投资与外贸企业",
+            "direction": "中性",
+            "short_term": "关注问答中涉及的关税、投资与宏观政策表述",
+            "long_term": "沟通机制影响外部对中国政策的预期形成"
+          },
+          {
+            "sector": "金融机构研究部门",
+            "direction": "中性",
+            "short_term": "提供政策口径参考",
+            "long_term": "无直接业务影响"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "外贸与出口企业主",
+            "effect": "需以答问原文判断是否有具体措施",
+            "action_hint": "建议核对财政部官网答记者问全文"
+          },
+          {
+            "group": "跨境投资者",
+            "effect": "短期属预期管理，无具体操作变化",
+            "action_hint": "建议跟踪后续部委配套文件"
+          },
+          {
+            "group": "普通居民",
+            "effect": "直接影响很小",
+            "action_hint": "建议以官方发布为准，避免依据二手解读判断"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "问答发布与舆论解读阶段",
+          "long_term": "对话机制延续，影响国际财经合作议程"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一篇答记者问",
+          "deep": "通过常态化对话会管理外部预期，减少政策误读带来的外溢成本"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "外贸与出口企业主、跨境投资者",
+          "short_term": "无直接费用或流程变化，主要是信息判断",
+          "long_term": "对外沟通机制稳定有助于跨境经营预期",
+          "what_to_check": "财政部官网“1+10”对话会答记者问全文及后续通报"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少问答涉及的具体议题与表述",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -523,22 +723,62 @@
       "id": "20261206-pol-002",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部发行 2026 年记账式贴现（七十八期）国债，属常规国债发行操作，双源信息一致但细节需核对发行公告。",
+        "by_sector": [
+          {
+            "sector": "债券市场",
+            "direction": "中性",
+            "short_term": "增加短期贴现国债供给，影响货币市场工具配置",
+            "long_term": "国债滚动发行节奏影响收益率曲线短端"
+          },
+          {
+            "sector": "银行与货币基金",
+            "direction": "中性",
+            "short_term": "短久期资产配置选择增加",
+            "long_term": "流动性管理工具更丰富"
+          },
+          {
+            "sector": "财政融资",
+            "direction": "中性",
+            "short_term": "属年度发行计划内的常规操作",
+            "long_term": "国债期限结构与财政筹资成本相关"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "机构投资者",
+            "effect": "贴现国债提供短久期配置标的，具体期限与规模见发行公告",
+            "action_hint": "建议核对财政部国债发行公告与招投标安排"
+          },
+          {
+            "group": "银行间市场交易员",
+            "effect": "需关注缴款日与资金面扰动",
+            "action_hint": "建议跟踪发行公告的招标时间与缴款安排"
+          },
+          {
+            "group": "个人储蓄者",
+            "effect": "贴现国债主要面向机构，个人直接参与渠道有限",
+            "action_hint": "建议以承销团与柜台业务公告为准"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "发行与缴款当周影响资金面",
+          "long_term": "属常态化发行，不改变中长期利率趋势"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一期记账式贴现国债发行公告",
+          "deep": "短期国债滚动发行是国库现金管理与短端利率锚的常规组成部分"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "机构投资者、银行间市场交易员",
+          "short_term": "招标与缴款日可能带来短时资金面波动",
+          "long_term": "对个人储蓄与贷款利率无直接影响",
+          "what_to_check": "财政部国债发行公告中的期限、规模、招标与缴款日期"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "details 仅到标题层面，缺少发行规模、期限、利率与缴款安排",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -607,22 +847,68 @@
       "id": "20261206-fin-003",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "财政部就企业可持续披露准则第 2 号——生物多样性（试行）征求意见，意味着可持续披露体系从气候议题向生态议题扩展。",
+        "by_sector": [
+          {
+            "sector": "上市公司信息披露",
+            "direction": "中性",
+            "short_term": "征求意见阶段，企业以反馈意见为主",
+            "long_term": "若正式发布，生物多样性相关信息披露要求增加"
+          },
+          {
+            "sector": "ESG 咨询与鉴证服务",
+            "direction": "利好",
+            "short_term": "准则研讨与培训需求上升",
+            "long_term": "生态议题鉴证与数据服务形成新业务"
+          },
+          {
+            "sector": "农林牧渔与生态相关产业",
+            "direction": "分化",
+            "short_term": "披露准备增加管理成本",
+            "long_term": "生态影响可量化的企业更易获得绿色融资"
+          },
+          {
+            "sector": "银行绿色信贷",
+            "direction": "中性",
+            "short_term": "项目生态影响评估口径可能细化",
+            "long_term": "生物多样性风险纳入信贷评估"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "上市公司董秘与财务团队",
+            "effect": "需评估准则适用范围与披露成本",
+            "action_hint": "建议在征求意见期内核对财政部会计司原文并提交反馈"
+          },
+          {
+            "group": "ESG 与可持续发展从业者",
+            "effect": "新增生物多样性议题的专业需求",
+            "action_hint": "建议跟踪准则定稿与配套指南"
+          },
+          {
+            "group": "投资者",
+            "effect": "企业生态风险信息可得性提高",
+            "action_hint": "建议核对后续正式稿的披露口径与施行范围"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "征求意见期内以规则讨论为主",
+          "long_term": "正式实施后改变企业非财务信息披露结构"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一份征求意见稿的通知",
+          "deep": "可持续披露从气候单一议题走向生态与自然资本，披露范围与鉴证需求同步扩张"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "上市公司披露团队、ESG 从业者、生态相关产业企业主",
+          "short_term": "主要是意见征集与内部评估，无立即合规义务",
+          "long_term": "披露与鉴证成本上升，生态绩效成为融资与合作的参考项",
+          "what_to_check": "财政部会计司征求意见稿全文、反馈截止时间与后续正式稿"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少准则适用范围、披露指标与实施时间",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -684,22 +970,51 @@
       "id": "20261206-fin-004",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "发改委举办第十六届中青年干部经济研讨会，属内部研究交流活动，不构成政策发布。",
+        "by_sector": [
+          {
+            "sector": "宏观政策研究",
+            "direction": "中性",
+            "short_term": "内部研讨，无规则或项目出台",
+            "long_term": "研讨议题可能反映后续政策关注方向"
+          },
+          {
+            "sector": "智库与研究机构",
+            "direction": "中性",
+            "short_term": "无直接业务影响",
+            "long_term": "研究议题走向可供参考"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "政策研究人员",
+            "effect": "可作为观察政策议程的辅助线索",
+            "action_hint": "建议以发改委正式发布的政策文件为准"
+          },
+          {
+            "group": "企业政府事务人员",
+            "effect": "无实质影响",
+            "action_hint": "建议跟踪发改委后续政策发布"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "活动本身无政策效力",
+          "long_term": "研究储备可能影响中期政策议题设置"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一场内部研讨会",
+          "deep": "干部研究能力建设与政策储备机制的一部分"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "政策研究人员、企业政府事务人员",
+          "short_term": "无直接可感知影响",
+          "long_term": "无直接传导，仅作议题观察",
+          "what_to_check": "发改委官网正式政策发布与研究课题公告"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅标题与链接，缺少研讨议题与成果",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -763,22 +1078,68 @@
       "id": "20261206-tech-001",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "美国通过加快联邦能源项目审批的法案，缩短许可周期，直接受益方集中在能源与数据中心相关项目，对中国境内主体的直接约束有限。",
+        "by_sector": [
+          {
+            "sector": "能源与电力",
+            "direction": "利好",
+            "short_term": "美国境内项目审批时间可能缩短",
+            "long_term": "发电与输电项目落地节奏加快"
+          },
+          {
+            "sector": "数据中心与算力",
+            "direction": "利好",
+            "short_term": "供电接入与许可环节的等待时间可能下降",
+            "long_term": "算力基础设施选址与扩张受能源约束减轻"
+          },
+          {
+            "sector": "工程建设与设备供应",
+            "direction": "中性",
+            "short_term": "项目储备增加，订单释放取决于具体项目",
+            "long_term": "美国本土工程与设备需求上升"
+          },
+          {
+            "sector": "中国相关出口企业",
+            "direction": "中性",
+            "short_term": "无直接适用，需观察配套采购规则",
+            "long_term": "若项目采用本土化采购要求，进入门槛可能提高"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "美国能源与数据中心项目方",
+            "effect": "审批周期缩短，项目排期不确定性下降",
+            "action_hint": "建议核对法案文本与联邦许可机构实施细则"
+          },
+          {
+            "group": "中国科技与能源从业者",
+            "effect": "短期无直接岗位或合规影响",
+            "action_hint": "建议跟踪美国项目采购与并网规则的后续变化"
+          },
+          {
+            "group": "关注海外市场的中小企业主",
+            "effect": "需评估美国本土化采购倾向",
+            "action_hint": "建议核对法案中关于设备来源的具体条款"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "法案签署后进入实施与细则制定阶段",
+          "long_term": "美国能源与算力基础设施供给能力的中期扩张"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一项缩短联邦许可周期的法案",
+          "deep": "算力扩张的瓶颈从芯片转向电力与许可，能源审批制度成为产业竞争变量"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "美国能源与数据中心项目方、关注海外市场的中国科技与制造企业",
+          "short_term": "项目方等待时间可能缩短，中国从业者无直接变化",
+          "long_term": "美国电力与算力供给增加，可能改变相关设备与服务的全球供需",
+          "what_to_check": "法案正式文本、美国联邦能源监管机构实施细则与项目采购要求"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅单源英文报道与标题，缺少法案条款、适用范围与生效时间",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
   ]
