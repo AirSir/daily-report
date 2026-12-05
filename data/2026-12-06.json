@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 07:01:06",
+  "generated_at": "2026-12-06 07:01:34",
   "is_demo": false,
   "meta": {
-    "count": 8,
-    "avg_score": 81.5,
-    "top_category": "宏观政策",
+    "count": 9,
+    "avg_score": 77.9,
+    "top_category": "综合要闻",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。",
     "by_edition": [
       {
@@ -21,8 +21,8 @@
         "name": "科技",
         "icon": "◈",
         "color": "#4f46e5",
-        "count": 0,
-        "avg_score": 0.0
+        "count": 1,
+        "avg_score": 49.4
       },
       {
         "id": "politics",
@@ -682,6 +682,85 @@
       ],
       "is_demo": false,
       "id": "20261206-fin-004",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "特朗普签署加快能源项目审批的法案，对消费者和企业意味着什么",
+      "one_liner": "总统唐纳德·特朗普签署的一项新措施可能缩短联邦许可审批周期",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-05 16:58:33",
+      "tags": [
+        "综合要闻"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary_original": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.2,
+        "authority": 7.5,
+        "impact": 5.0,
+        "total": 49.4,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "全部信源均为境外英文媒体",
+          "发布时间距今约 14 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 CNBC · Markets公开报道：总统唐纳德·特朗普签署的一项新措施可能缩短联邦许可审批周期。这些群体可能从中受益。",
+      "sources": [
+        {
+          "name": "CNBC · Markets",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+          "pub_time": "2026-12-05 16:58:33",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-001",
       "date": "2026-12-06",
       "interpretation": {
         "status": "pending",
