@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 07:30:21",
+  "generated_at": "2026-12-06 18:01:09",
   "latest_date": "2026-12-06",
   "dates": [
     "2026-11-28",
@@ -111,7 +111,7 @@
     },
     "2026-12-06": {
       "count": 9,
-      "avg_score": 77.9,
+      "avg_score": 76.9,
       "top_category": "综合要闻",
       "is_demo": false,
       "by_edition": {
@@ -131,7 +131,7 @@
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
       "count": 38,
-      "avg_score": 87.2,
+      "avg_score": 87.1,
       "categories": [
         "宏观政策",
         "宏观数据",
@@ -171,7 +171,7 @@
       "tagline": "官方政策发布与部署",
       "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。",
       "count": 24,
-      "avg_score": 92.3,
+      "avg_score": 92.2,
       "categories": [
         "中央政策",
         "国务院部署",
@@ -190,7 +190,7 @@
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
       "count": 24,
-      "avg_score": 87.1,
+      "avg_score": 87.0,
       "categories": [
         "社保与养老",
         "医保与医疗",
@@ -507,6 +507,6 @@
   "stats": {
     "total_articles": 111,
     "days": 9,
-    "avg_score": 85.9
+    "avg_score": 85.8
   }
 }
