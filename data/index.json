@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 18:02:58",
+  "generated_at": "2026-12-06 18:04:32",
   "latest_date": "2026-12-06",
   "dates": [
     "2026-11-28",
@@ -110,14 +110,15 @@
       }
     },
     "2026-12-06": {
-      "count": 11,
-      "avg_score": 82.1,
+      "count": 17,
+      "avg_score": 80.0,
       "top_category": "宏观政策",
       "is_demo": false,
       "by_edition": {
-        "finance": 3,
-        "tech": 5,
-        "politics": 3
+        "finance": 7,
+        "tech": 6,
+        "politics": 2,
+        "livelihood": 2
       }
     }
   },
@@ -129,8 +130,8 @@
       "color": "#1d4ed8",
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
-      "count": 37,
-      "avg_score": 88.4,
+      "count": 41,
+      "avg_score": 87.6,
       "categories": [
         "宏观政策",
         "宏观数据",
@@ -148,8 +149,8 @@
       "color": "#4f46e5",
       "tagline": "产业政策与科技监管",
       "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。",
-      "count": 29,
-      "avg_score": 77.5,
+      "count": 30,
+      "avg_score": 76.6,
       "categories": [
         "产业政策",
         "人工智能",
@@ -169,8 +170,8 @@
       "color": "#be185d",
       "tagline": "官方政策发布与部署",
       "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。",
-      "count": 25,
-      "avg_score": 91.8,
+      "count": 24,
+      "avg_score": 92.3,
       "categories": [
         "中央政策",
         "国务院部署",
@@ -188,8 +189,8 @@
       "color": "#059669",
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
-      "count": 22,
-      "avg_score": 87.4,
+      "count": 24,
+      "avg_score": 87.1,
       "categories": [
         "社保与养老",
         "医保与医疗",
@@ -206,7 +207,7 @@
       {
         "name": "宏观政策",
         "color": "#1d4ed8",
-        "count": 20
+        "count": 23
       },
       {
         "name": "宏观数据",
@@ -216,7 +217,7 @@
       {
         "name": "金融监管",
         "color": "#7c3aed",
-        "count": 6
+        "count": 7
       },
       {
         "name": "汇率与债市",
@@ -283,14 +284,14 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 6
+        "count": 7
       }
     ],
     "politics": [
       {
         "name": "中央政策",
         "color": "#be185d",
-        "count": 12
+        "count": 11
       },
       {
         "name": "国务院部署",
@@ -357,7 +358,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 2
+        "count": 4
       }
     ]
   },
@@ -365,12 +366,12 @@
     {
       "name": "中央政策",
       "color": "#64748b",
-      "count": 12
+      "count": 11
     },
     {
       "name": "宏观政策",
       "color": "#64748b",
-      "count": 20
+      "count": 23
     },
     {
       "name": "法治与规章",
@@ -395,7 +396,7 @@
     {
       "name": "金融监管",
       "color": "#64748b",
-      "count": 6
+      "count": 7
     },
     {
       "name": "热点观察",
@@ -475,7 +476,7 @@
     {
       "name": "综合要闻",
       "color": "#64748b",
-      "count": 11
+      "count": 14
     },
     {
       "name": "人工智能",
@@ -504,8 +505,8 @@
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "stats": {
-    "total_articles": 113,
+    "total_articles": 119,
     "days": 9,
-    "avg_score": 86.2
+    "avg_score": 85.7
   }
 }

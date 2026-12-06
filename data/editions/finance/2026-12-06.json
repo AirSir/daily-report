@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 18:02:58",
+  "generated_at": "2026-12-06 18:04:32",
   "is_demo": false,
   "meta": {
-    "count": 3,
-    "avg_score": 93.1,
+    "count": 7,
+    "avg_score": 85.7,
     "top_category": "宏观政策",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -70,6 +70,366 @@
       ],
       "is_demo": false,
       "id": "20261206-fin-001",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "日本央行拟在 12 月 17—18 日会议上把政策利率从 1.25% 上调至 1.5%，若落地将是本轮加息的新台阶，日元套息交易与跨境资金成本面临再平衡。",
+        "by_sector": [
+          {
+            "sector": "日元与日本国债",
+            "direction": "利空债市",
+            "short_term": "加息预期升温，短端利率上行、日债价格承压",
+            "long_term": "利率正常化持续，日本长期国债波动中枢抬升"
+          },
+          {
+            "sector": "跨境套息与高息资产",
+            "direction": "利空",
+            "short_term": "日元融资成本上升，套息交易平仓压力增加",
+            "long_term": "全球资金对高息货币资产的配置更依赖利差与波动率"
+          },
+          {
+            "sector": "日本出口制造",
+            "direction": "中性偏空",
+            "short_term": "日元若走强，出口企业利润折算承压",
+            "long_term": "内需与工资增长能否接棒决定企业盈利韧性"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "持有日元负债或赴日消费的人群",
+            "effect": "汇率与利率同步变化，换汇成本可能抬升",
+            "action_hint": "建议关注会议结果公布后的实际汇率，而非提前锁汇"
+          },
+          {
+            "group": "做跨境利差交易的机构与个人",
+            "effect": "杠杆套息的空间被压缩，波动放大",
+            "action_hint": "建议复核融资币种与久期敞口"
+          },
+          {
+            "group": "出口型日企及其供应链",
+            "effect": "汇率折算影响利润，订单端影响有限",
+            "action_hint": "建议跟踪企业财报中的汇率假设"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "会议前后 1—2 周日元与日债波动放大",
+          "long_term": "1 年以上看日本利率正常化的终点与通胀持续性"
+        },
+        "layers": {
+          "surface": "一则关于加息幅度的媒体转述",
+          "deep": "日本正从超宽松框架向常规货币政策回归，利差结构变化会通过套息交易传导到全球风险资产"
+        },
+        "people_impact": {
+          "affected": "赴日旅游留学人群、日元资产持有者、跨境套利机构",
+          "short_term": "换汇与借贷成本可能小幅抬升，波动加大",
+          "long_term": "日元资产的利率回报改善，但汇率不确定性上升",
+          "what_to_check": "日本央行会议声明与行长记者会、后续 CPI 与工资数据"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅共同社单源转述，未见央行官方沟通文件，加息幅度与时点仍可能调整",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
+      "one_liner": "近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-06 12:37:24",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "国务院"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国务院"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.3,
+        "authority": 8.5,
+        "impact": 8.9,
+        "total": 94.2,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府主要负责人进行约谈。应急管理部、住房城乡建设部、国家消防救援局等有关部门参加约谈。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211058",
+          "pub_time": "2026-12-06 12:37:24",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-002",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "因近期重大火灾事故，国务院安委会办公室约谈泉州、太原市政府主要负责人，安全责任向地方主官压实，消防与商业场所整改压力上升。",
+        "by_sector": [
+          {
+            "sector": "消防与安防设备",
+            "direction": "利好",
+            "short_term": "排查整改带动报警、喷淋、电气火灾监控等设备需求",
+            "long_term": "标准趋严提升行业准入门槛与更新周期"
+          },
+          {
+            "sector": "商业综合体与人员密集场所运营",
+            "direction": "利空",
+            "short_term": "整改停业与检查成本上升",
+            "long_term": "安全管理成为运营刚性成本，弱者出清"
+          },
+          {
+            "sector": "财产与责任保险",
+            "direction": "中性",
+            "short_term": "理赔与费率重估压力",
+            "long_term": "风控条款细化，火灾责任险渗透率提升"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "沿街商铺与“九小场所”经营者",
+            "effect": "消防检查频次提高，整改投入增加",
+            "action_hint": "建议对照属地消防部门整改清单逐项落实"
+          },
+          {
+            "group": "地方主官与基层监管人员",
+            "effect": "考核与问责压力直接上升",
+            "action_hint": "建议关注后续专项整治方案与挂牌督办名单"
+          },
+          {
+            "group": "城市居民",
+            "effect": "居住与消费场所安全条件改善",
+            "action_hint": "建议核对所在小区与常去场所的消防验收公示"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "约谈后 1 个季度内以排查整改为主",
+          "long_term": "安全监管常态化，影响商业场所运营成本结构"
+        },
+        "layers": {
+          "surface": "两市政府主要负责人被约谈",
+          "deep": "重大事故后的问责机制正在从事故处置转向事前排查与主官责任绑定"
+        },
+        "people_impact": {
+          "affected": "事发地商户、基层监管人员、常住居民",
+          "short_term": "检查与停业整改增多，短期经营受扰",
+          "long_term": "场所安全水平提升，保险费率与租金结构随之变化",
+          "what_to_check": "两市后续整改通报、应急管理部专项整治部署"
+        },
+        "confidence": "low",
+        "evidence_gap": "未披露事故损失、整改时限与问责结果，仅有约谈事实",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半",
+      "one_liner": "根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-06 09:26:22",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "2026",
+        "1000"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国家能源局"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 7.5,
+        "total": 91.0,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。（国家能源局）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211051",
+          "pub_time": "2026-12-06 09:26:22",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-003",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "截至 2026 年 10 月底我国海上风电累计装机 5127 万千瓦、占全球过半，年发电量破 1000 亿千瓦时，海工装备与深远海开发的订单预期进一步强化。",
+        "by_sector": [
+          {
+            "sector": "风电整机与海工装备",
+            "direction": "利好",
+            "short_term": "抢装与深远海示范项目带动交付",
+            "long_term": "单机大型化与漂浮式技术决定成本曲线"
+          },
+          {
+            "sector": "海底电缆与施工船",
+            "direction": "利好",
+            "short_term": "施工资源与电缆产能偏紧",
+            "long_term": "深远海送出海缆与运维船需求持续"
+          },
+          {
+            "sector": "电网消纳与储能",
+            "direction": "中性",
+            "short_term": "沿海负荷中心消纳条件较好",
+            "long_term": "大规模并网对调峰与输电通道提出更高要求"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "沿海省份用电企业与居民",
+            "effect": "清洁电力占比提升，电价结构受电力市场规则影响",
+            "action_hint": "建议关注本省绿电交易与分时电价政策"
+          },
+          {
+            "group": "海工与安装从业者",
+            "effect": "施工窗口与船机资源决定收入弹性",
+            "action_hint": "建议跟踪招标节奏与船机排期"
+          },
+          {
+            "group": "沿海渔业与航运从业者",
+            "effect": "用海协调与航道调整带来短期扰动",
+            "action_hint": "建议核对海事部门用海与航路公告"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "年内以存量项目并网与招标为主",
+          "long_term": "深远海与漂浮式决定 1 年以上的产业空间"
+        },
+        "layers": {
+          "surface": "一组装机与发电量数据",
+          "deep": "海上风电已从示范走向规模化替代，产业链竞争焦点从装机速度转向度电成本与运维效率"
+        },
+        "people_impact": {
+          "affected": "沿海用电户、海工从业者、涉海渔民与航运企业",
+          "short_term": "项目施工带来局部海域使用调整",
+          "long_term": "沿海能源结构与相关就业结构变化",
+          "what_to_check": "国家能源局月度装机数据、各省深远海规划与竞配结果"
+        },
+        "confidence": "low",
+        "evidence_gap": "数据经媒体转述国家能源局统计，未核对原始发布口径与统计范围",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+      "one_liner": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "部署"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 8.5,
+        "total": 89.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 56 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家发展改革委 · 新闻发布",
+          "url": "https://www.ndrc.gov.cn/202612/t20261204_1410426.html",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-004",
       "date": "2026-12-06",
       "interpretation": {
         "status": "ready",
@@ -142,15 +502,14 @@
       }
     },
     {
-      "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
-      "one_liner": "近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府",
+      "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
+      "one_liner": "中国人民银行举行新任局处级干部宪法宣誓仪式",
       "category": "宏观政策",
       "category_color": "#1d4ed8",
-      "pub_time": "2026-12-06 12:37:24",
+      "pub_time": "2026-12-04 00:00:00",
       "tags": [
         "宏观政策",
-        "政策",
-        "国务院"
+        "政策"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -158,7 +517,7 @@
       "edition_icon": "¥",
       "is_policy": true,
       "policy_hits": [
-        "国务院"
+        "人民银行"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -168,23 +527,26 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 8.0,
-        "accuracy": 7.3,
-        "authority": 8.5,
-        "impact": 8.9,
-        "total": 94.2,
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 83.5,
         "reasons": [
-          "中国境内政策/官方发布，按版本偏好加权"
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 56 小时，时效轻微衰减"
         ]
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府主要负责人进行约谈。应急管理部、住房城乡建设部、国家消防救援局等有关部门参加约谈。",
+      "details": "公开信息显示：中国人民银行举行新任局处级干部宪法宣誓仪式。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
       "sources": [
         {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211058",
-          "pub_time": "2026-12-06 12:37:24",
-          "authority": 8.5,
-          "role": "快讯/主源",
+          "name": "中国人民银行",
+          "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
           "translated": false
         }
       ],
@@ -194,12 +556,12 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
       "warnings": [
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261206-fin-002",
+      "id": "20261206-fin-005",
       "date": "2026-12-06",
       "interpretation": {
         "status": "ready",
@@ -250,16 +612,16 @@
       }
     },
     {
-      "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半",
-      "one_liner": "根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，",
-      "category": "宏观政策",
-      "category_color": "#1d4ed8",
-      "pub_time": "2026-12-06 09:26:22",
+      "title": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "one_liner": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-01 00:00:00",
       "tags": [
-        "宏观政策",
+        "金融监管",
         "政策",
-        "2026",
-        "1000"
+        "征求意见",
+        "2"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -267,7 +629,8 @@
       "edition_icon": "¥",
       "is_policy": true,
       "policy_hits": [
-        "国家能源局"
+        "意见",
+        "征求意见"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -277,23 +640,26 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 8.0,
-        "accuracy": 7.8,
-        "authority": 8.5,
-        "impact": 7.5,
-        "total": 91.0,
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 6.5,
+        "total": 79.1,
         "reasons": [
-          "中国境内政策/官方发布，按版本偏好加权"
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 128 小时，时效轻微衰减"
         ]
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。（国家能源局）",
+      "details": "公开信息显示：《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
       "sources": [
         {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211051",
-          "pub_time": "2026-12-06 09:26:22",
-          "authority": 8.5,
-          "role": "快讯/主源",
+          "name": "财政部",
+          "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+          "pub_time": "2026-12-01 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
           "translated": false
         }
       ],
@@ -303,12 +669,12 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
       "warnings": [
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261206-fin-003",
+      "id": "20261206-fin-006",
       "date": "2026-12-06",
       "interpretation": {
         "status": "ready",
@@ -372,6 +738,112 @@
         },
         "confidence": "low",
         "evidence_gap": "仅标题与链接，缺少准则适用范围、披露指标与实施时间",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "国家发展改革委举办第十六届中青年干部经济研讨会",
+      "one_liner": "国家发展改革委举办第十六届中青年干部经济研讨会",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "宏观政策"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.5,
+        "total": 68.5,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 56 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：国家发展改革委举办第十六届中青年干部经济研讨会。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家发展改革委 · 新闻发布",
+          "url": "https://www.ndrc.gov.cn/202612/t20261204_1410425.html",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-007",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "发改委举办第十六届中青年干部经济研讨会，属内部研究交流活动，不构成政策发布。",
+        "by_sector": [
+          {
+            "sector": "宏观政策研究",
+            "direction": "中性",
+            "short_term": "内部研讨，无规则或项目出台",
+            "long_term": "研讨议题可能反映后续政策关注方向"
+          },
+          {
+            "sector": "智库与研究机构",
+            "direction": "中性",
+            "short_term": "无直接业务影响",
+            "long_term": "研究议题走向可供参考"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "政策研究人员",
+            "effect": "可作为观察政策议程的辅助线索",
+            "action_hint": "建议以发改委正式发布的政策文件为准"
+          },
+          {
+            "group": "企业政府事务人员",
+            "effect": "无实质影响",
+            "action_hint": "建议跟踪发改委后续政策发布"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "活动本身无政策效力",
+          "long_term": "研究储备可能影响中期政策议题设置"
+        },
+        "layers": {
+          "surface": "一场内部研讨会",
+          "deep": "干部研究能力建设与政策储备机制的一部分"
+        },
+        "people_impact": {
+          "affected": "政策研究人员、企业政府事务人员",
+          "short_term": "无直接可感知影响",
+          "long_term": "无直接传导，仅作议题观察",
+          "what_to_check": "发改委官网正式政策发布与研究课题公告"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅标题与链接，缺少研讨议题与成果",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }

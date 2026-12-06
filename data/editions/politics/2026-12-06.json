@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 18:02:58",
+  "generated_at": "2026-12-06 18:04:32",
   "is_demo": false,
   "meta": {
-    "count": 3,
-    "avg_score": 81.4,
+    "count": 2,
+    "avg_score": 82.5,
     "top_category": "综合要闻",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -39,12 +39,12 @@
         "accuracy": 4.0,
         "authority": 10.0,
         "impact": 6.0,
-        "total": 83.0,
+        "total": 84.0,
         "reasons": [
           "含官方/一手出处",
           "中国境内政策/官方发布，按版本偏好加权",
           "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 66 小时，时效轻微衰减"
+          "发布时间距今约 56 小时，时效轻微衰减"
         ]
       },
       "details": "公开信息显示：以标准之治 赋能行业高质量发展迈上新台阶——新注册会计师法系列解读之九。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
@@ -131,16 +131,16 @@
       }
     },
     {
-      "title": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
-      "one_liner": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
-      "category": "中央政策",
-      "category_color": "#be185d",
+      "title": "财政部发行2026年记账式贴现（七十八期）国债",
+      "one_liner": "财政部发行2026年记账式贴现（七十八期）国债",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
       "pub_time": "2026-12-01 00:00:00",
       "tags": [
-        "中央政策",
+        "部委发布",
         "政策",
-        "意见",
-        "2"
+        "财政部",
+        "2026"
       ],
       "edition": "politics",
       "edition_name": "时政",
@@ -148,8 +148,7 @@
       "edition_icon": "§",
       "is_policy": true,
       "policy_hits": [
-        "意见",
-        "征求意见"
+        "财政部"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -160,22 +159,30 @@
       "summary_original": "",
       "score": {
         "credibility": 10.0,
-        "accuracy": 4.8,
+        "accuracy": 5.5,
         "authority": 10.0,
-        "impact": 6.9,
-        "total": 81.3,
+        "impact": 6.0,
+        "total": 81.0,
         "reasons": [
           "含官方/一手出处",
           "中国境内政策/官方发布，按版本偏好加权",
           "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 138 小时，时效轻微衰减"
+          "发布时间距今约 128 小时，时效轻微衰减"
         ]
       },
-      "details": "公开信息显示：《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "details": "公开信息显示：财政部发行2026年记账式贴现（七十八期）国债。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
       "sources": [
         {
           "name": "财政部",
-          "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261202_4005775.htm",
+          "pub_time": "2026-12-02 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财政部",
+          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261201_4005659.htm",
           "pub_time": "2026-12-01 00:00:00",
           "authority": 10.0,
           "role": "官方一手出处",
@@ -183,8 +190,8 @@
         }
       ],
       "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
         "conflicts": []
       },
       "confidence": "low",
@@ -252,97 +259,6 @@
         "confidence": "low",
         "evidence_gap": "details 仅到标题层面，缺少发行规模、期限、利率与缴款安排",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "财政部发行2026年记账式贴现（七十八期）国债",
-      "one_liner": "财政部发行2026年记账式贴现（七十八期）国债",
-      "category": "部委发布",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-01 00:00:00",
-      "tags": [
-        "部委发布",
-        "政策",
-        "财政部",
-        "2026"
-      ],
-      "edition": "politics",
-      "edition_name": "时政",
-      "edition_color": "#be185d",
-      "edition_icon": "§",
-      "is_policy": true,
-      "policy_hits": [
-        "财政部"
-      ],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 10.0,
-        "accuracy": 5.5,
-        "authority": 10.0,
-        "impact": 6.0,
-        "total": 80.0,
-        "reasons": [
-          "含官方/一手出处",
-          "中国境内政策/官方发布，按版本偏好加权",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 138 小时，时效轻微衰减"
-        ]
-      },
-      "details": "公开信息显示：财政部发行2026年记账式贴现（七十八期）国债。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
-      "sources": [
-        {
-          "name": "财政部",
-          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261202_4005775.htm",
-          "pub_time": "2026-12-02 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        },
-        {
-          "name": "财政部",
-          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261201_4005659.htm",
-          "pub_time": "2026-12-01 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 2,
-        "consistency": "一致（双源）",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-pol-003",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
-        "time_horizon": {
-          "short_term": "",
-          "long_term": ""
-        },
-        "layers": {
-          "surface": "",
-          "deep": ""
-        },
-        "people_impact": null,
-        "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
       }
     }
   ],

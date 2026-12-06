@@ -1,14 +1,252 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 18:02:58",
+  "generated_at": "2026-12-06 18:04:32",
   "is_demo": false,
   "meta": {
-    "count": 5,
-    "avg_score": 75.9,
+    "count": 6,
+    "avg_score": 71.5,
     "top_category": "人工智能",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "articles": [
+    {
+      "title": "快意电梯：拟作价4.68亿元取得江木智能60%股权，切入算力网络、数据中心及AI基础设施检测设备高增长赛道",
+      "one_liner": "快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标",
+      "category": "人工智能",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-06 15:52:33",
+      "tags": [
+        "人工智能",
+        "政策",
+        "AI",
+        "算力",
+        "53.5897%"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": true,
+      "policy_hits": [
+        "公告",
+        "方案"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 7.0,
+        "total": 87.8,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标的公司的53.5897%股权，合计作价4.68亿元取得60%股权并取得其控制权，标的公司纳入合并报表。标的公司主营光通信检测解决方案，为CPO、NPO及高速光模块提供测试设备和自动化解决方案。原股东承诺标的公司2026-2028年度累计净利润不低于2.1亿元。本次交易初步预计将形成约3.6亿元的商誉。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211072",
+          "pub_time": "2026-12-06 15:52:33",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-001",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "快意电梯以 4.68 亿元取得光通信检测设备商江木智能 60% 股权并控股，从电梯主业跨向 CPO、光模块测试赛道，同时形成约 3.6 亿元商誉。",
+        "by_sector": [
+          {
+            "sector": "光通信测试设备",
+            "direction": "利好",
+            "short_term": "国产测试设备切入 CPO、高速光模块供应链",
+            "long_term": "若技术路线跟随光模块升级，订单具持续性"
+          },
+          {
+            "sector": "电梯与楼宇设备",
+            "direction": "中性",
+            "short_term": "主业与并购标的协同有限",
+            "long_term": "跨界整合效果取决于管理与研发投入"
+          },
+          {
+            "sector": "并购与商誉风险",
+            "direction": "利空",
+            "short_term": "商誉占交易对价比重高，需看业绩承诺",
+            "long_term": "承诺不达标将带来减值压力"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "公司中小股东",
+            "effect": "短期题材催化，长期看承诺兑现与商誉",
+            "action_hint": "建议跟踪业绩承诺完成度与商誉减值测试披露"
+          },
+          {
+            "group": "光模块与算力设备厂商",
+            "effect": "多一个国产测试设备供应选择",
+            "action_hint": "建议核对标的产品的验证与量产进度"
+          },
+          {
+            "group": "公司原有员工与客户",
+            "effect": "组织重心可能向新业务倾斜",
+            "action_hint": "建议关注后续架构调整公告"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "交割与并表后 1—2 个季度看收入贡献",
+          "long_term": "3 年业绩承诺期是风险与价值的分水岭"
+        },
+        "layers": {
+          "surface": "一起跨界并购公告",
+          "deep": "算力基础设施的测试环节正成为资本追逐的细分卡位，传统制造企业以并购换赛道"
+        },
+        "people_impact": {
+          "affected": "中小投资者、标的技术团队、光模块采购方",
+          "short_term": "股价对题材反应大于业绩",
+          "long_term": "整合成败影响就业与技术积累",
+          "what_to_check": "交易所问询回复、业绩承诺补偿条款、标的客户结构"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅有公司公告转述，缺少标的财务数据、估值依据与业绩承诺补偿细则",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签",
+      "one_liner": "12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签",
+      "category": "产业政策",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-12-06 12:54:00",
+      "tags": [
+        "产业政策",
+        "专项",
+        "12",
+        "1"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 5.9,
+        "total": 74.5,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。这一变化发生在国家广播电视总局12月1日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。记者分别于12月2日与12月5日截取“红果热播榜”搜索导航页面，对比发现，平台在榜单分类筛选中摘除了大量高度同质化、套路化的题材标签。（北京日报）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211060",
+          "pub_time": "2026-12-06 12:54:00",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-002",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "广电总局 12 月 1 日微短剧专项治理推进会后，红果短剧下架“重生”“穿越”“甜宠”等题材分类入口，短剧供给端进入合规重构期。",
+        "by_sector": [
+          {
+            "sector": "微短剧平台与制作方",
+            "direction": "利空",
+            "short_term": "同质化题材产能受限，上新节奏放缓",
+            "long_term": "内容向现实题材与精品化迁移，成本上升"
+          },
+          {
+            "sector": "内容审核与版权服务",
+            "direction": "利好",
+            "short_term": "平台自查与审核需求增加",
+            "long_term": "合规服务成为常态化支出"
+          },
+          {
+            "sector": "广告与投流",
+            "direction": "中性偏空",
+            "short_term": "投流素材与人群包效率短期下降",
+            "long_term": "投放向合规内容集中，单价可能抬升"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "短剧编剧、演员与制作团队",
+            "effect": "题材受限，项目立项更谨慎",
+            "action_hint": "建议跟踪总局备案与平台选题指引"
+          },
+          {
+            "group": "平台用户",
+            "effect": "同质化推荐减少，内容口味变化",
+            "action_hint": "建议关注平台榜单与分类调整"
+          },
+          {
+            "group": "广告主与投流服务商",
+            "effect": "转化成本短期波动",
+            "action_hint": "建议复核投放素材的合规与合规题材匹配"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "1—2 个月内以平台自查与标签清理为主",
+          "long_term": "1 年以上看备案制与精品化能否形成新供给"
+        },
+        "layers": {
+          "surface": "App 里少了一批题材标签",
+          "deep": "微短剧从流量驱动转向备案与内容质量约束，平台的推荐与分类权被纳入监管视野"
+        },
+        "people_impact": {
+          "affected": "短剧从业者、平台用户、广告主",
+          "short_term": "项目减少与收入波动",
+          "long_term": "行业集中度提升，内容结构改变",
+          "what_to_check": "广电总局后续细则、平台备案与上新数据"
+        },
+        "confidence": "low",
+        "evidence_gap": "观察来自媒体报道的页面比对，未见监管文件原文与平台官方说明",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
     {
       "title": "“算力金属”爆发，铟价格大涨350%",
       "one_liner": "AI算力产业链带动“算力金属”需求",
@@ -65,7 +303,352 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261206-tech-001",
+      "id": "20261206-tech-003",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "AI 算力需求带动磷化铟衬底与 PCB 微钻订单，金属铟价格从 2020 年不足 100 万元/吨涨至约 450 万元/吨，上游材料紧缺沿光模块与 PCB 链传导。",
+        "by_sector": [
+          {
+            "sector": "稀有金属冶炼与回收",
+            "direction": "利好",
+            "short_term": "铟价上行带动冶炼与再生回收利润",
+            "long_term": "供给受锌冶炼副产约束，弹性有限"
+          },
+          {
+            "sector": "光模块与光芯片",
+            "direction": "中性偏空",
+            "short_term": "磷化铟衬底成本与交期压力上升",
+            "long_term": "衬底产能扩张决定毛利率空间"
+          },
+          {
+            "sector": "PCB 与微钻",
+            "direction": "利好",
+            "short_term": "钻针月产能从 7000 万支扩至近 1.1 亿支",
+            "long_term": "高多层板与 AI 服务器需求支撑扩产"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "光模块与 PCB 制造企业",
+            "effect": "上游材料涨价与排产紧张并行",
+            "action_hint": "建议跟踪长协价与库存周转"
+          },
+          {
+            "group": "上游材料与回收企业",
+            "effect": "价格弹性带来盈利改善",
+            "action_hint": "建议核对实际产能与环保约束"
+          },
+          {
+            "group": "普通投资者",
+            "effect": "题材波动大，容易被短期价格叙事牵引",
+            "action_hint": "建议以企业实际订单与毛利验证，而非仅看金属价格"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "价格与排产紧张在 1—2 个季度内延续",
+          "long_term": "衬底与钻针扩产落地后供需再平衡"
+        },
+        "layers": {
+          "surface": "一种小金属价格大涨",
+          "deep": "算力硬件的瓶颈正从芯片设计转向材料与精密加工，产业链利润向卡位环节迁移"
+        },
+        "people_impact": {
+          "affected": "光模块与 PCB 从业者、上游材料企业、相关投资者",
+          "short_term": "材料成本与交期压力",
+          "long_term": "产业向材料自主与精密加工升级",
+          "what_to_check": "铟现货价格、衬底厂商扩产与海外订单兑现"
+        },
+        "confidence": "low",
+        "evidence_gap": "价格与订单数据来自媒体转述，未核对交易所或行业协会原始报价",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
+      "one_liner": "当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-06 10:00:30",
+      "tags": [
+        "综合要闻",
+        "200",
+        "12"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.1,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 72.1,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子计算机Helios。Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。（界面）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211053",
+          "pub_time": "2026-12-06 10:00:30",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-004",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "英国政府把量子计算开发平台合同授予 Quantinuum，采用离子阱架构并联合量子纠错伙伴交付，量子硬件进入国家级平台验证阶段。",
+        "by_sector": [
+          {
+            "sector": "量子计算硬件",
+            "direction": "利好",
+            "short_term": "离子阱路线获得政府订单背书",
+            "long_term": "路线竞争取决于纠错与规模化能力"
+          },
+          {
+            "sector": "量子纠错与软件",
+            "direction": "利好",
+            "short_term": "Nu Quantum、Riverlane 等伙伴进入交付链",
+            "long_term": "纠错成为量子实用化的核心卡位"
+          },
+          {
+            "sector": "国内量子科技产业链",
+            "direction": "中性",
+            "short_term": "海外进展强化主题热度",
+            "long_term": "国内以超导与离子阱并行推进，需看自主订单"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "量子科技从业者与研究者",
+            "effect": "国际平台化趋势明确",
+            "action_hint": "建议跟踪合同交付节点与技术指标"
+          },
+          {
+            "group": "关注量子主题的投资者",
+            "effect": "主题催化多于业绩兑现",
+            "action_hint": "建议区分订单金额与商业化收入"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "平台建设期 1 年内以研发交付为主",
+          "long_term": "实用化仍需多年，纠错进展是关键变量"
+        },
+        "layers": {
+          "surface": "一份英国政府合同",
+          "deep": "量子计算正从实验室指标竞争转向政府采购与平台化交付，产业化的入口是国家队订单"
+        },
+        "people_impact": {
+          "affected": "量子研发人员、主题投资者、相关供应商",
+          "short_term": "研发岗位与供应链订单增加",
+          "long_term": "技术路线收敛影响长期投入方向",
+          "what_to_check": "合同金额与期限、Helios 等系统的公开指标"
+        },
+        "confidence": "low",
+        "evidence_gap": "合同金额、期限与验收标准未披露，仅媒体转述",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "香港财政司司长陈茂波将率团访问西安、重庆和成都",
+      "one_liner": "12月6日，香港特区政府财政司司长陈茂波发表网志称，“明天下午我将率团启程前往西安、重庆和成都访问五天，除了出席推介会和圆桌讨论外，亦会到访",
+      "category": "科研与专项",
+      "category_color": "#059669",
+      "pub_time": "2026-12-06 15:24:43",
+      "tags": [
+        "科研与专项",
+        "科研",
+        "12",
+        "6"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.5,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 71.0,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月6日，香港特区政府财政司司长陈茂波发表网志称，“明天下午我将率团启程前往西安、重庆和成都访问五天，除了出席推介会和圆桌讨论外，亦会到访当地的科研机构和企业。西安的科研和航空航天实力雄厚，重庆在先进制造和国际物流通道方面具备优势，成都则在电子信息、新能源和商业航天等领域基础坚实。”",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211069",
+          "pub_time": "2026-12-06 15:24:43",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-005",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "香港财政司司长陈茂波 12 月 7 日起率团访问西安、重庆、成都五天，对接科研、先进制造、国际物流与商业航天，港资与内地产业协同预期升温。",
+        "by_sector": [
+          {
+            "sector": "香港金融与专业服务",
+            "direction": "利好",
+            "short_term": "推介会与圆桌对接带来项目储备",
+            "long_term": "香港作为融资与出海平台的角色强化"
+          },
+          {
+            "sector": "内地先进制造与商业航天",
+            "direction": "利好",
+            "short_term": "对接港资与海外渠道",
+            "long_term": "西部产业集群与香港资本市场联动"
+          },
+          {
+            "sector": "跨境物流与贸易",
+            "direction": "中性偏利好",
+            "short_term": "重庆国际物流通道受关注",
+            "long_term": "西部陆海新通道与香港航运金融协同"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "三地科研机构与科创企业",
+            "effect": "获得对接香港资本与专业服务的机会",
+            "action_hint": "建议跟踪推介会签约与后续落地项目"
+          },
+          {
+            "group": "港资与在港中资机构",
+            "effect": "西部项目源增加",
+            "action_hint": "建议关注三地产业目录与园区政策"
+          },
+          {
+            "group": "相关行业从业者",
+            "effect": "短期以会谈与考察为主，实际岗位变化滞后",
+            "action_hint": "建议跟踪后续合作协议与投资落地"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "访问期与随后 1 个季度以签署与考察为主",
+          "long_term": "1 年以上看项目落地与资金到位"
+        },
+        "layers": {
+          "surface": "一次为期五天的内陆访问",
+          "deep": "香港在寻找金融之外的第二增长曲线，把内地科研与制造能力接入自身融资与出海通道"
+        },
+        "people_impact": {
+          "affected": "三地科创企业、港资机构、跨境物流从业者",
+          "short_term": "对接机会增加，实质变化有限",
+          "long_term": "区域产业与资本流动格局变化",
+          "what_to_check": "访问期间的备忘录与签约清单、后续落地公告"
+        },
+        "confidence": "low",
+        "evidence_gap": "信息来源为司长网志，具体合作项目与金额尚未公布",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "特朗普签署加快能源项目审批的法案，对消费者和企业意味着什么",
+      "one_liner": "总统唐纳德·特朗普签署的一项新措施可能缩短联邦许可审批周期",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-05 16:58:33",
+      "tags": [
+        "综合要闻"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary_original": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.2,
+        "authority": 7.5,
+        "impact": 5.0,
+        "total": 49.4,
+        "reasons": [
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "来源为境外媒体，按版本偏好降权",
+          "全部信源均为境外英文媒体",
+          "发布时间距今约 15 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 CNBC · Markets公开报道：总统唐纳德·特朗普签署的一项新措施可能缩短联邦许可审批周期。这些群体可能从中受益。",
+      "sources": [
+        {
+          "name": "CNBC · Markets",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+          "pub_time": "2026-12-05 16:58:33",
+          "authority": 8.5,
+          "role": "境外交叉",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-006",
       "date": "2026-12-06",
       "interpretation": {
         "status": "ready",
@@ -130,315 +713,6 @@
         "confidence": "low",
         "evidence_gap": "仅单源英文报道与标题，缺少法案条款、适用范围与生效时间",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "快意电梯：拟作价4.68亿元取得江木智能60%股权，切入算力网络、数据中心及AI基础设施检测设备高增长赛道",
-      "one_liner": "快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标",
-      "category": "人工智能",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-06 15:52:33",
-      "tags": [
-        "人工智能",
-        "政策",
-        "AI",
-        "算力",
-        "53.5897%"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": true,
-      "policy_hits": [
-        "公告",
-        "方案"
-      ],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 7.9,
-        "authority": 8.5,
-        "impact": 7.0,
-        "total": 87.8,
-        "reasons": [
-          "中国境内政策/官方发布，按版本偏好加权"
-        ]
-      },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标的公司的53.5897%股权，合计作价4.68亿元取得60%股权并取得其控制权，标的公司纳入合并报表。标的公司主营光通信检测解决方案，为CPO、NPO及高速光模块提供测试设备和自动化解决方案。原股东承诺标的公司2026-2028年度累计净利润不低于2.1亿元。本次交易初步预计将形成约3.6亿元的商誉。",
-      "sources": [
-        {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211072",
-          "pub_time": "2026-12-06 15:52:33",
-          "authority": 8.5,
-          "role": "快讯/主源",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-tech-002",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
-        "time_horizon": {
-          "short_term": "",
-          "long_term": ""
-        },
-        "layers": {
-          "surface": "",
-          "deep": ""
-        },
-        "people_impact": null,
-        "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
-      }
-    },
-    {
-      "title": "微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签",
-      "one_liner": "12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签",
-      "category": "产业政策",
-      "category_color": "#4f46e5",
-      "pub_time": "2026-12-06 12:54:00",
-      "tags": [
-        "产业政策",
-        "专项",
-        "12",
-        "1"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 7.9,
-        "authority": 8.5,
-        "impact": 5.9,
-        "total": 74.5,
-        "reasons": []
-      },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。这一变化发生在国家广播电视总局12月1日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。记者分别于12月2日与12月5日截取“红果热播榜”搜索导航页面，对比发现，平台在榜单分类筛选中摘除了大量高度同质化、套路化的题材标签。（北京日报）",
-      "sources": [
-        {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211060",
-          "pub_time": "2026-12-06 12:54:00",
-          "authority": 8.5,
-          "role": "快讯/主源",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-tech-003",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
-        "time_horizon": {
-          "short_term": "",
-          "long_term": ""
-        },
-        "layers": {
-          "surface": "",
-          "deep": ""
-        },
-        "people_impact": null,
-        "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
-      }
-    },
-    {
-      "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
-      "one_liner": "当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台",
-      "category": "综合要闻",
-      "category_color": "#64748b",
-      "pub_time": "2026-12-06 10:00:30",
-      "tags": [
-        "综合要闻",
-        "200",
-        "12"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 8.1,
-        "authority": 8.5,
-        "impact": 5.0,
-        "total": 72.1,
-        "reasons": []
-      },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子计算机Helios。Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。（界面）",
-      "sources": [
-        {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211053",
-          "pub_time": "2026-12-06 10:00:30",
-          "authority": 8.5,
-          "role": "快讯/主源",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-tech-004",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
-        "time_horizon": {
-          "short_term": "",
-          "long_term": ""
-        },
-        "layers": {
-          "surface": "",
-          "deep": ""
-        },
-        "people_impact": null,
-        "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
-      }
-    },
-    {
-      "title": "香港财政司司长陈茂波将率团访问西安、重庆和成都",
-      "one_liner": "12月6日，香港特区政府财政司司长陈茂波发表网志称，“明天下午我将率团启程前往西安、重庆和成都访问五天，除了出席推介会和圆桌讨论外，亦会到访",
-      "category": "科研与专项",
-      "category_color": "#059669",
-      "pub_time": "2026-12-06 15:24:43",
-      "tags": [
-        "科研与专项",
-        "科研",
-        "12",
-        "6"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 7.5,
-        "authority": 8.5,
-        "impact": 5.0,
-        "total": 71.0,
-        "reasons": []
-      },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：12月6日，香港特区政府财政司司长陈茂波发表网志称，“明天下午我将率团启程前往西安、重庆和成都访问五天，除了出席推介会和圆桌讨论外，亦会到访当地的科研机构和企业。西安的科研和航空航天实力雄厚，重庆在先进制造和国际物流通道方面具备优势，成都则在电子信息、新能源和商业航天等领域基础坚实。”",
-      "sources": [
-        {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211069",
-          "pub_time": "2026-12-06 15:24:43",
-          "authority": 8.5,
-          "role": "快讯/主源",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-tech-005",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
-        "time_horizon": {
-          "short_term": "",
-          "long_term": ""
-        },
-        "layers": {
-          "surface": "",
-          "deep": ""
-        },
-        "people_impact": null,
-        "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
       }
     }
   ],
