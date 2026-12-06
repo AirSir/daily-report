@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 18:02:08",
+  "generated_at": "2026-12-06 18:02:48",
   "latest_date": "2026-12-06",
   "dates": [
     "2026-11-28",
@@ -110,15 +110,14 @@
       }
     },
     "2026-12-06": {
-      "count": 12,
-      "avg_score": 81.2,
+      "count": 11,
+      "avg_score": 82.1,
       "top_category": "宏观政策",
       "is_demo": false,
       "by_edition": {
-        "finance": 4,
-        "livelihood": 1,
-        "politics": 3,
-        "tech": 4
+        "finance": 3,
+        "tech": 5,
+        "politics": 3
       }
     }
   },
@@ -130,8 +129,8 @@
       "color": "#1d4ed8",
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
-      "count": 38,
-      "avg_score": 87.9,
+      "count": 37,
+      "avg_score": 88.4,
       "categories": [
         "宏观政策",
         "宏观数据",
@@ -149,8 +148,8 @@
       "color": "#4f46e5",
       "tagline": "产业政策与科技监管",
       "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。",
-      "count": 28,
-      "avg_score": 77.2,
+      "count": 29,
+      "avg_score": 77.5,
       "categories": [
         "产业政策",
         "人工智能",
@@ -189,8 +188,8 @@
       "color": "#059669",
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
-      "count": 23,
-      "avg_score": 87.5,
+      "count": 22,
+      "avg_score": 87.4,
       "categories": [
         "社保与养老",
         "医保与医疗",
@@ -222,7 +221,7 @@
       {
         "name": "汇率与债市",
         "color": "#0891b2",
-        "count": 3
+        "count": 2
       },
       {
         "name": "全球市场",
@@ -249,7 +248,7 @@
       {
         "name": "人工智能",
         "color": "#7c3aed",
-        "count": 6
+        "count": 7
       },
       {
         "name": "半导体与算力",
@@ -264,12 +263,12 @@
       {
         "name": "科研与专项",
         "color": "#059669",
-        "count": 1
+        "count": 2
       },
       {
         "name": "监管与标准",
         "color": "#b45309",
-        "count": 4
+        "count": 3
       },
       {
         "name": "科技企业",
@@ -358,7 +357,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 3
+        "count": 2
       }
     ]
   },
@@ -416,7 +415,7 @@
     {
       "name": "科研与专项",
       "color": "#64748b",
-      "count": 1
+      "count": 2
     },
     {
       "name": "医保与医疗",
@@ -426,7 +425,7 @@
     {
       "name": "汇率与债市",
       "color": "#64748b",
-      "count": 3
+      "count": 2
     },
     {
       "name": "科技企业",
@@ -451,7 +450,7 @@
     {
       "name": "监管与标准",
       "color": "#64748b",
-      "count": 4
+      "count": 3
     },
     {
       "name": "物价与消费",
@@ -476,12 +475,12 @@
     {
       "name": "综合要闻",
       "color": "#64748b",
-      "count": 12
+      "count": 11
     },
     {
       "name": "人工智能",
       "color": "#64748b",
-      "count": 6
+      "count": 7
     },
     {
       "name": "对外开放",
@@ -505,8 +504,8 @@
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "stats": {
-    "total_articles": 114,
+    "total_articles": 113,
     "days": 9,
-    "avg_score": 86.0
+    "avg_score": 86.2
   }
 }
