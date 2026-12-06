@@ -1,142 +1,14 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07 07:02:42",
+  "generated_at": "2026-12-07 07:30:11",
   "is_demo": false,
   "meta": {
-    "count": 1,
-    "avg_score": 74.2,
-    "top_category": "科技企业",
+    "count": 0,
+    "avg_score": 0.0,
+    "top_category": "",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
-  "articles": [
-    {
-      "title": "吉利星越L PLUS上市，售价14.77万元起",
-      "one_liner": "12月6日，吉利汽车中国星系列中大型旗舰SUV星越L PLUS上市，共推出5款车型，售价为14.77万~18.97万元",
-      "category": "科技企业",
-      "category_color": "#dc2626",
-      "pub_time": "2026-12-06 21:09:29",
-      "tags": [
-        "科技企业",
-        "上市",
-        "48.41%",
-        "18.97"
-      ],
-      "edition": "tech",
-      "edition_name": "科技",
-      "edition_color": "#4f46e5",
-      "edition_icon": "◈",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 8.0,
-        "accuracy": 7.6,
-        "authority": 8.5,
-        "impact": 6.0,
-        "total": 74.2,
-        "reasons": []
-      },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：12月6日，吉利汽车中国星系列中大型旗舰SUV星越L PLUS上市，共推出5款车型，售价为14.77万~18.97万元。新车搭载吉利i-HEV智擎混动系统，混动专用2.0TD发动机最大功率160kW，热效率48.41%，百公里综合油耗4L；揽晖至尊版、大师典藏版还配备激光雷达，搭载千里浩瀚H5高阶辅助驾驶系统。",
-      "sources": [
-        {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211106",
-          "pub_time": "2026-12-06 21:09:29",
-          "authority": 8.5,
-          "role": "快讯/主源",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261207-tech-001",
-      "date": "2026-12-07",
-      "interpretation": {
-        "status": "ready",
-        "summary": "吉利星越L PLUS以14.77万元起上市，混动与高阶辅助驾驶下放到15万级中大型SUV，是自主品牌价格与技术配置同时挤压合资燃油车的又一次动作。",
-        "by_sector": [
-          {
-            "sector": "自主品牌整车",
-            "direction": "利好",
-            "short_term": "15万级中大型SUV的配置门槛被抬高，同价位竞品承压",
-            "long_term": "混动与智驾成为该价格带的标配，产品周期缩短"
-          },
-          {
-            "sector": "合资燃油车",
-            "direction": "利空",
-            "short_term": "同价位燃油SUV的价格与配置优势进一步削弱",
-            "long_term": "合资品牌在中端市场的份额压力持续"
-          },
-          {
-            "sector": "汽车零部件与智驾供应链",
-            "direction": "利好",
-            "short_term": "激光雷达与高阶辅助驾驶方案向15万级车型渗透",
-            "long_term": "中低价格带的智驾渗透率提升，供应链规模效应显现"
-          },
-          {
-            "sector": "二手车与置换市场",
-            "direction": "中性",
-            "short_term": "新车价格下探影响同级二手车残值预期",
-            "long_term": "技术迭代加快，残值曲线更陡"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "15万~19万元预算的购车家庭",
-            "effect": "同价位可选的中大型SUV在油耗与智驾配置上更丰富",
-            "action_hint": "核对工信部油耗与配置公告、到店试驾与保修条款"
-          },
-          {
-            "group": "合资品牌经销商",
-            "effect": "同价位竞品压力加大，促销空间被压缩",
-            "action_hint": "关注厂家商务政策与库存周转变化"
-          },
-          {
-            "group": "汽车零部件从业者",
-            "effect": "智驾与混动相关订单结构变化",
-            "action_hint": "跟踪整车厂定点公告与月度产销数据"
-          },
-          {
-            "group": "网约车与长途通勤用户",
-            "effect": "百公里4L的油耗水平降低使用成本",
-            "action_hint": "核对实测油耗与保养周期"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "上市初期订单与终端优惠是最近的观察指标",
-          "long_term": "15万级市场的技术与价格基准被重设，合资与自主的份额结构继续调整"
-        },
-        "layers": {
-          "surface": "一款新车以14.77万元起售，配混动与激光雷达",
-          "deep": "技术下沉到主流价格带，意味着自主品牌的竞争从“配置堆叠”转向“成本控制能力”的比拼"
-        },
-        "people_impact": {
-          "affected": "15万~19万元预算的购车家庭、合资品牌经销商、汽车零部件从业者",
-          "short_term": "同价位选择变多，购车决策周期可能拉长",
-          "long_term": "车辆保值率与技术迭代速度成为家庭用车成本的重要变量",
-          "what_to_check": "工信部车辆公告中的油耗与配置参数、厂家公布的保修与三电质保条款"
-        },
-        "confidence": "low",
-        "evidence_gap": "仅单一信源报道上市信息，价格与配置未与厂家官方发布逐项核对，且无销量与订单数据",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    }
-  ],
+  "articles": [],
   "edition": {
     "id": "tech",
     "name": "科技",
