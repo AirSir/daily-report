@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07 07:00:15",
+  "generated_at": "2026-12-07 07:00:54",
   "is_demo": false,
   "meta": {
     "count": 8,
@@ -20,7 +20,7 @@
         "政策",
         "GDP",
         "失业率",
-        "15"
+        "10"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -408,8 +408,8 @@
       "pub_time": "2026-12-06 21:44:33",
       "tags": [
         "宏观政策",
-        "5.36",
-        "2026"
+        "11.1",
+        "17.9"
       ],
       "edition": "finance",
       "edition_name": "财经",
