@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 18:01:09",
+  "generated_at": "2026-12-06 18:02:07",
   "is_demo": false,
   "meta": {
-    "count": 9,
-    "avg_score": 76.9,
-    "top_category": "综合要闻",
+    "count": 12,
+    "avg_score": 81.2,
+    "top_category": "宏观政策",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。",
     "by_edition": [
       {
@@ -14,44 +14,47 @@
         "icon": "¥",
         "color": "#1d4ed8",
         "count": 4,
-        "avg_score": 79.2
+        "avg_score": 87.2
       },
       {
         "id": "tech",
         "name": "科技",
         "icon": "◈",
         "color": "#4f46e5",
-        "count": 1,
-        "avg_score": 48.4
+        "count": 4,
+        "avg_score": 72.8
       },
       {
         "id": "politics",
         "name": "时政",
         "icon": "§",
         "color": "#be185d",
-        "count": 2,
-        "avg_score": 81.5
+        "count": 3,
+        "avg_score": 81.4
       },
       {
         "id": "livelihood",
         "name": "民生",
         "icon": "☗",
         "color": "#059669",
-        "count": 2,
-        "avg_score": 82.2
+        "count": 1,
+        "avg_score": 89.8
       }
     ]
   },
   "articles": [
     {
-      "title": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
-      "one_liner": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+      "title": "据日本共同社报道，日本央行已告知政府，计划在12月17日至18日举行的下一次货币政策会议上，将政策利率从目前的1.25%上调至1.5%。",
+      "one_liner": "据日本共同社报道，日本央行已告知政府，计划在12月17日至18日举行的下一次货币政策会议上，将政策利率从目前的1.25%上调至1.5%",
       "category": "宏观政策",
       "category_color": "#1d4ed8",
-      "pub_time": "2026-12-04 00:00:00",
+      "pub_time": "2026-12-06 14:25:33",
       "tags": [
         "宏观政策",
-        "政策"
+        "政策",
+        "央行",
+        "货币政策",
+        "1.25%"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -59,7 +62,7 @@
       "edition_icon": "¥",
       "is_policy": true,
       "policy_hits": [
-        "部署"
+        "央行"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -69,26 +72,23 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 10.0,
-        "accuracy": 4.0,
-        "authority": 10.0,
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
         "impact": 8.5,
-        "total": 88.5,
+        "total": 94.2,
         "reasons": [
-          "含官方/一手出处",
-          "中国境内政策/官方发布，按版本偏好加权",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 66 小时，时效轻微衰减"
+          "中国境内政策/官方发布，按版本偏好加权"
         ]
       },
-      "details": "公开信息显示：国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：据日本共同社报道，日本央行已告知政府，计划在12月17日至18日举行的下一次货币政策会议上，将政策利率从目前的1.25%上调至1.5%。",
       "sources": [
         {
-          "name": "国家发展改革委 · 新闻发布",
-          "url": "https://www.ndrc.gov.cn/202612/t20261204_1410426.html",
-          "pub_time": "2026-12-04 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211067",
+          "pub_time": "2026-12-06 14:25:33",
+          "authority": 8.5,
+          "role": "快讯/主源",
           "translated": false
         }
       ],
@@ -98,7 +98,7 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "evidence_gap": "仅单一信源，未做交叉验证",
       "warnings": [
         "待核实"
       ],
@@ -172,6 +172,361 @@
         },
         "confidence": "low",
         "evidence_gap": "仅有标题与原文链接，缺少会议具体部署内容、项目规模、资金安排与时间表",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府主要负责人进行约谈。应急管理部、住房城乡建设部、国家消防救援局等有关部门参加约谈。",
+      "one_liner": "近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-06 12:37:24",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "国务院"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国务院"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.3,
+        "authority": 8.5,
+        "impact": 8.9,
+        "total": 94.2,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：近日，根据《国务院安委会安全生产约谈实施办法(试行)》相关规定，国务院安委会办公室对近期发生重大火灾事故的福建省泉州市、山西省太原市人民政府主要负责人进行约谈。应急管理部、住房城乡建设部、国家消防救援局等有关部门参加约谈。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211058",
+          "pub_time": "2026-12-06 12:37:24",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-002",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "人民银行举行新任局处级干部宪法宣誓仪式，属内部人事与履职程序，不构成政策变化。",
+        "by_sector": [
+          {
+            "sector": "金融监管机构",
+            "direction": "中性",
+            "short_term": "内部履职程序，无业务规则调整",
+            "long_term": "干部轮换可能影响具体条线的执行风格"
+          },
+          {
+            "sector": "银行业金融机构",
+            "direction": "中性",
+            "short_term": "对日常监管报送与业务无直接影响",
+            "long_term": "需关注新任干部分管条线的监管重点"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "人民银行系统工作人员",
+            "effect": "属内部仪式性活动",
+            "action_hint": "建议以人民银行官网人事与新闻发布为准"
+          },
+          {
+            "group": "银行合规与同业人员",
+            "effect": "短期无实质影响",
+            "action_hint": "建议跟踪后续人事任免公告与条线监管口径"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "无政策与市场影响",
+          "long_term": "干部配置变化可能体现在后续监管执法节奏上"
+        },
+        "layers": {
+          "surface": "一次宪法宣誓仪式",
+          "deep": "监管机构干部制度化履职，人事信息本身不是政策信号"
+        },
+        "people_impact": {
+          "affected": "人民银行系统工作人员、银行合规人员",
+          "short_term": "无直接可感知影响",
+          "long_term": "分管条线调整可能改变检查与督导的重点",
+          "what_to_check": "人民银行官网人事任免与新闻发布栏目"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅标题与链接，缺少任职人员、分管领域等具体信息",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。（国家能源局）",
+      "one_liner": "根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-06 09:26:22",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "2026",
+        "1000"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国家能源局"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 7.5,
+        "total": 91.0,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。（国家能源局）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211051",
+          "pub_time": "2026-12-06 09:26:22",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-003",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部就企业可持续披露准则第 2 号——生物多样性（试行）征求意见，意味着可持续披露体系从气候议题向生态议题扩展。",
+        "by_sector": [
+          {
+            "sector": "上市公司信息披露",
+            "direction": "中性",
+            "short_term": "征求意见阶段，企业以反馈意见为主",
+            "long_term": "若正式发布，生物多样性相关信息披露要求增加"
+          },
+          {
+            "sector": "ESG 咨询与鉴证服务",
+            "direction": "利好",
+            "short_term": "准则研讨与培训需求上升",
+            "long_term": "生态议题鉴证与数据服务形成新业务"
+          },
+          {
+            "sector": "农林牧渔与生态相关产业",
+            "direction": "分化",
+            "short_term": "披露准备增加管理成本",
+            "long_term": "生态影响可量化的企业更易获得绿色融资"
+          },
+          {
+            "sector": "银行绿色信贷",
+            "direction": "中性",
+            "short_term": "项目生态影响评估口径可能细化",
+            "long_term": "生物多样性风险纳入信贷评估"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "上市公司董秘与财务团队",
+            "effect": "需评估准则适用范围与披露成本",
+            "action_hint": "建议在征求意见期内核对财政部会计司原文并提交反馈"
+          },
+          {
+            "group": "ESG 与可持续发展从业者",
+            "effect": "新增生物多样性议题的专业需求",
+            "action_hint": "建议跟踪准则定稿与配套指南"
+          },
+          {
+            "group": "投资者",
+            "effect": "企业生态风险信息可得性提高",
+            "action_hint": "建议核对后续正式稿的披露口径与施行范围"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "征求意见期内以规则讨论为主",
+          "long_term": "正式实施后改变企业非财务信息披露结构"
+        },
+        "layers": {
+          "surface": "一份征求意见稿的通知",
+          "deep": "可持续披露从气候单一议题走向生态与自然资本，披露范围与鉴证需求同步扩张"
+        },
+        "people_impact": {
+          "affected": "上市公司披露团队、ESG 从业者、生态相关产业企业主",
+          "short_term": "主要是意见征集与内部评估，无立即合规义务",
+          "long_term": "披露与鉴证成本上升，生态绩效成为融资与合作的参考项",
+          "what_to_check": "财政部会计司征求意见稿全文、反馈截止时间与后续正式稿"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅标题与链接，缺少准则适用范围、披露指标与实施时间",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标的公司的53.5897%股权，合计作价4.68亿元取得60%股权并取得其控制权，标的公司纳入合并报表。标的公司主营光通信检测解决方案，为CPO、NPO及高速光模块提供测试设备和自动化解决方案。原股东承诺标的公司2026-2028年度累计净利润不低于2.1亿元。本次交易初步预计将形成约3.6亿元的商誉。",
+      "one_liner": "快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-06 15:52:33",
+      "tags": [
+        "综合要闻",
+        "政策",
+        "53.5897%",
+        "6.4103%"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "公告",
+        "方案"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 7.0,
+        "total": 89.8,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：快意电梯公告，公司拟以5000万元向上海江木智能科技有限公司增资，取得其增资后6.4103%股权，并以4.18亿元受让原股东合计持有增资后标的公司的53.5897%股权，合计作价4.68亿元取得60%股权并取得其控制权，标的公司纳入合并报表。标的公司主营光通信检测解决方案，为CPO、NPO及高速光模块提供测试设备和自动化解决方案。原股东承诺标的公司2026-2028年度累计净利润不低于2.1亿元。本次交易初步预计将形成约3.6亿元的商誉。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211072",
+          "pub_time": "2026-12-06 15:52:33",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-live-001",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部甘肃监管局对高海拔地区医疗服务能力提升开展绩效评价，指向财政资金使用效果的事后核查，而非新增投入。",
+        "by_sector": [
+          {
+            "sector": "基层医疗服务",
+            "direction": "中性",
+            "short_term": "绩效评价属监督环节，不直接增加医疗资源",
+            "long_term": "评价结果可能影响后续资金分配与项目安排"
+          },
+          {
+            "sector": "财政资金绩效管理",
+            "direction": "中性",
+            "short_term": "监管局开展现场评价，被评单位需准备资料",
+            "long_term": "绩效导向的资金分配机制进一步强化"
+          },
+          {
+            "sector": "医疗设备与信息化供应",
+            "direction": "中性",
+            "short_term": "评价聚焦已投入项目，新增采购不确定",
+            "long_term": "若评价发现短板，后续补短板采购可能增加"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "高海拔地区居民",
+            "effect": "服务能力提升的持续性取决于评价后的整改与投入",
+            "action_hint": "建议关注本地卫健部门公开的服务能力建设信息"
+          },
+          {
+            "group": "基层医疗机构与医务人员",
+            "effect": "需配合绩效评价提供台账与数据",
+            "action_hint": "建议核对专项资金管理办法与绩效指标口径"
+          },
+          {
+            "group": "患者与家属",
+            "effect": "短期就医流程无变化",
+            "action_hint": "建议以本地医院公示的科室与转诊安排为准"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "绩效评价实施阶段，被评单位承担资料准备工作",
+          "long_term": "评价结果与后续资金安排挂钩，影响基层医疗投入结构"
+        },
+        "layers": {
+          "surface": "一次绩效评价工作报道",
+          "deep": "财政资金从重分配到重效果，监管局属地化监督承担核查职能"
+        },
+        "people_impact": {
+          "affected": "高海拔地区居民、基层医疗机构与医务人员",
+          "short_term": "就医与报销口径不变，机构端增加评价配合工作",
+          "long_term": "基层服务能力补短板的方向由评价结果决定",
+          "what_to_check": "财政部甘肃监管局与甘肃省卫健委公开的绩效评价与整改信息"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅标题与链接，缺少评价范围、资金规模、评价结论",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
@@ -297,255 +652,25 @@
       }
     },
     {
-      "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
-      "one_liner": "中国人民银行举行新任局处级干部宪法宣誓仪式",
-      "category": "宏观政策",
-      "category_color": "#1d4ed8",
-      "pub_time": "2026-12-04 00:00:00",
+      "title": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "one_liner": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "category": "中央政策",
+      "category_color": "#be185d",
+      "pub_time": "2026-12-01 00:00:00",
       "tags": [
-        "宏观政策",
-        "政策"
-      ],
-      "edition": "finance",
-      "edition_name": "财经",
-      "edition_color": "#1d4ed8",
-      "edition_icon": "¥",
-      "is_policy": true,
-      "policy_hits": [
-        "人民银行"
-      ],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 10.0,
-        "accuracy": 4.0,
-        "authority": 10.0,
-        "impact": 6.5,
-        "total": 82.5,
-        "reasons": [
-          "含官方/一手出处",
-          "中国境内政策/官方发布，按版本偏好加权",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 66 小时，时效轻微衰减"
-        ]
-      },
-      "details": "公开信息显示：中国人民银行举行新任局处级干部宪法宣誓仪式。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
-      "sources": [
-        {
-          "name": "中国人民银行",
-          "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html",
-          "pub_time": "2026-12-04 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-fin-002",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "ready",
-        "summary": "人民银行举行新任局处级干部宪法宣誓仪式，属内部人事与履职程序，不构成政策变化。",
-        "by_sector": [
-          {
-            "sector": "金融监管机构",
-            "direction": "中性",
-            "short_term": "内部履职程序，无业务规则调整",
-            "long_term": "干部轮换可能影响具体条线的执行风格"
-          },
-          {
-            "sector": "银行业金融机构",
-            "direction": "中性",
-            "short_term": "对日常监管报送与业务无直接影响",
-            "long_term": "需关注新任干部分管条线的监管重点"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "人民银行系统工作人员",
-            "effect": "属内部仪式性活动",
-            "action_hint": "建议以人民银行官网人事与新闻发布为准"
-          },
-          {
-            "group": "银行合规与同业人员",
-            "effect": "短期无实质影响",
-            "action_hint": "建议跟踪后续人事任免公告与条线监管口径"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "无政策与市场影响",
-          "long_term": "干部配置变化可能体现在后续监管执法节奏上"
-        },
-        "layers": {
-          "surface": "一次宪法宣誓仪式",
-          "deep": "监管机构干部制度化履职，人事信息本身不是政策信号"
-        },
-        "people_impact": {
-          "affected": "人民银行系统工作人员、银行合规人员",
-          "short_term": "无直接可感知影响",
-          "long_term": "分管条线调整可能改变检查与督导的重点",
-          "what_to_check": "人民银行官网人事任免与新闻发布栏目"
-        },
-        "confidence": "low",
-        "evidence_gap": "仅标题与链接，缺少任职人员、分管领域等具体信息",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "靶向发力 精准问效 ——财政部甘肃监管局扎实开展高海拔地区医疗服务能力提升绩效评价",
-      "one_liner": "靶向发力 精准问效 ——财政部甘肃监管局扎实开展高海拔地区医疗服务能力提升绩效评价",
-      "category": "综合要闻",
-      "category_color": "#64748b",
-      "pub_time": "2026-12-04 00:00:00",
-      "tags": [
-        "综合要闻",
-        "政策"
-      ],
-      "edition": "livelihood",
-      "edition_name": "民生",
-      "edition_color": "#059669",
-      "edition_icon": "☗",
-      "is_policy": true,
-      "policy_hits": [
-        "财政部"
-      ],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 10.0,
-        "accuracy": 4.7,
-        "authority": 10.0,
-        "impact": 6.0,
-        "total": 82.4,
-        "reasons": [
-          "含官方/一手出处",
-          "中国境内政策/官方发布，按版本偏好加权",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 66 小时，时效轻微衰减"
-        ]
-      },
-      "details": "公开信息显示：靶向发力 精准问效 ——财政部甘肃监管局扎实开展高海拔地区医疗服务能力提升绩效评价。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
-      "sources": [
-        {
-          "name": "财政部",
-          "url": "http://gs.mof.gov.cn/dcyj/202611/t20261117_4004851.htm",
-          "pub_time": "2026-12-04 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-live-001",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "ready",
-        "summary": "财政部甘肃监管局对高海拔地区医疗服务能力提升开展绩效评价，指向财政资金使用效果的事后核查，而非新增投入。",
-        "by_sector": [
-          {
-            "sector": "基层医疗服务",
-            "direction": "中性",
-            "short_term": "绩效评价属监督环节，不直接增加医疗资源",
-            "long_term": "评价结果可能影响后续资金分配与项目安排"
-          },
-          {
-            "sector": "财政资金绩效管理",
-            "direction": "中性",
-            "short_term": "监管局开展现场评价，被评单位需准备资料",
-            "long_term": "绩效导向的资金分配机制进一步强化"
-          },
-          {
-            "sector": "医疗设备与信息化供应",
-            "direction": "中性",
-            "short_term": "评价聚焦已投入项目，新增采购不确定",
-            "long_term": "若评价发现短板，后续补短板采购可能增加"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "高海拔地区居民",
-            "effect": "服务能力提升的持续性取决于评价后的整改与投入",
-            "action_hint": "建议关注本地卫健部门公开的服务能力建设信息"
-          },
-          {
-            "group": "基层医疗机构与医务人员",
-            "effect": "需配合绩效评价提供台账与数据",
-            "action_hint": "建议核对专项资金管理办法与绩效指标口径"
-          },
-          {
-            "group": "患者与家属",
-            "effect": "短期就医流程无变化",
-            "action_hint": "建议以本地医院公示的科室与转诊安排为准"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "绩效评价实施阶段，被评单位承担资料准备工作",
-          "long_term": "评价结果与后续资金安排挂钩，影响基层医疗投入结构"
-        },
-        "layers": {
-          "surface": "一次绩效评价工作报道",
-          "deep": "财政资金从重分配到重效果，监管局属地化监督承担核查职能"
-        },
-        "people_impact": {
-          "affected": "高海拔地区居民、基层医疗机构与医务人员",
-          "short_term": "就医与报销口径不变，机构端增加评价配合工作",
-          "long_term": "基层服务能力补短板的方向由评价结果决定",
-          "what_to_check": "财政部甘肃监管局与甘肃省卫健委公开的绩效评价与整改信息"
-        },
-        "confidence": "low",
-        "evidence_gap": "仅标题与链接，缺少评价范围、资金规模、评价结论",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "财政部有关负责人就“1+10”对话会答记者问",
-      "one_liner": "财政部有关负责人就“1+10”对话会答记者问",
-      "category": "综合要闻",
-      "category_color": "#64748b",
-      "pub_time": "2026-12-03 00:00:00",
-      "tags": [
-        "综合要闻",
+        "中央政策",
         "政策",
-        "10",
-        "1"
+        "意见",
+        "2"
       ],
-      "edition": "livelihood",
-      "edition_name": "民生",
-      "edition_color": "#059669",
-      "edition_icon": "☗",
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
       "is_policy": true,
       "policy_hits": [
-        "财政部"
+        "意见",
+        "征求意见"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -556,23 +681,23 @@
       "summary_original": "",
       "score": {
         "credibility": 10.0,
-        "accuracy": 5.5,
+        "accuracy": 4.8,
         "authority": 10.0,
-        "impact": 6.0,
-        "total": 82.0,
+        "impact": 6.9,
+        "total": 81.3,
         "reasons": [
           "含官方/一手出处",
           "中国境内政策/官方发布，按版本偏好加权",
           "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 90 小时，时效轻微衰减"
+          "发布时间距今约 138 小时，时效轻微衰减"
         ]
       },
-      "details": "公开信息显示：财政部有关负责人就“1+10”对话会答记者问。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "details": "公开信息显示：《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
       "sources": [
         {
           "name": "财政部",
-          "url": "http://www.mof.gov.cn/202612/t20261203_4005820.htm",
-          "pub_time": "2026-12-03 00:00:00",
+          "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+          "pub_time": "2026-12-01 00:00:00",
           "authority": 10.0,
           "role": "官方一手出处",
           "translated": false
@@ -589,64 +714,64 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261206-live-002",
+      "id": "20261206-pol-002",
       "date": "2026-12-06",
       "interpretation": {
         "status": "ready",
-        "summary": "财政部负责人就“1+10”对话会答记者问，属对外经济沟通的政策吹风，具体政策内容需以问答原文为准。",
+        "summary": "财政部发行 2026 年记账式贴现（七十八期）国债，属常规国债发行操作，双源信息一致但细节需核对发行公告。",
         "by_sector": [
           {
-            "sector": "宏观经济政策沟通",
+            "sector": "债券市场",
             "direction": "中性",
-            "short_term": "对外释疑，稳定国际机构与市场预期",
-            "long_term": "常态化对话机制有助于降低政策误读"
+            "short_term": "增加短期贴现国债供给，影响货币市场工具配置",
+            "long_term": "国债滚动发行节奏影响收益率曲线短端"
           },
           {
-            "sector": "跨境投资与外贸企业",
+            "sector": "银行与货币基金",
             "direction": "中性",
-            "short_term": "关注问答中涉及的关税、投资与宏观政策表述",
-            "long_term": "沟通机制影响外部对中国政策的预期形成"
+            "short_term": "短久期资产配置选择增加",
+            "long_term": "流动性管理工具更丰富"
           },
           {
-            "sector": "金融机构研究部门",
+            "sector": "财政融资",
             "direction": "中性",
-            "short_term": "提供政策口径参考",
-            "long_term": "无直接业务影响"
+            "short_term": "属年度发行计划内的常规操作",
+            "long_term": "国债期限结构与财政筹资成本相关"
           }
         ],
         "by_group": [
           {
-            "group": "外贸与出口企业主",
-            "effect": "需以答问原文判断是否有具体措施",
-            "action_hint": "建议核对财政部官网答记者问全文"
+            "group": "机构投资者",
+            "effect": "贴现国债提供短久期配置标的，具体期限与规模见发行公告",
+            "action_hint": "建议核对财政部国债发行公告与招投标安排"
           },
           {
-            "group": "跨境投资者",
-            "effect": "短期属预期管理，无具体操作变化",
-            "action_hint": "建议跟踪后续部委配套文件"
+            "group": "银行间市场交易员",
+            "effect": "需关注缴款日与资金面扰动",
+            "action_hint": "建议跟踪发行公告的招标时间与缴款安排"
           },
           {
-            "group": "普通居民",
-            "effect": "直接影响很小",
-            "action_hint": "建议以官方发布为准，避免依据二手解读判断"
+            "group": "个人储蓄者",
+            "effect": "贴现国债主要面向机构，个人直接参与渠道有限",
+            "action_hint": "建议以承销团与柜台业务公告为准"
           }
         ],
         "time_horizon": {
-          "short_term": "问答发布与舆论解读阶段",
-          "long_term": "对话机制延续，影响国际财经合作议程"
+          "short_term": "发行与缴款当周影响资金面",
+          "long_term": "属常态化发行，不改变中长期利率趋势"
         },
         "layers": {
-          "surface": "一篇答记者问",
-          "deep": "通过常态化对话会管理外部预期，减少政策误读带来的外溢成本"
+          "surface": "一期记账式贴现国债发行公告",
+          "deep": "短期国债滚动发行是国库现金管理与短端利率锚的常规组成部分"
         },
         "people_impact": {
-          "affected": "外贸与出口企业主、跨境投资者",
-          "short_term": "无直接费用或流程变化，主要是信息判断",
-          "long_term": "对外沟通机制稳定有助于跨境经营预期",
-          "what_to_check": "财政部官网“1+10”对话会答记者问全文及后续通报"
+          "affected": "机构投资者、银行间市场交易员",
+          "short_term": "招标与缴款日可能带来短时资金面波动",
+          "long_term": "对个人储蓄与贷款利率无直接影响",
+          "what_to_check": "财政部国债发行公告中的期限、规模、招标与缴款日期"
         },
         "confidence": "low",
-        "evidence_gap": "仅标题与链接，缺少问答涉及的具体议题与表述",
+        "evidence_gap": "details 仅到标题层面，缺少发行规模、期限、利率与缴款安排",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
@@ -720,311 +845,38 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261206-pol-002",
+      "id": "20261206-pol-003",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "ready",
-        "summary": "财政部发行 2026 年记账式贴现（七十八期）国债，属常规国债发行操作，双源信息一致但细节需核对发行公告。",
-        "by_sector": [
-          {
-            "sector": "债券市场",
-            "direction": "中性",
-            "short_term": "增加短期贴现国债供给，影响货币市场工具配置",
-            "long_term": "国债滚动发行节奏影响收益率曲线短端"
-          },
-          {
-            "sector": "银行与货币基金",
-            "direction": "中性",
-            "short_term": "短久期资产配置选择增加",
-            "long_term": "流动性管理工具更丰富"
-          },
-          {
-            "sector": "财政融资",
-            "direction": "中性",
-            "short_term": "属年度发行计划内的常规操作",
-            "long_term": "国债期限结构与财政筹资成本相关"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "机构投资者",
-            "effect": "贴现国债提供短久期配置标的，具体期限与规模见发行公告",
-            "action_hint": "建议核对财政部国债发行公告与招投标安排"
-          },
-          {
-            "group": "银行间市场交易员",
-            "effect": "需关注缴款日与资金面扰动",
-            "action_hint": "建议跟踪发行公告的招标时间与缴款安排"
-          },
-          {
-            "group": "个人储蓄者",
-            "effect": "贴现国债主要面向机构，个人直接参与渠道有限",
-            "action_hint": "建议以承销团与柜台业务公告为准"
-          }
-        ],
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
         "time_horizon": {
-          "short_term": "发行与缴款当周影响资金面",
-          "long_term": "属常态化发行，不改变中长期利率趋势"
+          "short_term": "",
+          "long_term": ""
         },
         "layers": {
-          "surface": "一期记账式贴现国债发行公告",
-          "deep": "短期国债滚动发行是国库现金管理与短端利率锚的常规组成部分"
+          "surface": "",
+          "deep": ""
         },
-        "people_impact": {
-          "affected": "机构投资者、银行间市场交易员",
-          "short_term": "招标与缴款日可能带来短时资金面波动",
-          "long_term": "对个人储蓄与贷款利率无直接影响",
-          "what_to_check": "财政部国债发行公告中的期限、规模、招标与缴款日期"
-        },
+        "people_impact": null,
         "confidence": "low",
-        "evidence_gap": "details 仅到标题层面，缺少发行规模、期限、利率与缴款安排",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
       }
     },
     {
-      "title": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
-      "one_liner": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
-      "category": "金融监管",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-01 00:00:00",
+      "title": "12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。这一变化发生在国家广播电视总局12月1日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。记者分别于12月2日与12月5日截取“红果热播榜”搜索导航页面，对比发现，平台在榜单分类筛选中摘除了大量高度同质化、套路化的题材标签。（北京日报）",
+      "one_liner": "12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签",
+      "category": "产业政策",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-12-06 12:54:00",
       "tags": [
-        "金融监管",
-        "政策",
-        "征求意见",
-        "2"
-      ],
-      "edition": "finance",
-      "edition_name": "财经",
-      "edition_color": "#1d4ed8",
-      "edition_icon": "¥",
-      "is_policy": true,
-      "policy_hits": [
-        "意见",
-        "征求意见"
-      ],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 10.0,
-        "accuracy": 4.8,
-        "authority": 10.0,
-        "impact": 6.5,
-        "total": 78.1,
-        "reasons": [
-          "含官方/一手出处",
-          "中国境内政策/官方发布，按版本偏好加权",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 138 小时，时效轻微衰减"
-        ]
-      },
-      "details": "公开信息显示：《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
-      "sources": [
-        {
-          "name": "财政部",
-          "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
-          "pub_time": "2026-12-01 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-fin-003",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "ready",
-        "summary": "财政部就企业可持续披露准则第 2 号——生物多样性（试行）征求意见，意味着可持续披露体系从气候议题向生态议题扩展。",
-        "by_sector": [
-          {
-            "sector": "上市公司信息披露",
-            "direction": "中性",
-            "short_term": "征求意见阶段，企业以反馈意见为主",
-            "long_term": "若正式发布，生物多样性相关信息披露要求增加"
-          },
-          {
-            "sector": "ESG 咨询与鉴证服务",
-            "direction": "利好",
-            "short_term": "准则研讨与培训需求上升",
-            "long_term": "生态议题鉴证与数据服务形成新业务"
-          },
-          {
-            "sector": "农林牧渔与生态相关产业",
-            "direction": "分化",
-            "short_term": "披露准备增加管理成本",
-            "long_term": "生态影响可量化的企业更易获得绿色融资"
-          },
-          {
-            "sector": "银行绿色信贷",
-            "direction": "中性",
-            "short_term": "项目生态影响评估口径可能细化",
-            "long_term": "生物多样性风险纳入信贷评估"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "上市公司董秘与财务团队",
-            "effect": "需评估准则适用范围与披露成本",
-            "action_hint": "建议在征求意见期内核对财政部会计司原文并提交反馈"
-          },
-          {
-            "group": "ESG 与可持续发展从业者",
-            "effect": "新增生物多样性议题的专业需求",
-            "action_hint": "建议跟踪准则定稿与配套指南"
-          },
-          {
-            "group": "投资者",
-            "effect": "企业生态风险信息可得性提高",
-            "action_hint": "建议核对后续正式稿的披露口径与施行范围"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "征求意见期内以规则讨论为主",
-          "long_term": "正式实施后改变企业非财务信息披露结构"
-        },
-        "layers": {
-          "surface": "一份征求意见稿的通知",
-          "deep": "可持续披露从气候单一议题走向生态与自然资本，披露范围与鉴证需求同步扩张"
-        },
-        "people_impact": {
-          "affected": "上市公司披露团队、ESG 从业者、生态相关产业企业主",
-          "short_term": "主要是意见征集与内部评估，无立即合规义务",
-          "long_term": "披露与鉴证成本上升，生态绩效成为融资与合作的参考项",
-          "what_to_check": "财政部会计司征求意见稿全文、反馈截止时间与后续正式稿"
-        },
-        "confidence": "low",
-        "evidence_gap": "仅标题与链接，缺少准则适用范围、披露指标与实施时间",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "国家发展改革委举办第十六届中青年干部经济研讨会",
-      "one_liner": "国家发展改革委举办第十六届中青年干部经济研讨会",
-      "category": "宏观政策",
-      "category_color": "#1d4ed8",
-      "pub_time": "2026-12-04 00:00:00",
-      "tags": [
-        "宏观政策"
-      ],
-      "edition": "finance",
-      "edition_name": "财经",
-      "edition_color": "#1d4ed8",
-      "edition_icon": "¥",
-      "is_policy": false,
-      "policy_hits": [],
-      "is_heat": false,
-      "heat_score": 0,
-      "language": "zh",
-      "original_language": "zh",
-      "translated": false,
-      "title_original": "",
-      "summary_original": "",
-      "score": {
-        "credibility": 10.0,
-        "accuracy": 4.0,
-        "authority": 10.0,
-        "impact": 5.5,
-        "total": 67.5,
-        "reasons": [
-          "含官方/一手出处",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 66 小时，时效轻微衰减"
-        ]
-      },
-      "details": "公开信息显示：国家发展改革委举办第十六届中青年干部经济研讨会。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
-      "sources": [
-        {
-          "name": "国家发展改革委 · 新闻发布",
-          "url": "https://www.ndrc.gov.cn/202612/t20261204_1410425.html",
-          "pub_time": "2026-12-04 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
-          "translated": false
-        }
-      ],
-      "cross_check": {
-        "independent_sources": 1,
-        "consistency": "单源，未交叉验证",
-        "conflicts": []
-      },
-      "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
-      "warnings": [
-        "待核实"
-      ],
-      "is_demo": false,
-      "id": "20261206-fin-004",
-      "date": "2026-12-06",
-      "interpretation": {
-        "status": "ready",
-        "summary": "发改委举办第十六届中青年干部经济研讨会，属内部研究交流活动，不构成政策发布。",
-        "by_sector": [
-          {
-            "sector": "宏观政策研究",
-            "direction": "中性",
-            "short_term": "内部研讨，无规则或项目出台",
-            "long_term": "研讨议题可能反映后续政策关注方向"
-          },
-          {
-            "sector": "智库与研究机构",
-            "direction": "中性",
-            "short_term": "无直接业务影响",
-            "long_term": "研究议题走向可供参考"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "政策研究人员",
-            "effect": "可作为观察政策议程的辅助线索",
-            "action_hint": "建议以发改委正式发布的政策文件为准"
-          },
-          {
-            "group": "企业政府事务人员",
-            "effect": "无实质影响",
-            "action_hint": "建议跟踪发改委后续政策发布"
-          }
-        ],
-        "time_horizon": {
-          "short_term": "活动本身无政策效力",
-          "long_term": "研究储备可能影响中期政策议题设置"
-        },
-        "layers": {
-          "surface": "一场内部研讨会",
-          "deep": "干部研究能力建设与政策储备机制的一部分"
-        },
-        "people_impact": {
-          "affected": "政策研究人员、企业政府事务人员",
-          "short_term": "无直接可感知影响",
-          "long_term": "无直接传导，仅作议题观察",
-          "what_to_check": "发改委官网正式政策发布与研究课题公告"
-        },
-        "confidence": "low",
-        "evidence_gap": "仅标题与链接，缺少研讨议题与成果",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
-    },
-    {
-      "title": "特朗普签署加快能源项目审批的法案，对消费者和企业意味着什么",
-      "one_liner": "总统唐纳德·特朗普签署的一项新措施可能缩短联邦许可审批周期",
-      "category": "综合要闻",
-      "category_color": "#64748b",
-      "pub_time": "2026-12-05 16:58:33",
-      "tags": [
-        "综合要闻"
+        "产业政策",
+        "专项",
+        "12",
+        "5"
       ],
       "edition": "tech",
       "edition_name": "科技",
@@ -1035,32 +887,27 @@
       "is_heat": false,
       "heat_score": 0,
       "language": "zh",
-      "original_language": "en",
-      "translated": true,
-      "title_original": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "summary_original": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
       "score": {
         "credibility": 8.0,
-        "accuracy": 6.2,
-        "authority": 7.5,
-        "impact": 5.0,
-        "total": 48.4,
-        "reasons": [
-          "原文为英文报道，已译成中文并降权（境内政策优先）",
-          "来源为境外媒体，按版本偏好降权",
-          "全部信源均为境外英文媒体",
-          "发布时间距今约 25 小时，时效轻微衰减"
-        ]
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 5.9,
+        "total": 74.5,
+        "reasons": []
       },
-      "details": "据 CNBC · Markets公开报道：总统唐纳德·特朗普签署的一项新措施可能缩短联邦许可审批周期。这些群体可能从中受益。",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月5日登录红果短剧App发现，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。这一变化发生在国家广播电视总局12月1日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。记者分别于12月2日与12月5日截取“红果热播榜”搜索导航页面，对比发现，平台在榜单分类筛选中摘除了大量高度同质化、套路化的题材标签。（北京日报）",
       "sources": [
         {
-          "name": "CNBC · Markets",
-          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-          "pub_time": "2026-12-05 16:58:33",
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211060",
+          "pub_time": "2026-12-06 12:54:00",
           "authority": 8.5,
-          "role": "境外交叉",
-          "translated": true
+          "role": "快讯/主源",
+          "translated": false
         }
       ],
       "cross_check": {
@@ -1071,8 +918,84 @@
       "confidence": "low",
       "evidence_gap": "仅单一信源，未做交叉验证",
       "warnings": [
-        "待核实",
-        "英文原文"
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-002",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "AI算力产业链带动“算力金属”需求。金属铟价格从2020年不到每吨100万元涨到目前450万元左右。有头部公司拿下一笔预计不低于6.01亿美元的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给印刷电路板(PCB)钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。（央视财经）",
+      "one_liner": "AI算力产业链带动“算力金属”需求",
+      "category": "人工智能",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-06 08:55:31",
+      "tags": [
+        "人工智能",
+        "AI",
+        "算力",
+        "6.01",
+        "7000"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.5,
+        "authority": 8.5,
+        "impact": 6.0,
+        "total": 74.1,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：AI算力产业链带动“算力金属”需求。金属铟价格从2020年不到每吨100万元涨到目前450万元左右。有头部公司拿下一笔预计不低于6.01亿美元的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给印刷电路板(PCB)钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。（央视财经）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211049",
+          "pub_time": "2026-12-06 08:55:31",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
       ],
       "is_demo": false,
       "id": "20261206-tech-001",
@@ -1139,6 +1062,267 @@
         },
         "confidence": "low",
         "evidence_gap": "仅单源英文报道与标题，缺少法案条款、适用范围与生效时间",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子计算机Helios。Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。（界面）",
+      "one_liner": "当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-06 10:00:30",
+      "tags": [
+        "综合要闻",
+        "200",
+        "12"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.1,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 72.1,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子计算机Helios。Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。（界面）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211053",
+          "pub_time": "2026-12-06 10:00:30",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-003",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "12月5日，礼来中国宣布，穆优达®（奥氟格列隆钙片，简称“奥氟格列隆”）在中国正式启动商业供货，首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。此前，奥氟格列隆于2026年11月10日作为1类新药获得国家药品监督管理局批准，适用于成人体重管理，是国内首个获批用于体重管理的口服GLP-1类药物。（21世纪经济报道）",
+      "one_liner": "12月5日，礼来中国宣布，穆优达®（奥氟格列隆钙片，简称“奥氟格列隆”）在中国正式启动商业供货，首批药品将陆续供应至全国各地的医疗机构、药品",
+      "category": "监管与标准",
+      "category_color": "#b45309",
+      "pub_time": "2026-12-05 22:15:42",
+      "tags": [
+        "监管与标准",
+        "监管",
+        "合规",
+        "2026",
+        "10"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 70.6,
+        "reasons": [
+          "发布时间距今约 20 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月5日，礼来中国宣布，穆优达®（奥氟格列隆钙片，简称“奥氟格列隆”）在中国正式启动商业供货，首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。此前，奥氟格列隆于2026年11月10日作为1类新药获得国家药品监督管理局批准，适用于成人体重管理，是国内首个获批用于体重管理的口服GLP-1类药物。（21世纪经济报道）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211039",
+          "pub_time": "2026-12-05 22:15:42",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-tech-004",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构上月下跌了4.2%。（彭博）",
+      "one_liner": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%",
+      "category": "汇率与债市",
+      "category_color": "#0891b2",
+      "pub_time": "2026-12-05 22:17:06",
+      "tags": [
+        "汇率与债市",
+        "债券",
+        "4.2%",
+        "35%"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.3,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 69.5,
+        "reasons": [
+          "发布时间距今约 20 小时，时效轻微衰减"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构上月下跌了4.2%。（彭博）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211040",
+          "pub_time": "2026-12-05 22:17:06",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-fin-004",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "发改委举办第十六届中青年干部经济研讨会，属内部研究交流活动，不构成政策发布。",
+        "by_sector": [
+          {
+            "sector": "宏观政策研究",
+            "direction": "中性",
+            "short_term": "内部研讨，无规则或项目出台",
+            "long_term": "研讨议题可能反映后续政策关注方向"
+          },
+          {
+            "sector": "智库与研究机构",
+            "direction": "中性",
+            "short_term": "无直接业务影响",
+            "long_term": "研究议题走向可供参考"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "政策研究人员",
+            "effect": "可作为观察政策议程的辅助线索",
+            "action_hint": "建议以发改委正式发布的政策文件为准"
+          },
+          {
+            "group": "企业政府事务人员",
+            "effect": "无实质影响",
+            "action_hint": "建议跟踪发改委后续政策发布"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "活动本身无政策效力",
+          "long_term": "研究储备可能影响中期政策议题设置"
+        },
+        "layers": {
+          "surface": "一场内部研讨会",
+          "deep": "干部研究能力建设与政策储备机制的一部分"
+        },
+        "people_impact": {
+          "affected": "政策研究人员、企业政府事务人员",
+          "short_term": "无直接可感知影响",
+          "long_term": "无直接传导，仅作议题观察",
+          "what_to_check": "发改委官网正式政策发布与研究课题公告"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅标题与链接，缺少研讨议题与成果",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }

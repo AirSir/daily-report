@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 18:01:09",
+  "generated_at": "2026-12-06 18:02:07",
   "is_demo": false,
   "meta": {
-    "count": 2,
-    "avg_score": 81.5,
+    "count": 3,
+    "avg_score": 81.4,
     "top_category": "综合要闻",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -131,6 +131,130 @@
       }
     },
     {
+      "title": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "one_liner": "《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见",
+      "category": "中央政策",
+      "category_color": "#be185d",
+      "pub_time": "2026-12-01 00:00:00",
+      "tags": [
+        "中央政策",
+        "政策",
+        "意见",
+        "2"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "意见",
+        "征求意见"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 6.9,
+        "total": 81.3,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 138 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》征求意见。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+          "pub_time": "2026-12-01 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261206-pol-002",
+      "date": "2026-12-06",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部发行 2026 年记账式贴现（七十八期）国债，属常规国债发行操作，双源信息一致但细节需核对发行公告。",
+        "by_sector": [
+          {
+            "sector": "债券市场",
+            "direction": "中性",
+            "short_term": "增加短期贴现国债供给，影响货币市场工具配置",
+            "long_term": "国债滚动发行节奏影响收益率曲线短端"
+          },
+          {
+            "sector": "银行与货币基金",
+            "direction": "中性",
+            "short_term": "短久期资产配置选择增加",
+            "long_term": "流动性管理工具更丰富"
+          },
+          {
+            "sector": "财政融资",
+            "direction": "中性",
+            "short_term": "属年度发行计划内的常规操作",
+            "long_term": "国债期限结构与财政筹资成本相关"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "机构投资者",
+            "effect": "贴现国债提供短久期配置标的，具体期限与规模见发行公告",
+            "action_hint": "建议核对财政部国债发行公告与招投标安排"
+          },
+          {
+            "group": "银行间市场交易员",
+            "effect": "需关注缴款日与资金面扰动",
+            "action_hint": "建议跟踪发行公告的招标时间与缴款安排"
+          },
+          {
+            "group": "个人储蓄者",
+            "effect": "贴现国债主要面向机构，个人直接参与渠道有限",
+            "action_hint": "建议以承销团与柜台业务公告为准"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "发行与缴款当周影响资金面",
+          "long_term": "属常态化发行，不改变中长期利率趋势"
+        },
+        "layers": {
+          "surface": "一期记账式贴现国债发行公告",
+          "deep": "短期国债滚动发行是国库现金管理与短端利率锚的常规组成部分"
+        },
+        "people_impact": {
+          "affected": "机构投资者、银行间市场交易员",
+          "short_term": "招标与缴款日可能带来短时资金面波动",
+          "long_term": "对个人储蓄与贷款利率无直接影响",
+          "what_to_check": "财政部国债发行公告中的期限、规模、招标与缴款日期"
+        },
+        "confidence": "low",
+        "evidence_gap": "details 仅到标题层面，缺少发行规模、期限、利率与缴款安排",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
       "title": "财政部发行2026年记账式贴现（七十八期）国债",
       "one_liner": "财政部发行2026年记账式贴现（七十八期）国债",
       "category": "部委发布",
@@ -200,65 +324,25 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261206-pol-002",
+      "id": "20261206-pol-003",
       "date": "2026-12-06",
       "interpretation": {
-        "status": "ready",
-        "summary": "财政部发行 2026 年记账式贴现（七十八期）国债，属常规国债发行操作，双源信息一致但细节需核对发行公告。",
-        "by_sector": [
-          {
-            "sector": "债券市场",
-            "direction": "中性",
-            "short_term": "增加短期贴现国债供给，影响货币市场工具配置",
-            "long_term": "国债滚动发行节奏影响收益率曲线短端"
-          },
-          {
-            "sector": "银行与货币基金",
-            "direction": "中性",
-            "short_term": "短久期资产配置选择增加",
-            "long_term": "流动性管理工具更丰富"
-          },
-          {
-            "sector": "财政融资",
-            "direction": "中性",
-            "short_term": "属年度发行计划内的常规操作",
-            "long_term": "国债期限结构与财政筹资成本相关"
-          }
-        ],
-        "by_group": [
-          {
-            "group": "机构投资者",
-            "effect": "贴现国债提供短久期配置标的，具体期限与规模见发行公告",
-            "action_hint": "建议核对财政部国债发行公告与招投标安排"
-          },
-          {
-            "group": "银行间市场交易员",
-            "effect": "需关注缴款日与资金面扰动",
-            "action_hint": "建议跟踪发行公告的招标时间与缴款安排"
-          },
-          {
-            "group": "个人储蓄者",
-            "effect": "贴现国债主要面向机构，个人直接参与渠道有限",
-            "action_hint": "建议以承销团与柜台业务公告为准"
-          }
-        ],
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
         "time_horizon": {
-          "short_term": "发行与缴款当周影响资金面",
-          "long_term": "属常态化发行，不改变中长期利率趋势"
+          "short_term": "",
+          "long_term": ""
         },
         "layers": {
-          "surface": "一期记账式贴现国债发行公告",
-          "deep": "短期国债滚动发行是国库现金管理与短端利率锚的常规组成部分"
+          "surface": "",
+          "deep": ""
         },
-        "people_impact": {
-          "affected": "机构投资者、银行间市场交易员",
-          "short_term": "招标与缴款日可能带来短时资金面波动",
-          "long_term": "对个人储蓄与贷款利率无直接影响",
-          "what_to_check": "财政部国债发行公告中的期限、规模、招标与缴款日期"
-        },
+        "people_impact": null,
         "confidence": "low",
-        "evidence_gap": "details 仅到标题层面，缺少发行规模、期限、利率与缴款安排",
-        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
       }
     }
   ],
