@@ -1,25 +1,22 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07 07:30:35",
+  "generated_at": "2026-12-07 18:01:28",
   "is_demo": false,
   "meta": {
     "count": 1,
-    "avg_score": 72.5,
-    "top_category": "社保与养老",
+    "avg_score": 70.0,
+    "top_category": "教育与就业",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "articles": [
     {
-      "title": "美国民主党参议院领袖舒默不再竞选连任，左翼新星获支持竞逐其席位",
-      "one_liner": "纽约州联邦众议员Alexandria Ocasio-Cortez周日获得民主党参议员伊丽莎白·沃伦和Chris Van Hollen公开支持",
-      "category": "社保与养老",
-      "category_color": "#059669",
-      "pub_time": "2026-12-07 04:40:00",
+      "title": "向着公平优质前行",
+      "one_liner": "向着公平优质前行",
+      "category": "教育与就业",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-12-07 00:00:00",
       "tags": [
-        "社保与养老",
-        "退休",
-        "2028",
-        "76"
+        "教育与就业"
       ],
       "edition": "livelihood",
       "edition_name": "民生",
@@ -35,21 +32,25 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 8.0,
-        "accuracy": 7.5,
-        "authority": 8.5,
-        "impact": 5.5,
-        "total": 72.5,
-        "reasons": []
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 70.0,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：纽约州联邦众议员Alexandria Ocasio-Cortez周日获得民主党参议员伊丽莎白·沃伦和Chris Van Hollen公开支持，鼓励她在2028年竞逐即将退休的参议员查克·舒默所留下的席位。现年76岁的舒默此前表示，在国会任职近半个世纪后，他将不会在2028年寻求连任。",
+      "details": "公开信息显示：向着公平优质前行。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
       "sources": [
         {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3211130",
-          "pub_time": "2026-12-07 04:40:00",
-          "authority": 8.5,
-          "role": "快讯/主源",
+          "name": "教育部 · 政策与要闻",
+          "url": "http://www.moe.gov.cn/202612/t20261207_1461202.html",
+          "pub_time": "2026-12-07 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
           "translated": false
         }
       ],
@@ -59,7 +60,7 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
       "warnings": [
         "待核实"
       ],

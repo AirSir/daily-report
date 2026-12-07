@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 07:30:35",
+  "generated_at": "2026-12-07 18:01:29",
   "latest_date": "2026-12-07",
   "dates": [
     "2026-11-28",
@@ -124,12 +124,13 @@
     },
     "2026-12-07": {
       "count": 12,
-      "avg_score": 81.8,
+      "avg_score": 78.9,
       "top_category": "宏观政策",
       "is_demo": false,
       "by_edition": {
-        "finance": 8,
+        "finance": 4,
         "politics": 3,
+        "tech": 4,
         "livelihood": 1
       }
     }
@@ -142,15 +143,15 @@
       "color": "#1d4ed8",
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
-      "count": 49,
-      "avg_score": 87.2,
+      "count": 45,
+      "avg_score": 87.9,
       "categories": [
         "宏观政策",
         "宏观数据",
         "金融监管",
         "汇率与债市",
         "全球市场",
-        "国际贸易与地缘",
+        "大宗商品",
         "科技与产业",
         "综合要闻"
       ]
@@ -162,8 +163,8 @@
       "color": "#4f46e5",
       "tagline": "产业政策与科技监管",
       "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。",
-      "count": 30,
-      "avg_score": 76.6,
+      "count": 34,
+      "avg_score": 76.1,
       "categories": [
         "产业政策",
         "人工智能",
@@ -184,7 +185,7 @@
       "tagline": "官方政策发布与部署",
       "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。",
       "count": 27,
-      "avg_score": 90.5,
+      "avg_score": 90.4,
       "categories": [
         "中央政策",
         "国务院部署",
@@ -203,7 +204,7 @@
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
       "count": 25,
-      "avg_score": 86.5,
+      "avg_score": 86.4,
       "categories": [
         "社保与养老",
         "医保与医疗",
@@ -225,12 +226,12 @@
       {
         "name": "宏观数据",
         "color": "#0e7490",
-        "count": 6
+        "count": 5
       },
       {
         "name": "金融监管",
         "color": "#7c3aed",
-        "count": 8
+        "count": 7
       },
       {
         "name": "汇率与债市",
@@ -240,11 +241,11 @@
       {
         "name": "全球市场",
         "color": "#ea580c",
-        "count": 4
+        "count": 2
       },
       {
-        "name": "国际贸易与地缘",
-        "color": "#475569",
+        "name": "大宗商品",
+        "color": "#b45309",
         "count": 1
       },
       {
@@ -267,17 +268,17 @@
       {
         "name": "人工智能",
         "color": "#7c3aed",
-        "count": 7
+        "count": 9
       },
       {
         "name": "半导体与算力",
         "color": "#0e7490",
-        "count": 1
+        "count": 2
       },
       {
         "name": "数据与网安",
         "color": "#0891b2",
-        "count": 3
+        "count": 4
       },
       {
         "name": "科研与专项",
@@ -346,7 +347,7 @@
       {
         "name": "社保与养老",
         "color": "#059669",
-        "count": 2
+        "count": 1
       },
       {
         "name": "医保与医疗",
@@ -356,7 +357,7 @@
       {
         "name": "教育与就业",
         "color": "#4f46e5",
-        "count": 9
+        "count": 10
       },
       {
         "name": "住房与公积金",
@@ -404,17 +405,17 @@
     {
       "name": "数据与网安",
       "color": "#64748b",
-      "count": 3
+      "count": 4
     },
     {
       "name": "教育与就业",
       "color": "#64748b",
-      "count": 9
+      "count": 10
     },
     {
       "name": "金融监管",
       "color": "#64748b",
-      "count": 8
+      "count": 7
     },
     {
       "name": "热点观察",
@@ -429,7 +430,7 @@
     {
       "name": "宏观数据",
       "color": "#64748b",
-      "count": 6
+      "count": 5
     },
     {
       "name": "科研与专项",
@@ -464,7 +465,7 @@
     {
       "name": "社保与养老",
       "color": "#64748b",
-      "count": 2
+      "count": 1
     },
     {
       "name": "监管与标准",
@@ -479,12 +480,12 @@
     {
       "name": "全球市场",
       "color": "#64748b",
-      "count": 4
+      "count": 2
     },
     {
       "name": "半导体与算力",
       "color": "#64748b",
-      "count": 1
+      "count": 2
     },
     {
       "name": "食安与公共安全",
@@ -499,7 +500,7 @@
     {
       "name": "人工智能",
       "color": "#64748b",
-      "count": 7
+      "count": 9
     },
     {
       "name": "对外开放",
@@ -517,7 +518,7 @@
       "count": 1
     },
     {
-      "name": "国际贸易与地缘",
+      "name": "大宗商品",
       "color": "#64748b",
       "count": 1
     }
@@ -530,6 +531,6 @@
   "stats": {
     "total_articles": 131,
     "days": 10,
-    "avg_score": 85.3
+    "avg_score": 85.1
   }
 }
