@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 07:00:16",
+  "is_demo": false,
+  "meta": {
+    "count": 7,
+    "avg_score": 83.1,
+    "top_category": "A股市场",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "投资者权衡财政方案，巴西雷亚尔走强而股市回落",
+      "one_liner": "在拉丁美洲迎来央行利率决议密集周之际，投资者正权衡巴西政府推出的财政一揽子计划，周一巴西股市及美元债券走低，而雷亚尔汇率走强",
+      "category": "汇率与债市",
+      "category_color": "#0891b2",
+      "pub_time": "2026-12-08 04:52:40",
+      "tags": [
+        "汇率与债市",
+        "政策",
+        "汇率",
+        "债券",
+        "2030"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "央行"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 9.0,
+        "authority": 8.5,
+        "impact": 8.0,
+        "total": 94.9,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：在拉丁美洲迎来央行利率决议密集周之际，投资者正权衡巴西政府推出的财政一揽子计划，周一巴西股市及美元债券走低，而雷亚尔汇率走强。 巴西Bovespa指数回吐早盘涨幅并下跌0.6%，雷亚尔兑美元微涨0.3%，2030年和2029年到期的美元债券小幅走低。 智利比索上涨0.4%，股市下跌0.5%。 秘鲁索尔在本周晚些时候央行利率决议前走强0.2%，经济学家普遍预计秘鲁央行将加息25个基点。 MSCI拉丁美洲股票指数跌0.6%，而拉美货币指数基本持平。 墨西哥比索跌0.3%，股市跌0.7%。 委内瑞拉存量主权债券走高，其中原定于2022年和2019年到期的债券每美元面值上涨逾3美分。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211722",
+          "pub_time": "2026-12-08 04:52:40",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-001",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "报道：美国国务院支付系统遭黑客入侵后仍处于关闭状态",
+      "one_liner": "NBC援引两名知情人士报道称，美国国务院一套支付工具两周前遭到入侵，目前仍处于关闭状态",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-08 06:46:37",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "国务院"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国务院"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.3,
+        "authority": 8.5,
+        "impact": 8.5,
+        "total": 93.2,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：NBC援引两名知情人士报道称，美国国务院一套支付工具两周前遭到入侵，目前仍处于关闭状态。在国务院修补系统漏洞期间，名为SHIFTS的系统仍未恢复运行。国务院正在寻找向外国供应商付款的替代方式。一名消息人士表示，此次入侵事件可能对美国海外情报机构产生影响。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211765",
+          "pub_time": "2026-12-08 06:46:37",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-002",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "近3000亿元“红包”落地近半，银行中期分红进入兑付高峰",
+      "one_liner": "上市银行正迎来年内最大规模的中期分红兑付潮",
+      "category": "A股市场",
+      "category_color": "#dc2626",
+      "pub_time": "2026-12-08 06:24:39",
+      "tags": [
+        "A股市场",
+        "政策",
+        "A股",
+        "上证",
+        "2986.9"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "公告",
+        "发布",
+        "实施"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.2,
+        "authority": 8.5,
+        "impact": 7.0,
+        "total": 90.3,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：上市银行正迎来年内最大规模的中期分红兑付潮。12月7日晚，建设银行发布半年度A股分红派息实施公告，拟于12月14日派发现金股息525.8亿元。据Wind数据，截至12月7日，27家已披露中期分红细则的银行合计拟派现2986.9亿元，较2025年中期的约2661亿元明显扩容；其中18家已完成派现约1427.1亿元，落地进度接近半数。剩余1559.8亿元中，约1221.5亿元将在12月内集中派发，届时年底累计落地中期派现比例预计达88.7%，其中12月11日有望成为单日峰值——中国银行、交通银行、邮储银行同日派息，合计约691.6亿元。（上证报）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211758",
+          "pub_time": "2026-12-08 06:24:39",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-003",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "美国银行建议逢低买入美元，预计美联储将连续加息三次",
+      "one_liner": "美国银行策略师建议逢低买入美元，因为投资者仍不愿押注这一全球储备货币进一步上涨",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-12-08 05:20:58",
+      "tags": [
+        "全球市场",
+        "美联储",
+        "2027"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.1,
+        "authority": 8.5,
+        "impact": 7.5,
+        "total": 79.7,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：美国银行策略师建议逢低买入美元，因为投资者仍不愿押注这一全球储备货币进一步上涨。 该行预计美联储将连续加息三次，并认为美元强势将持续至2027年下半年。该行表示，当美联储结束加息周期、人工智能投资放缓以及能源价格下跌时，美元涨势可能逆转。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211736",
+          "pub_time": "2026-12-08 05:20:58",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-004",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "年内超130家公司成功登陆港交所，硬科技集群效应凸显",
+      "one_liner": "2026年IPO登陆港交所的公司数量超过130家",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-08 06:48:50",
+      "tags": [
+        "金融监管",
+        "IPO",
+        "55.31%",
+        "4089.2"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 6.5,
+        "total": 76.3,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：2026年IPO登陆港交所的公司数量超过130家。Wind数据显示，2026年以来，港股IPO募资总额合计约为4089.2亿港元，同比增长55.31%。截至目前，共有338家公司处于聆讯处理中，12家聆讯通过但未上市。展望2027年港股IPO市场，多位受访人士预计，2027年港股IPO市场有望呈现先稳后升、提质择优的格局。依托上市制度持续优化、互联互通机制深化，优质项目储备充足，“A+H”、硬科技与新经济企业仍是重要供给主线。（中证报）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211766",
+          "pub_time": "2026-12-08 06:48:50",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-005",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "超130家A股公司参与数据资产入表",
+      "one_liner": "今年前三季度，参与数据资产入表的上市公司数量与规模进一步扩大",
+      "category": "A股市场",
+      "category_color": "#dc2626",
+      "pub_time": "2026-12-08 06:43:29",
+      "tags": [
+        "A股市场",
+        "A股",
+        "34.65",
+        "130"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 6.0,
+        "total": 74.5,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：今年前三季度，参与数据资产入表的上市公司数量与规模进一步扩大。Wind数据显示，今年前三季度，超130家A股上市公司参与数据资产入表工作，入表规模合计34.65亿元，参与企业数量及规模同比显著增长。从行业分布来看，中金公司研究部固定收益团队副总经理雷文斓表示，A股上市公司中计算机、交通运输、医药生物、建筑装饰、非银金融行业入表家数较多，以三大运营商为代表的通信行业入表金额较大。（中证报）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211764",
+          "pub_time": "2026-12-08 06:43:29",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-006",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "布油基金收跌将近2.4%，与新兴市场ETF领跌美股大类资产类ETF",
+      "one_liner": "周一（12月7日），美国布伦特油价基金收跌2.38%，新兴市场ETF跌1.86%，罗素2000指数ETF、纳斯达克100 ETF、标普500",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-12-08 05:15:42",
+      "tags": [
+        "全球市场",
+        "美股",
+        "纳斯达克",
+        "0.15%",
+        "0.14%"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 73.1,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：周一（12月7日），美国布伦特油价基金收跌2.38%，新兴市场ETF跌1.86%，罗素2000指数ETF、纳斯达克100 ETF、标普500 ETF跌1.58%-0.95%，巴克莱美国可转债ETF、道指ETF、美国房地产ETF、大豆基金、做多美元指数、农产品基金、黄金ETF至多跌0.66%。 日元做多则收涨0.14%，美国国债20+年ETF涨0.15%，欧元做多涨0.37%，恐慌指数做多涨5.11%。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3211734",
+          "pub_time": "2026-12-08 05:15:42",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261208-fin-007",
+      "date": "2026-12-08",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}
