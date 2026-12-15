@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 07:05:44",
+  "is_demo": false,
+  "meta": {
+    "count": 2,
+    "avg_score": 76.2,
+    "top_category": "部委发布",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "财政部第一次续发行2026年记账式附息（二十二期）国债",
+      "one_liner": "财政部第一次续发行2026年记账式附息（二十二期）国债",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-11 00:00:00",
+      "tags": [
+        "部委发布",
+        "政策",
+        "财政部",
+        "2026"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 6.0,
+        "total": 81.0,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 127 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部第一次续发行2026年记账式附息（二十二期）国债。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261215_4006546.htm",
+          "pub_time": "2026-12-15 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        },
+        {
+          "name": "财政部",
+          "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261211_4006291.htm",
+          "pub_time": "2026-12-11 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 2,
+        "consistency": "一致（双源）",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261216-pol-001",
+      "date": "2026-12-16",
+      "interpretation": {
+        "status": "ready",
+        "summary": "财政部对2026年记账式附息（二十二期）国债进行第一次续发行，属常规国债发行操作，作用是补充同期限券种的流动性，而非新增财政刺激。",
+        "by_sector": [
+          {
+            "sector": "银行与保险",
+            "direction": "中性",
+            "short_term": "续发行增加同期限可交易券种供给，配置盘多一个建仓标的",
+            "long_term": "国债续发行机制提升单只券的存量规模，改善二级市场流动性"
+          },
+          {
+            "sector": "债券承销与券商",
+            "direction": "中性",
+            "short_term": "承销团成员参与投标，带来例行业务量",
+            "long_term": "承销资格与投标能力仍是机构债业务的基础"
+          },
+          {
+            "sector": "货币与债券基金",
+            "direction": "中性",
+            "short_term": "短端与中长端券种供给变化影响组合配置选择",
+            "long_term": "国债存量结构优化有助于收益率曲线定价效率"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "债券投资者",
+            "effect": "同期限券种供给增加，可选标的与流动性改善",
+            "action_hint": "关注财政部国债发行公告中的招标时间、计划发行量与中标利率"
+          },
+          {
+            "group": "储蓄与稳健理财人群",
+            "effect": "国债发行节奏影响银行体系可配资产与理财底层供给",
+            "action_hint": "核对银行代销的储蓄国债与记账式国债购买渠道差异"
+          },
+          {
+            "group": "财政资金使用单位",
+            "effect": "国债发行是财政融资的例行环节，与具体项目资金拨付不直接对应",
+            "action_hint": "以财政部门预算下达文件为准"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "招标与缴款按发行公告时间表执行，对二级市场收益率影响有限",
+          "long_term": "记账式国债续发行常态化，有助于完善国债收益率曲线"
+        },
+        "layers": {
+          "surface": "财政部第一次续发行2026年记账式附息（二十二期）国债",
+          "deep": "续发行是把已上市券种扩容的常规操作，市场更应关注发行量、期限结构与中标利率所反映的机构需求强弱，而非把单次发行读成政策转向"
+        },
+        "people_impact": {
+          "affected": "债券投资者、稳健型理财人群、机构配置盘",
+          "short_term": "发行公告带来投标与配置窗口，对个人无直接影响",
+          "long_term": "国债市场深度提升，有利于形成更可靠的基准利率",
+          "what_to_check": "核对财政部国债发行公告与招标结果公告中的期限、计划发行量、中标利率与缴款日"
+        },
+        "confidence": "low",
+        "evidence_gap": "两条来源均为财政部原文链接且标题一致，但未取得发行规模、期限与中标利率等关键细节",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+      "one_liner": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+      "category": "中央政策",
+      "category_color": "#be185d",
+      "pub_time": "2026-12-04 00:00:00",
+      "tags": [
+        "中央政策",
+        "政策",
+        "部署"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "部署"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 8.5,
+        "total": 71.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 295 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家发展改革委 · 新闻发布",
+          "url": "https://www.ndrc.gov.cn/202612/t20261204_1410426.html",
+          "pub_time": "2026-12-04 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261216-pol-002",
+      "date": "2026-12-16",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国家发展改革委部署黄河流域生态保护和高质量发展重大项目谋划储备，意味着沿黄省份将进入项目梳理与上报阶段，资金落地仍要看后续中央预算与专项支持安排。",
+        "by_sector": [
+          {
+            "sector": "水利与生态环保",
+            "direction": "利好",
+            "short_term": "项目谋划储备启动，规划设计、咨询与前期勘测需求先行",
+            "long_term": "若纳入中央预算内投资或专项债支持，工程建设与运营市场扩容"
+          },
+          {
+            "sector": "建筑与基建",
+            "direction": "利好",
+            "short_term": "项目储备到开工存在时滞，短期以投标信息为主",
+            "long_term": "沿黄省份基建投资节奏与地方财力匹配度决定实际落地规模"
+          },
+          {
+            "sector": "农业与节水",
+            "direction": "中性",
+            "short_term": "流域治理与节水改造项目可能带动农田水利投入",
+            "long_term": "水资源约束下的产业布局调整会影响高耗水行业"
+          },
+          {
+            "sector": "能源与化工",
+            "direction": "中性",
+            "short_term": "沿黄地区高耗水项目审批趋严，存量项目面临整改要求",
+            "long_term": "能耗与水耗双约束推动产业向节水高效方向转型"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "沿黄省份中小企业主",
+            "effect": "项目储备带来配套订单机会，但环保与用水合规要求同步提高",
+            "action_hint": "关注本省发改委项目申报通知与生态环境准入清单"
+          },
+          {
+            "group": "沿黄地区居民",
+            "effect": "生态治理与水利工程改善防洪与水质，施工期存在短期扰动",
+            "action_hint": "跟踪本地政府公示的工程范围与征地补偿方案"
+          },
+          {
+            "group": "工程与咨询从业者",
+            "effect": "前期谋划阶段需要可研、规划与评估服务",
+            "action_hint": "关注公共资源交易平台的招标公告"
+          },
+          {
+            "group": "农业用水户",
+            "effect": "节水改造与用水权分配可能调整灌溉成本",
+            "action_hint": "核对本地水价与用水指标分配文件"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "以项目梳理、上报与前期工作为主，形成实物工作量尚需时间",
+          "long_term": "黄河流域生态保护作为长期战略，将持续影响沿黄省份的产业准入与投资结构"
+        },
+        "layers": {
+          "surface": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+          "deep": "项目谋划储备是投资落地的前置环节，反映政策正在把流域战略转化为可申报的项目清单，真正的影响力取决于后续资金渠道与地方配套能力"
+        },
+        "people_impact": {
+          "affected": "沿黄省份居民、当地中小企业主、工程与咨询从业者",
+          "short_term": "项目申报与前期工作启动，居民侧以环境和用水相关公告为主",
+          "long_term": "流域治理与产业准入趋严会重塑沿黄地区的就业与产业分布",
+          "what_to_check": "核对国家发展改革委与各省发改委发布的项目申报指南、中央预算内投资计划与环评公示"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅有标题与原文链接，未取得会议部署的具体项目范围、资金安排与时间要求",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "politics",
+    "name": "时政",
+    "icon": "§",
+    "color": "#be185d",
+    "tagline": "官方政策发布与部署",
+    "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。"
+  }
+}

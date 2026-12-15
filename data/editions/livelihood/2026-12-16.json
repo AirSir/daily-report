@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 07:05:44",
+  "is_demo": false,
+  "meta": {
+    "count": 1,
+    "avg_score": 67.0,
+    "top_category": "教育与就业",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "举旗定向 强基固本——二〇一六年以来高校思想政治工作改革发展成就述评之一",
+      "one_liner": "举旗定向 强基固本——二〇一六年以来高校思想政治工作改革发展成就述评之一",
+      "category": "教育与就业",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-12-14 00:00:00",
+      "tags": [
+        "教育与就业",
+        "高校"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 67.0,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 55 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：举旗定向 强基固本——二〇一六年以来高校思想政治工作改革发展成就述评之一。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "教育部 · 政策与要闻",
+          "url": "http://www.moe.gov.cn/202612/t20261215_1462464.html",
+          "pub_time": "2026-12-14 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261216-live-001",
+      "date": "2026-12-16",
+      "interpretation": {
+        "status": "ready",
+        "summary": "这是教育部发布的十年来高校思想政治工作成就述评，属总结性宣传稿件，不含新的政策条款或办事口径，对个人事务没有直接可执行信息。",
+        "by_sector": [
+          {
+            "sector": "高等教育",
+            "direction": "中性",
+            "short_term": "属年度总结性报道，不改变教学与招生安排",
+            "long_term": "思政课程与辅导员队伍建设仍是高校考核的固定内容"
+          },
+          {
+            "sector": "职业教育与培训",
+            "direction": "中性",
+            "short_term": "无直接业务影响",
+            "long_term": "德育与课程思政要求会继续向各类院校延伸"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "高校教师与辅导员",
+            "effect": "思政工作要求持续，考核与培训安排以此类文件为背景",
+            "action_hint": "以学校教务与人事部门的具体通知为准"
+          },
+          {
+            "group": "在校大学生与家长",
+            "effect": "课程与培养方案不因述评稿改变",
+            "action_hint": "核对学校发布的培养方案与选课通知"
+          },
+          {
+            "group": "考研与就业人群",
+            "effect": "无直接关联",
+            "action_hint": "关注招生单位与用人单位的正式公告"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "无短期可执行变化",
+          "long_term": "思政教育在高校评价体系中的权重保持稳定"
+        },
+        "layers": {
+          "surface": "教育部网站刊发二〇一六年以来高校思想政治工作改革发展成就述评之一",
+          "deep": "成就述评属于阶段性总结，信息价值在于确认政策连续性与工作重点，不构成新的制度安排；判断政策变化应看同期的规范性文件而非综述稿"
+        },
+        "people_impact": {
+          "affected": "高校教师与辅导员、在校学生及家长",
+          "short_term": "没有需要办理的事项",
+          "long_term": "思政课程与日常管理的框架保持延续",
+          "what_to_check": "如需了解具体要求，核对教育部与学校发布的正式文件、培养方案与课程安排"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅有标题与原文链接，正文未抓取，且属综述类稿件，不包含可执行政策条款",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "livelihood",
+    "name": "民生",
+    "icon": "☗",
+    "color": "#059669",
+    "tagline": "政策如何影响你我的日子",
+    "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。"
+  }
+}
