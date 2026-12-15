@@ -1,10 +1,10 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 10:14:12",
+  "generated_at": "2026-12-14 18:03:34",
   "is_demo": false,
   "meta": {
-    "count": 5,
-    "avg_score": 79.0,
+    "count": 12,
+    "avg_score": 83.0,
     "top_category": "宏观政策",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -170,6 +170,87 @@
       }
     },
     {
+      "title": "中国人民银行英文版页面",
+      "one_liner": "中国人民银行英文站首页，汇总该行英文发布的政策与新闻",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-14 10:14:11",
+      "tags": [
+        "宏观政策",
+        "政策"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "人民银行"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "en",
+      "translated": true,
+      "title_original": "English Version",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 6.1,
+        "authority": 9.0,
+        "impact": 6.5,
+        "total": 87.8,
+        "reasons": [
+          "含官方/一手出处",
+          "原文为英文报道，已译成中文并降权（境内政策优先）",
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 中国人民银行公开报道：中国人民银行英文站首页，汇总该行英文发布的政策与新闻。",
+      "sources": [
+        {
+          "name": "中国人民银行",
+          "url": "https://www.pbc.gov.cn/en/3688006/index.html",
+          "pub_time": "2026-12-14 10:14:11",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": true
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实",
+        "英文原文"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-003",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
       "title": "两市融资余额减少89.88亿元",
       "one_liner": "截至12月11日，上交所融资余额报11515.62亿元，较前一交易日减少29.64亿元；深交所融资余额报10380.26亿元，较前一交易日减",
       "category": "宏观政策",
@@ -177,8 +258,8 @@
       "pub_time": "2026-12-14 08:47:39",
       "tags": [
         "宏观政策",
-        "10380.26",
-        "11515.62"
+        "11515.62",
+        "10380.26"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -223,7 +304,7 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261214-fin-003",
+      "id": "20261214-fin-004",
       "date": "2026-12-14",
       "interpretation": {
         "status": "pending",
@@ -301,7 +382,7 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261214-fin-004",
+      "id": "20261214-fin-005",
       "date": "2026-12-14",
       "interpretation": {
         "status": "pending",
@@ -388,7 +469,478 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261214-fin-005",
+      "id": "20261214-fin-006",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "中国央行：12月15日将开展5000亿元买断式逆回购操作和4000亿元14天期逆回购操作",
+      "one_liner": "中国央行公告称，为保持银行体系流动性充裕，2026年12月15日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展5000亿元买断式",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-14 17:02:29",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "央行",
+        "逆回购",
+        "5000"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "央行",
+        "人民银行"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.4,
+        "authority": 8.5,
+        "impact": 9.9,
+        "total": 99.5,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：中国央行公告称，为保持银行体系流动性充裕，2026年12月15日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展5000亿元买断式逆回购操作，期限为6个月（182天），到期日为2027年6月15日（遇节假日顺延）。 中国央行同日公告，2026年12月15日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展4000亿元14天期逆回购操作。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3214775",
+          "pub_time": "2026-12-14 17:02:29",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-007",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "社保基金会：在确保基金安全基础上，努力稳定和提高投资收益，夯实养老财富基础",
+      "one_liner": "社保基金会党组书记、理事长刘昆同志12月11日主持召开党组会议",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-14 17:34:32",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "11",
+        "12"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "实施"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 8.5,
+        "total": 94.4,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：社保基金会党组书记、理事长刘昆同志12月11日主持召开党组会议。会议强调，扎实履行基金安全和保值增值主体责任，稳妥审慎抓好基金投资运营和风险防控各项工作，持续提升投资决策的科学性、有效性，在确保基金安全基础上，努力稳定和提高投资收益，夯实养老财富基础。充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用，统筹优化各类资产投资布局，持续推动社保科创基金依法依规运作，以投资实践，助力科技创新和产业创新深度融合、现代化产业体系建设等国家重大战略实施。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3214821",
+          "pub_time": "2026-12-14 17:34:32",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-008",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "中央财办有关负责同志：房地产发展新模式相关制度政策文件已全部出齐",
+      "one_liner": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+      "category": "房地产",
+      "category_color": "#be185d",
+      "pub_time": "2026-12-14 17:13:47",
+      "tags": [
+        "房地产",
+        "政策",
+        "2026"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "政策",
+        "实施"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 8.0,
+        "total": 92.8,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：中央财办有关负责同志详解2026年中央经济工作会议精神。我国房地产市场供求关系和交易结构发生重大变化，原有“高负债、高杠杆、高周转”模式难以为继，构建房地产发展新模式势在必行。目前，新模式相关制度政策文件已全部出齐，目的就是要改革完善商品房开发、融资、销售等基础制度，优化保障性住房供给，努力做到“住有所居”，让更多人住上“好房子”，促进行业高质量发展。新模式落地实施过程中要加强政策协同，做好衔接，给市场企业留出适应空间。（新华社）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3214793",
+          "pub_time": "2026-12-14 17:13:47",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-009",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "Oppenheimer策略师预计2027年底标普500指数将升至8,550点",
+      "one_liner": "Oppenheimer Asset Management表示，在盈利增长和市盈率扩张的共同作用下，标普500指数到2027年底料升至8,55",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-12-14 16:33:26",
+      "tags": [
+        "全球市场",
+        "标普",
+        "美联储",
+        "2027",
+        "16.7"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.6,
+        "authority": 8.5,
+        "impact": 7.5,
+        "total": 80.7,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：Oppenheimer Asset Management表示，在盈利增长和市盈率扩张的共同作用下，标普500指数到2027年底料升至8,550点，意味着该指数有21%的上涨空间。以John Stoltzfus为首的策略师指出，该目标价是基于427美元的每股收益预期和20倍的市盈率计算得出的。目前约16.7倍的预期市盈率估值水平表明风险回报环境更有吸引力。经济基本面以及美联储继续恪守其双重使命，均支持2027年股市进一步上涨的观点。（彭博）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3214738",
+          "pub_time": "2026-12-14 16:33:26",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-010",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "香港交易所将于2027年3月推出推出港元兑人民币（香港）期货",
+      "one_liner": "香港交易所今天宣布，将配合市场准备情况，计划于2027年3月1日推出港元兑人民币（香港）期货",
+      "category": "汇率与债市",
+      "category_color": "#0891b2",
+      "pub_time": "2026-12-14 16:48:31",
+      "tags": [
+        "汇率与债市",
+        "人民币",
+        "汇率",
+        "2027",
+        "3"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.2,
+        "authority": 8.5,
+        "impact": 5.4,
+        "total": 73.5,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：香港交易所今天宣布，将配合市场准备情况，计划于2027年3月1日推出港元兑人民币（香港）期货。新合约将为市场参与者提供在交易所买卖的工具，便利投资者直接管理港元兑离岸人民币的汇率风险，并与香港交易所现有的人民币货币衍生产品互补，进一步完善香港的固定收益及货币生态圈。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3214759",
+          "pub_time": "2026-12-14 16:48:31",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-011",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "高盛策略师：尚难断言标普500指数已经触底",
+      "one_liner": "高盛策略师表示，该行用于衡量美国股票投资者持仓情绪的指标已大幅下降，但要判断标普500指数的回调是否已经见底，还需要满足其他条件",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-12-14 16:19:49",
+      "tags": [
+        "全球市场",
+        "标普",
+        "500"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.5,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 72.4,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：高盛策略师表示，该行用于衡量美国股票投资者持仓情绪的指标已大幅下降，但要判断标普500指数的回调是否已经见底，还需要满足其他条件。Ben Snider等策略师认为，市场复苏所需的其他因素包括投资者重拾对人工智能相关企业盈利前景的信心，以及宏观经济环境改善。（彭博）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3214734",
+          "pub_time": "2026-12-14 16:19:49",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-fin-012",
       "date": "2026-12-14",
       "interpretation": {
         "status": "pending",

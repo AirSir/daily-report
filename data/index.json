@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 10:14:13",
-  "latest_date": "2026-12-14",
+  "generated_at": "2026-12-15 10:47:06",
+  "latest_date": "2026-12-15",
   "dates": [
     "2026-11-28",
     "2026-11-29",
@@ -13,7 +13,8 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "date_meta": {
     "2026-11-28": {
@@ -148,15 +149,26 @@
       }
     },
     "2026-12-14": {
-      "count": 16,
-      "avg_score": 77.6,
-      "top_category": "综合要闻",
+      "count": 29,
+      "avg_score": 80.3,
+      "top_category": "宏观政策",
       "is_demo": false,
       "by_edition": {
-        "finance": 5,
-        "politics": 5,
+        "finance": 12,
+        "politics": 9,
         "livelihood": 3,
-        "tech": 3
+        "tech": 5
+      }
+    },
+    "2026-12-15": {
+      "count": 14,
+      "avg_score": 80.2,
+      "top_category": "宏观政策",
+      "is_demo": false,
+      "by_edition": {
+        "finance": 6,
+        "livelihood": 5,
+        "politics": 3
       }
     }
   },
@@ -168,14 +180,15 @@
       "color": "#1d4ed8",
       "tagline": "中国境内财经政策优先",
       "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。",
-      "count": 57,
-      "avg_score": 86.5,
+      "count": 70,
+      "avg_score": 86.2,
       "categories": [
         "宏观政策",
         "宏观数据",
         "金融监管",
         "A股市场",
         "汇率与债市",
+        "房地产",
         "公司与财报",
         "全球市场",
         "大宗商品",
@@ -190,8 +203,8 @@
       "color": "#4f46e5",
       "tagline": "产业政策与科技监管",
       "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。",
-      "count": 38,
-      "avg_score": 75.9,
+      "count": 40,
+      "avg_score": 75.7,
       "categories": [
         "产业政策",
         "人工智能",
@@ -211,8 +224,8 @@
       "color": "#be185d",
       "tagline": "官方政策发布与部署",
       "description": "中国政府网、国务院政策文件库、新华社时政、部委公告。只做政策内容及其对人群影响的分析，不涉及评论与敏感议题。",
-      "count": 36,
-      "avg_score": 87.9,
+      "count": 43,
+      "avg_score": 87.4,
       "categories": [
         "中央政策",
         "国务院部署",
@@ -231,14 +244,15 @@
       "color": "#059669",
       "tagline": "政策如何影响你我的日子",
       "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。",
-      "count": 28,
-      "avg_score": 85.3,
+      "count": 33,
+      "avg_score": 83.7,
       "categories": [
         "社保与养老",
         "医保与医疗",
         "教育与就业",
         "住房与公积金",
         "物价与消费",
+        "交通与出行",
         "食安与公共安全",
         "综合要闻"
       ]
@@ -249,12 +263,12 @@
       {
         "name": "宏观政策",
         "color": "#1d4ed8",
-        "count": 29
+        "count": 35
       },
       {
         "name": "宏观数据",
         "color": "#0e7490",
-        "count": 7
+        "count": 10
       },
       {
         "name": "金融监管",
@@ -269,7 +283,12 @@
       {
         "name": "汇率与债市",
         "color": "#0891b2",
-        "count": 3
+        "count": 4
+      },
+      {
+        "name": "房地产",
+        "color": "#be185d",
+        "count": 1
       },
       {
         "name": "公司与财报",
@@ -279,7 +298,7 @@
       {
         "name": "全球市场",
         "color": "#ea580c",
-        "count": 4
+        "count": 6
       },
       {
         "name": "大宗商品",
@@ -306,12 +325,12 @@
       {
         "name": "人工智能",
         "color": "#7c3aed",
-        "count": 9
+        "count": 10
       },
       {
         "name": "半导体与算力",
         "color": "#0e7490",
-        "count": 3
+        "count": 4
       },
       {
         "name": "数据与网安",
@@ -358,7 +377,7 @@
       {
         "name": "部委发布",
         "color": "#7c3aed",
-        "count": 10
+        "count": 15
       },
       {
         "name": "法治与规章",
@@ -383,7 +402,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 4
+        "count": 6
       }
     ],
     "livelihood": [
@@ -400,7 +419,7 @@
       {
         "name": "教育与就业",
         "color": "#4f46e5",
-        "count": 12
+        "count": 14
       },
       {
         "name": "住房与公积金",
@@ -410,7 +429,12 @@
       {
         "name": "物价与消费",
         "color": "#b45309",
-        "count": 4
+        "count": 6
+      },
+      {
+        "name": "交通与出行",
+        "color": "#0891b2",
+        "count": 1
       },
       {
         "name": "食安与公共安全",
@@ -433,7 +457,7 @@
     {
       "name": "宏观政策",
       "color": "#64748b",
-      "count": 29
+      "count": 35
     },
     {
       "name": "法治与规章",
@@ -453,7 +477,7 @@
     {
       "name": "教育与就业",
       "color": "#64748b",
-      "count": 12
+      "count": 14
     },
     {
       "name": "金融监管",
@@ -468,12 +492,12 @@
     {
       "name": "部委发布",
       "color": "#64748b",
-      "count": 10
+      "count": 15
     },
     {
       "name": "宏观数据",
       "color": "#64748b",
-      "count": 7
+      "count": 10
     },
     {
       "name": "科研与专项",
@@ -488,7 +512,7 @@
     {
       "name": "汇率与债市",
       "color": "#64748b",
-      "count": 3
+      "count": 4
     },
     {
       "name": "科技企业",
@@ -518,17 +542,17 @@
     {
       "name": "物价与消费",
       "color": "#64748b",
-      "count": 4
+      "count": 6
     },
     {
       "name": "全球市场",
       "color": "#64748b",
-      "count": 4
+      "count": 6
     },
     {
       "name": "半导体与算力",
       "color": "#64748b",
-      "count": 3
+      "count": 4
     },
     {
       "name": "食安与公共安全",
@@ -538,12 +562,12 @@
     {
       "name": "综合要闻",
       "color": "#64748b",
-      "count": 18
+      "count": 20
     },
     {
       "name": "人工智能",
       "color": "#64748b",
-      "count": 9
+      "count": 10
     },
     {
       "name": "对外开放",
@@ -576,7 +600,17 @@
       "count": 2
     },
     {
+      "name": "房地产",
+      "color": "#64748b",
+      "count": 1
+    },
+    {
       "name": "公司与财报",
+      "color": "#64748b",
+      "count": 1
+    },
+    {
+      "name": "交通与出行",
       "color": "#64748b",
       "count": 1
     }
@@ -587,8 +621,8 @@
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "stats": {
-    "total_articles": 159,
-    "days": 12,
-    "avg_score": 84.1
+    "total_articles": 186,
+    "days": 13,
+    "avg_score": 83.8
   }
 }

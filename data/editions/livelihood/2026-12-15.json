@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 10:47:06",
+  "is_demo": false,
+  "meta": {
+    "count": 5,
+    "avg_score": 74.7,
+    "top_category": "教育与就业",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "国家统计局：11月就业形势总体稳定，城镇调查失业率持平",
+      "one_liner": "1—11月份，全国城镇调查失业率平均值为5.2%，与上年同期持平",
+      "category": "教育与就业",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-12-15 10:04:07",
+      "tags": [
+        "教育与就业",
+        "政策",
+        "就业",
+        "4.9%",
+        "5.1%"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": true,
+      "policy_hits": [
+        "统计局"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.4,
+        "authority": 8.5,
+        "impact": 7.0,
+        "total": 90.7,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：1—11月份，全国城镇调查失业率平均值为5.2%，与上年同期持平。11月份，全国城镇调查失业率为5.1%，与上月持平。本地户籍劳动力调查失业率为5.2%；外来户籍劳动力调查失业率为4.9%，其中外来农业户籍劳动力调查失业率为4.7%。31个大城市城镇调查失业率为5.0%，比上月下降0.1个百分点。全国企业就业人员周平均工作时间为48.3小时。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3215282",
+          "pub_time": "2026-12-15 10:04:07",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261215-live-001",
+      "date": "2026-12-15",
+      "interpretation": {
+        "status": "ready",
+        "summary": "12月14日美股大类资产ETF普跌，黄金ETF跌1.59%领跌，而美国国债20+年ETF涨0.68%、恐慌指数做多涨2.55%，呈现避险资产内部分化。",
+        "by_sector": [
+          {
+            "sector": "黄金与贵金属",
+            "direction": "利空",
+            "short_term": "黄金ETF单日跌1.59%，短期资金流出压力显现",
+            "long_term": "金价的中期方向仍取决于实际利率与美元走势，单日跌幅不构成趋势判断"
+          },
+          {
+            "sector": "美股权益",
+            "direction": "利空",
+            "short_term": "纳指100 ETF跌1.37%、标普500 ETF跌1.11%、道指ETF跌1%，成长与价值同步回落",
+            "long_term": "估值对利率预期敏感，波动率抬升的环境可能延续"
+          },
+          {
+            "sector": "美国国债",
+            "direction": "利好",
+            "short_term": "20+年美债ETF涨0.68%，长端避险需求上升",
+            "long_term": "长端利率路径仍是资产定价的核心变量"
+          },
+          {
+            "sector": "波动率与对冲工具",
+            "direction": "利好",
+            "short_term": "恐慌指数做多涨2.55%，对冲需求明显增加",
+            "long_term": "市场对尾部风险的定价意识提升"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "QDII与海外配置投资者",
+            "effect": "海外权益与黄金同步回调，组合短期净值承压",
+            "action_hint": "建议核对基金净值公告与持仓披露，不依据单日涨跌调整长期安排"
+          },
+          {
+            "group": "黄金饰品消费者",
+            "effect": "金价短期回落可能带来零售端价格调整的观察窗口",
+            "action_hint": "建议以品牌门店公布的金价为准，注意加工费与工费另计"
+          },
+          {
+            "group": "外贸与跨境结算企业",
+            "effect": "美元指数做多涨0.43%，结汇时点选择的影响上升",
+            "action_hint": "建议关注银行外汇牌价与自身账期匹配，不做方向性押注"
+          },
+          {
+            "group": "关注美股的家庭投资者",
+            "effect": "权益类资产波动加大，持有体验变差",
+            "action_hint": "建议以基金定期报告与指数官方数据为依据"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "单日普跌更多反映当天的风险偏好变化，需观察后续数个交易日是否延续。",
+          "long_term": "资产间的相关性在利率预期反复时容易抬升，分散配置的有效性会阶段性下降。"
+        },
+        "layers": {
+          "surface": "美股主要资产ETF多数下跌，黄金与新兴市场、纳指领跌，长端美债与波动率资产上涨。",
+          "deep": "股债商同向波动的组合说明市场在做风险预算的整体收缩，避险资金并未流向黄金而是转向长端国债与波动率对冲，反映的是对流动性而非通胀的担忧。"
+        },
+        "people_impact": {
+          "affected": "QDII与海外配置投资者、黄金饰品消费者、跨境结算企业财务人员",
+          "short_term": "海外资产净值回撤，结汇与采购时点的选择难度上升。",
+          "long_term": "单一资产依赖的风险在波动率抬升环境中更明显，配置分散的必要性上升。",
+          "what_to_check": "基金净值与持仓公告、指数官方收盘数据、银行外汇牌价。"
+        },
+        "confidence": "low",
+        "evidence_gap": "单一信源快讯汇总，标注待核实；未核对各ETF发行人公布的官方净值与指数收盘数据。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "2026年11月份70个大中城市商品住宅销售价格变动情况",
+      "one_liner": "2026年11月份70个大中城市商品住宅销售价格变动情况",
+      "category": "物价与消费",
+      "category_color": "#b45309",
+      "pub_time": "2026-12-15 00:00:00",
+      "tags": [
+        "物价与消费",
+        "价格",
+        "2026",
+        "11"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 72.6,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）"
+        ]
+      },
+      "details": "公开信息显示：2026年11月份70个大中城市商品住宅销售价格变动情况。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/202612/t20261215_1966077.html",
+          "pub_time": "2026-12-15 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261215-live-002",
+      "date": "2026-12-15",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国家统计局发布12月上旬流通领域重要生产资料市场价格变动情况，这是观察上游工业品价格与PPI走向的高频窗口。",
+        "by_sector": [
+          {
+            "sector": "钢铁与有色",
+            "direction": "中性",
+            "short_term": "上旬价格变化反映冬储与地产链条的真实需求强度",
+            "long_term": "上游价格的趋势取决于基建与制造业投资的持续性"
+          },
+          {
+            "sector": "建材与房地产链",
+            "direction": "中性",
+            "short_term": "水泥、玻璃等品类价格变化是地产施工景气的先行观察点",
+            "long_term": "行业出清进度决定价格中枢能否回升"
+          },
+          {
+            "sector": "化工与能源",
+            "direction": "中性",
+            "short_term": "原料价格波动直接影响中下游成本测算",
+            "long_term": "能化产品的价格分化会推动产业链利润再分配"
+          },
+          {
+            "sector": "农业生产资料",
+            "direction": "中性",
+            "short_term": "化肥等品类价格影响春耕前的备货成本",
+            "long_term": "农资价格与粮食收益的比价关系影响种植意愿"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "制造业企业采购人员",
+            "effect": "上旬价格数据是调整采购节奏与库存水平的直接依据",
+            "action_hint": "建议查阅统计局原始表格中具体品种的涨跌幅"
+          },
+          {
+            "group": "建筑工程与建材商",
+            "effect": "建材价格变化影响投标报价与成本控制",
+            "action_hint": "建议以统计局分品种数据与本地市场报价相互核对"
+          },
+          {
+            "group": "种粮农户与农资经销商",
+            "effect": "化肥等农资价格影响春耕投入预算",
+            "action_hint": "建议关注统计局分品种数据与本地农资店挂牌价"
+          },
+          {
+            "group": "宏观研究与投资者",
+            "effect": "高频价格数据是判断PPI与通胀走势的重要输入",
+            "action_hint": "建议直接下载统计局原始数据表做同比与环比测算"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "上旬数据是月度PPI的前瞻观察，12月全月价格走势在月底前逐步清晰。",
+          "long_term": "上游价格的持续回升需要终端需求配合，否则易出现库存累积与价格反复。"
+        },
+        "layers": {
+          "surface": "统计局按旬发布流通领域重要生产资料的价格变动情况。",
+          "deep": "旬度价格是工业品供需的即时温度计，其结构分化比总指数更能说明哪些行业在真实复苏、哪些仍在去库存。"
+        },
+        "people_impact": {
+          "affected": "制造业采购人员、建筑工程与建材商、种粮农户与农资经销商",
+          "short_term": "采购与备货的成本测算需要按旬更新，议价空间随品种分化。",
+          "long_term": "若上游价格企稳回升，中下游的成本压力会逐步显现，反之则延续通缩压力。",
+          "what_to_check": "国家统计局流通领域重要生产资料市场价格变动情况原始表格。"
+        },
+        "confidence": "low",
+        "evidence_gap": "采集时仅有标题与链接，为单一信源；未获取具体品种的价格与涨跌幅数据，无法判断方向与幅度。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "甘肃会宁全力保障师生生命安全",
+      "one_liner": "甘肃会宁全力保障师生生命安全",
+      "category": "教育与就业",
+      "category_color": "#4f46e5",
+      "pub_time": "2026-12-15 00:00:00",
+      "tags": [
+        "教育与就业"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 71.0,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）"
+        ]
+      },
+      "details": "公开信息显示：甘肃会宁全力保障师生生命安全。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "教育部 · 政策与要闻",
+          "url": "http://www.moe.gov.cn/202612/t20261215_1462411.html",
+          "pub_time": "2026-12-15 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261215-live-003",
+      "date": "2026-12-15",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "2026年12月上旬流通领域重要生产资料市场价格变动情况",
+      "one_liner": "2026年12月上旬流通领域重要生产资料市场价格变动情况",
+      "category": "物价与消费",
+      "category_color": "#b45309",
+      "pub_time": "2026-12-14 00:00:00",
+      "tags": [
+        "物价与消费",
+        "价格",
+        "2026",
+        "12"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 70.6,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 35 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：2026年12月上旬流通领域重要生产资料市场价格变动情况。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/202612/t20261214_1966062.html",
+          "pub_time": "2026-12-14 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261215-live-004",
+      "date": "2026-12-15",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "曹操出行在阿布扎比启动Robotaxi封闭道路测试",
+      "one_liner": "近日，曹操出行在阿联酋阿布扎比启动自动驾驶出租车（Robotaxi）封闭道路测试",
+      "category": "交通与出行",
+      "category_color": "#0891b2",
+      "pub_time": "2026-12-15 10:41:46",
+      "tags": [
+        "交通与出行",
+        "出行"
+      ],
+      "edition": "livelihood",
+      "edition_name": "民生",
+      "edition_color": "#059669",
+      "edition_icon": "☗",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.4,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 68.7,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：近日，曹操出行在阿联酋阿布扎比启动自动驾驶出租车（Robotaxi）封闭道路测试。据公司介绍，后续将与当地合作伙伴推进车辆测试、技术适配及场景验证。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3215305",
+          "pub_time": "2026-12-15 10:41:46",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261215-live-005",
+      "date": "2026-12-15",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "livelihood",
+    "name": "民生",
+    "icon": "☗",
+    "color": "#059669",
+    "tagline": "政策如何影响你我的日子",
+    "description": "社保、医保、教育、就业、住房、物价、交通等政策发布，解读重点放在不同人群的短期与长期影响。"
+  }
+}

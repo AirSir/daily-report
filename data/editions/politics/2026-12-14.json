@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 10:14:12",
+  "generated_at": "2026-12-14 18:03:34",
   "is_demo": false,
   "meta": {
-    "count": 5,
-    "avg_score": 78.6,
-    "top_category": "综合要闻",
+    "count": 9,
+    "avg_score": 81.8,
+    "top_category": "部委发布",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "articles": [
@@ -391,6 +391,333 @@
       ],
       "is_demo": false,
       "id": "20261214-pol-005",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "财政部、应急管理部紧急拨付1.4亿元 中央自然灾害救灾资金 支持甘肃、宁夏做好地震应急抢险救灾工作",
+      "one_liner": "财政部、应急管理部紧急拨付1.4亿元 中央自然灾害救灾资金 支持甘肃、宁夏做好地震应急抢险救灾工作",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-14 00:00:00",
+      "tags": [
+        "部委发布",
+        "政策",
+        "财政部",
+        "1.4"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 7.0,
+        "total": 93.0,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部、应急管理部紧急拨付1.4亿元 中央自然灾害救灾资金 支持甘肃、宁夏做好地震应急抢险救灾工作。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://zyhj.mof.gov.cn/gzdt/202612/t20261214_4006450.htm",
+          "pub_time": "2026-12-14 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-pol-006",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "财政部党校举行第83期处级干部进修班毕业典礼",
+      "one_liner": "财政部党校举行第83期处级干部进修班毕业典礼",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-14 00:00:00",
+      "tags": [
+        "部委发布",
+        "政策",
+        "财政部",
+        "83"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 6.0,
+        "total": 90.0,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部党校举行第83期处级干部进修班毕业典礼。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://www.mof.gov.cn/202612/t20261214_4006474.htm",
+          "pub_time": "2026-12-14 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-pol-007",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "财政部关于2027年彩票市场休市安排的公告",
+      "one_liner": "财政部关于2027年彩票市场休市安排的公告",
+      "category": "部委发布",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-14 00:00:00",
+      "tags": [
+        "部委发布",
+        "政策",
+        "财政部",
+        "公告",
+        "2027"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 6.0,
+        "total": 90.0,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部关于2027年彩票市场休市安排的公告。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "https://zhs.mof.gov.cn/zhengcefabu/202612/t20261210_4006271.htm",
+          "pub_time": "2026-12-14 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-pol-008",
+      "date": "2026-12-14",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "锻造高素质人才队伍 夯实注册会计师行业高质量发展根基——新注册会计师法系列解读之十",
+      "one_liner": "锻造高素质人才队伍 夯实注册会计师行业高质量发展根基——新注册会计师法系列解读之十",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-14 00:00:00",
+      "tags": [
+        "综合要闻"
+      ],
+      "edition": "politics",
+      "edition_name": "时政",
+      "edition_color": "#be185d",
+      "edition_icon": "§",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.0,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 70.0,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：锻造高素质人才队伍 夯实注册会计师行业高质量发展根基——新注册会计师法系列解读之十。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261210_4006252.htm",
+          "pub_time": "2026-12-14 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261214-pol-009",
       "date": "2026-12-14",
       "interpretation": {
         "status": "pending",
