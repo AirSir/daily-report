@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18 07:01:22",
+  "generated_at": "2026-12-18 07:02:28",
   "is_demo": false,
   "meta": {
     "count": 2,
@@ -69,22 +69,51 @@
       "id": "20261218-live-001",
       "date": "2026-12-18",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "这是教育系统对高校思想政治工作重要指示的学习贯彻报道，属于方向性表态，不涉及具体政策条款或资源分配。",
+        "by_sector": [
+          {
+            "sector": "高等教育",
+            "direction": "中性",
+            "short_term": "高校需组织学习传达，思政课程与队伍建设议题升温",
+            "long_term": "思政教育在高校评价体系中的权重可能进一步提高"
+          },
+          {
+            "sector": "教育出版与培训服务",
+            "direction": "中性",
+            "short_term": "思政类教材与课程资源需求可能增加",
+            "long_term": "相关供给受政策导向影响大，市场化空间有限"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "高校教师与辅导员",
+            "effect": "思政工作要求提高，工作量与考核指标可能变化",
+            "action_hint": "建议核对教育部与所在学校的正式文件与实施细则"
+          },
+          {
+            "group": "在校大学生及家长",
+            "effect": "课程与校园活动安排可能调整",
+            "action_hint": "建议以学校官方通知为准"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "学期内的学习传达与课程安排调整",
+          "long_term": "高校育人评价体系的长期导向，需看后续配套文件"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "教育系统组织学习重要指示的报道",
+          "deep": "人才培养评价中思想政治维度的权重持续上升，反映教育政策的价值导向优先于短期产出指标"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "高校教师与辅导员、在校大学生",
+          "short_term": "学习活动与课程安排增加",
+          "long_term": "教师考核与学生评价标准的结构性调整",
+          "what_to_check": "建议核对教育部官网原文与学校发布的具体实施方案"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅有标题与宣传性表述，无具体政策条款、执行口径与时间表",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -147,22 +176,51 @@
       "id": "20261218-live-002",
       "date": "2026-12-18",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "这是一篇高校思想政治工作实践综述，属于经验总结类报道，可作为观察教育系统工作重心的素材，但不构成政策变化。",
+        "by_sector": [
+          {
+            "sector": "高等教育",
+            "direction": "中性",
+            "short_term": "高校思政工作案例与经验交流活动增加",
+            "long_term": "思政工作模式趋于标准化，校际经验复制加快"
+          },
+          {
+            "sector": "校园文化与新媒体服务",
+            "direction": "中性",
+            "short_term": "校园思政类内容制作与活动组织需求存在",
+            "long_term": "相关服务需求受政策节奏影响，波动较大"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "高校思政工作者",
+            "effect": "需要总结提炼工作案例，形成可复制经验",
+            "action_hint": "建议以教育部与学校正式发布的文件为准"
+          },
+          {
+            "group": "在校大学生",
+            "effect": "参与思政类课程与校园活动的安排可能增加",
+            "action_hint": "建议关注学校官方通知"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "学期内的经验总结与交流活动",
+          "long_term": "不构成独立的结构性影响，需结合后续政策文件判断"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "一篇高校思政工作实践的经验报道",
+          "deep": "教育系统倾向于用典型经验推动工作落地，反映治理方式上“示范—复制”的路径依赖"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "高校思政工作者与在校学生",
+          "short_term": "工作安排与活动参与增加",
+          "long_term": "思政工作方法趋于成熟，对教师能力结构提出新要求",
+          "what_to_check": "建议核对教育部官网原文与学校层面的具体安排"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "属宣传综述类文本，缺少可核查的政策条款与量化信息",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
   ],
