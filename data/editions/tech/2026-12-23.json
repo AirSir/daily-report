@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 14:59:16",
+  "generated_at": "2026-12-23 15:01:11",
   "is_demo": false,
   "meta": {
     "count": 2,
@@ -133,8 +133,8 @@
       "tags": [
         "人工智能",
         "AI",
-        "3.5",
-        "100"
+        "100",
+        "2.3"
       ],
       "edition": "tech",
       "edition_name": "科技",
