@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 10:59:46",
+  "generated_at": "2026-12-28 11:01:08",
   "is_demo": false,
   "meta": {
     "count": 3,
@@ -67,22 +67,45 @@
       "id": "20261228-live-001",
       "date": "2026-12-28",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "评论文章强调“投资于物”与“投资于人”并举，指向民生与人力资本投入的政策取向，公开信息仅有标题。",
+        "by_sector": [
+          {
+            "sector": "公共服务与人力资本相关领域",
+            "direction": "中性",
+            "short_term": "评论标题层面的政策取向表达，无具体项目安排",
+            "long_term": "民生与人才投入的方向性表述"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "城乡居民",
+            "effect": "标题体现民生投入导向，具体举措需看后续政策文件",
+            "action_hint": "核对官方发布的原文与配套政策"
+          },
+          {
+            "group": "教育与就业服务从业者",
+            "effect": "“投资于人”取向若落实，相关服务需求可能变化",
+            "action_hint": "跟踪主管部门发布的具体措施"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "评论文章发布，无执行时间表",
+          "long_term": "人力资本投入的取向需通过年度预算与政策文件验证"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "提出投资于物与投资于人并重",
+          "deep": "民生保障与人的发展在投资框架中的权重提升"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "城乡居民、教育与就业服务从业者",
+          "short_term": "无具体可办事项与金额变化",
+          "long_term": "若转化为政策安排，可能影响公共服务供给",
+          "what_to_check": "官方发布的原文及后续财政、民生领域政策文件"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "缺少公开摘要，仅有标题，无法核对具体部署与涉及部门",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -144,22 +167,45 @@
       "id": "20261228-live-002",
       "date": "2026-12-28",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "五位全国关心下一代“最美五老”代表与中外记者见面交流，属宣传交流活动，公开信息仅有标题。",
+        "by_sector": [
+          {
+            "sector": "青少年服务与志愿服务",
+            "direction": "中性",
+            "short_term": "宣传交流活动，无具体政策安排",
+            "long_term": "“五老”参与青少年关爱工作的示范效应"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "离退休老同志与志愿者",
+            "effect": "代表事迹获宣传，参与关心下一代工作的社会关注度提升",
+            "action_hint": "核对见面会实录与主办单位发布内容"
+          },
+          {
+            "group": "学生与家长",
+            "effect": "活动本身不改变教育与资助政策",
+            "action_hint": "关注教育主管部门的正式政策发布"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "见面交流活动",
+          "long_term": "关心下一代工作的社会动员方式"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "五位“最美五老”代表与中外记者见面",
+          "deep": "以典型宣传推动社会力量参与青少年关爱"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "离退休志愿者、青少年及其家长",
+          "short_term": "无具体可办事项与金额变化",
+          "long_term": "志愿服务与青少年关爱的社会参与度提升",
+          "what_to_check": "主办单位发布的见面会内容与相关工作安排"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "缺少公开摘要，仅有标题，无法核对活动具体内容与相关部署",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -221,22 +267,56 @@
       "id": "20261228-live-003",
       "date": "2026-12-28",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "普惠托育和托幼一体化服务发展成为民生政策议题，公开信息仅有标题，具体举措与时间表待公开。",
+        "by_sector": [
+          {
+            "sector": "托育与学前教育服务",
+            "direction": "中性",
+            "short_term": "公开信息仅有标题，补贴与办园安排未明确",
+            "long_term": "普惠托育供给与托幼衔接若推进，将影响服务价格与可及性"
+          },
+          {
+            "sector": "幼儿园与托育机构",
+            "direction": "中性",
+            "short_term": "具体规范与支持措施待公布",
+            "long_term": "托幼一体化可能改变办园模式与师资要求"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "有3岁以下婴幼儿的家庭",
+            "effect": "普惠托育供给若扩大，入托选择可能增加，收费与补贴标准尚未明确",
+            "action_hint": "核对教育、卫健部门发布的托育服务政策与本地机构名单"
+          },
+          {
+            "group": "幼儿园与托育从业者",
+            "effect": "托幼一体化要求可能涉及资质与服务范围调整",
+            "action_hint": "跟踪主管部门发布的办园与从业规范"
+          },
+          {
+            "group": "在职育儿父母",
+            "effect": "托育时间安排若与幼儿园衔接，接送压力可能缓解，具体安排未明确",
+            "action_hint": "关注本地教育和卫健部门的实施细则"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "政策议题阶段，尚无公开的实施时间表",
+          "long_term": "普惠托育服务体系的结构性建设"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "提出加快普惠托育和托幼一体化服务发展",
+          "deep": "降低家庭育儿时间与费用成本的公共服务供给调整"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "有婴幼儿的家庭、幼儿园与托育机构从业者",
+          "short_term": "暂无公开的收费、补贴与办理口径",
+          "long_term": "普惠托位供给与服务衔接方式可能改善",
+          "what_to_check": "官方发布的原文及地方教育、卫健部门的实施细则与机构名单"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "缺少公开摘要，仅有标题，无法核对具体措施、补贴标准与实施时间",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
   ],
