@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 14:37:00",
+  "is_demo": false,
+  "meta": {
+    "count": 3,
+    "avg_score": 78.4,
+    "top_category": "人工智能",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+      "one_liner": "摩尔线程创始人、董事长兼CEO张建中在摩尔线程MUSA开发者大会上表示，预计2027年5万亿以上参数的模型才能参与竞争，10万亿以上参数的模",
+      "category": "人工智能",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-29 11:44:56",
+      "tags": [
+        "人工智能",
+        "AI",
+        "算力",
+        "2027",
+        "10"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.4,
+        "authority": 8.5,
+        "impact": 6.0,
+        "total": 73.8,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：摩尔线程创始人、董事长兼CEO张建中在摩尔线程MUSA开发者大会上表示，预计2027年5万亿以上参数的模型才能参与竞争，10万亿以上参数的模型才可能跻身全球前三，而美国与中国的AI算力是7:1，这个差距必须通过芯片去填补。（一财）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222214",
+          "pub_time": "2026-12-29 11:44:56",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-tech-001",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "早间要闻汇总",
+      "one_liner": "双创指数均涨超1%，网络安全概念集体爆发",
+      "category": "人工智能",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-29 12:30:04",
+      "tags": [
+        "人工智能",
+        "政策",
+        "算力",
+        "模型",
+        "1.6%"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.4,
+        "authority": 8.5,
+        "impact": 7.4,
+        "total": 90.1,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：双创指数均涨超1%，网络安全概念集体爆发。 恒指半日涨近1%，恒生科技指数涨1.6%，联想集团涨超8%，华虹宏力涨超5%。 中国财政部长蓝佛安署名文章：大力加强财政科学管理。 上海：实施前沿模型“攀峰”计划，攻关十万亿参数级基础模型。 摩尔MUSA开发者大会：S6000算力翻三倍、C32视频生成超国际主流3.5倍、首推“十万卡级”智算集群。 上海“诺瓦一号”核聚变装置成功点亮。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222229",
+          "pub_time": "2026-12-29 12:30:04",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-tech-002",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "美军或协助美外交人员撤离古巴",
+      "one_liner": "美国福克斯新闻频道28日援引美官员消息报道称，鉴于古巴在被美国袭击后宣布与美国断交，加之两国间目前没有商业航班，美政府或动用军方力量撤离在古",
+      "category": "综合要闻",
+      "category_color": "#64748b",
+      "pub_time": "2026-12-29 12:23:39",
+      "tags": [
+        "综合要闻",
+        "28",
+        "96"
+      ],
+      "edition": "tech",
+      "edition_name": "科技",
+      "edition_color": "#4f46e5",
+      "edition_icon": "◈",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.7,
+        "authority": 8.5,
+        "impact": 5.0,
+        "total": 71.4,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：美国福克斯新闻频道28日援引美官员消息报道称，鉴于古巴在被美国袭击后宣布与美国断交，加之两国间目前没有商业航班，美政府或动用军方力量撤离在古巴的本国外交人员。报道援引这名官员的话称，美国外交官可能有“72至96小时关闭在哈瓦那的美国大使馆并离境”，“但由于没有商业航班，我们可能不得不自己把他们撤出来。美军已处于待命状态，一旦接到指令即可执行撤离任务。”（新华社）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222228",
+          "pub_time": "2026-12-29 12:23:39",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-tech-003",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "tech",
+    "name": "科技",
+    "icon": "◈",
+    "color": "#4f46e5",
+    "tagline": "产业政策与科技监管",
+    "description": "工信部、科技部、网信办、国家数据局等政策发布为主，允许掺入少量全网高热的产品/突破类新闻。"
+  }
+}

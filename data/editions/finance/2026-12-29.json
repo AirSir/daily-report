@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 14:37:00",
+  "is_demo": false,
+  "meta": {
+    "count": 5,
+    "avg_score": 86.2,
+    "top_category": "宏观政策",
+    "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+  },
+  "articles": [
+    {
+      "title": "国务院关税税则委员会关于2027年关税调整方案的公告",
+      "one_liner": "国务院关税税则委员会关于2027年关税调整方案的公告",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-28 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "国务院",
+        "2027"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国务院"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 8.5,
+        "total": 93.5,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 39 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：国务院关税税则委员会关于2027年关税调整方案的公告。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm",
+          "pub_time": "2026-12-28 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-001",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "美国发出通知要求重新考虑前往古巴的旅行计划",
+      "one_liner": "美国国务院领事事务局官网发布最新通知，鉴于古巴当地存在动荡局势、犯罪问题、电力供应不稳定，以及美国对当地旅游活动实施的相关禁令，建议本国公民",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-29 12:33:19",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "国务院"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "国务院"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.1,
+        "authority": 8.5,
+        "impact": 8.5,
+        "total": 92.7,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：美国国务院领事事务局官网发布最新通知，鉴于古巴当地存在动荡局势、犯罪问题、电力供应不稳定，以及美国对当地旅游活动实施的相关禁令，建议本国公民重新考虑前往古巴旅行。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222232",
+          "pub_time": "2026-12-29 12:33:19",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-002",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "提醒：日内请重点关注（以下均为北京时间）",
+      "one_liner": "① 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ② 22:00 美国10月FHFA房价指数，S&P/CS20座大城市房价指数； ",
+      "category": "国际贸易与地缘",
+      "category_color": "#475569",
+      "pub_time": "2026-12-29 12:30:17",
+      "tags": [
+        "国际贸易与地缘",
+        "政策",
+        "出口管制",
+        "22",
+        "10"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "商务部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.2,
+        "authority": 8.5,
+        "impact": 8.0,
+        "total": 91.5,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：① 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ② 22:00 美国10月FHFA房价指数，S&P/CS20座大城市房价指数； 微信小程序搜索“见闻历”，了解更多。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222230",
+          "pub_time": "2026-12-29 12:30:17",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-003",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "蚂蚁灵波全员信：将在业务与公司治理上全面升级",
+      "one_liner": "12月29日，刚刚宣布完成A轮融资的蚂蚁灵波在全员信中透露，作为蚂蚁集团在具身智能行业布局的核心载体，下一阶段，公司将在业务与公司治理上全面",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-29 12:06:31",
+      "tags": [
+        "宏观政策",
+        "12",
+        "29"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.6,
+        "authority": 8.5,
+        "impact": 7.5,
+        "total": 78.8,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月29日，刚刚宣布完成A轮融资的蚂蚁灵波在全员信中透露，作为蚂蚁集团在具身智能行业布局的核心载体，下一阶段，公司将在业务与公司治理上全面升级。业务上，蚂蚁灵波将持续加码基础模型研发，既不因追逐短期商业化指标而偏离主航道，又要稳步推进商业化探索。治理上，蚂蚁灵波将持续完善公司管理体系，推出更适配创业团队的激励机制与员工持股计划。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222221",
+          "pub_time": "2026-12-29 12:06:31",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-004",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    },
+    {
+      "title": "方源资本收购精品咖啡品牌“M Stand”，估值约25亿元",
+      "one_liner": "从多个独立信源处获悉，精品咖啡品牌“M Stand”被方源资本收购，估值约25亿，易凯资本担任卖方独家财务顾问",
+      "category": "公司与财报",
+      "category_color": "#059669",
+      "pub_time": "2026-12-29 12:51:10",
+      "tags": [
+        "公司与财报",
+        "营收",
+        "净利润",
+        "2026",
+        "60%"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.7,
+        "authority": 8.5,
+        "impact": 6.0,
+        "total": 74.4,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：从多个独立信源处获悉，精品咖啡品牌“M Stand”被方源资本收购，估值约25亿，易凯资本担任卖方独家财务顾问。收购后，方源资本将会持有M Stand 60%的股权。2026年，M Stand的营收约20亿元，净利润接近2亿元。以此计算，这笔交易的市盈率近15倍。这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后，又一家颇具规模的咖啡品牌被收购的案例。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222233",
+          "pub_time": "2026-12-29 12:51:10",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-005",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "pending",
+        "summary": "",
+        "by_sector": [],
+        "by_group": [],
+        "time_horizon": {
+          "short_term": "",
+          "long_term": ""
+        },
+        "layers": {
+          "surface": "",
+          "deep": ""
+        },
+        "people_impact": null,
+        "confidence": "low",
+        "evidence_gap": "解读尚未生成",
+        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+      }
+    }
+  ],
+  "edition": {
+    "id": "finance",
+    "name": "财经",
+    "icon": "¥",
+    "color": "#1d4ed8",
+    "tagline": "中国境内财经政策优先",
+    "description": "以央行、财政部、证监会、国务院等境内政策发布为主体，境外英文报道仅作交叉参考并降权。"
+  }
+}
