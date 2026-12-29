@@ -1,26 +1,25 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 18:00:30",
+  "generated_at": "2026-12-29 18:01:26",
   "is_demo": false,
   "meta": {
-    "count": 7,
-    "avg_score": 82.5,
+    "count": 12,
+    "avg_score": 84.0,
     "top_category": "宏观政策",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
   "articles": [
     {
-      "title": "梦网科技：子公司鞍山云数被合同诈骗，公安机关已立案侦查",
-      "one_liner": "梦网科技公告，子公司鞍山市云数科技发展有限公司2026年4月、6月、7月分别与山东民生集团有限公司、联陆智能科技（上海）有限公司、天津开发区",
-      "category": "金融监管",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-29 17:33:03",
+      "title": "国务院关税税则委员会关于2027年关税调整方案的公告",
+      "one_liner": "国务院关税税则委员会关于2027年关税调整方案的公告",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-28 00:00:00",
       "tags": [
-        "金融监管",
+        "宏观政策",
         "政策",
-        "立案",
-        "2026",
-        "1.96"
+        "国务院",
+        "2027"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -28,8 +27,7 @@
       "edition_icon": "¥",
       "is_policy": true,
       "policy_hits": [
-        "公告",
-        "决定"
+        "国务院"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -39,23 +37,26 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 8.0,
-        "accuracy": 7.8,
-        "authority": 8.5,
-        "impact": 9.5,
-        "total": 97.2,
+        "credibility": 10.0,
+        "accuracy": 5.5,
+        "authority": 10.0,
+        "impact": 8.5,
+        "total": 93.5,
         "reasons": [
-          "中国境内政策/官方发布，按版本偏好加权"
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 39 小时，时效轻微衰减"
         ]
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：梦网科技公告，子公司鞍山市云数科技发展有限公司2026年4月、6月、7月分别与山东民生集团有限公司、联陆智能科技（上海）有限公司、天津开发区中环系统电子工程股份有限公司签署设备采购合同，并分别支付预付款1.96亿元、3149万元、711万元。三家交易对手方均未按约交付设备，预付款项及相应违约金暂未退回公司。鞍山云数已向公安机关报案，收到鞍山市公安局《立案告知书》，公安机关决定对鞍山云数被合同诈骗案立案侦查。",
+      "details": "公开信息显示：国务院关税税则委员会关于2027年关税调整方案的公告。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
       "sources": [
         {
-          "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3222449",
-          "pub_time": "2026-12-29 17:33:03",
-          "authority": 8.5,
-          "role": "快讯/主源",
+          "name": "财政部",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm",
+          "pub_time": "2026-12-28 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
           "translated": false
         }
       ],
@@ -65,7 +66,7 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "仅单一信源，未做交叉验证",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
       "warnings": [
         "待核实"
       ],
@@ -132,17 +133,15 @@
       }
     },
     {
-      "title": "41家机构新增入围基金投顾业务试点",
-      "one_liner": "12月29日，多家证券公司、基金公司、独立销售机构收到入围第三批基金投资顾问业务试点的通知",
-      "category": "金融监管",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-29 16:26:03",
+      "title": "美国发出通知要求重新考虑前往古巴的旅行计划",
+      "one_liner": "美国国务院领事事务局官网发布最新通知，鉴于古巴当地存在动荡局势、犯罪问题、电力供应不稳定，以及美国对当地旅游活动实施的相关禁令，建议本国公民",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-29 12:33:19",
       "tags": [
-        "金融监管",
+        "宏观政策",
         "政策",
-        "证监会",
-        "12",
-        "41"
+        "国务院"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -150,7 +149,7 @@
       "edition_icon": "¥",
       "is_policy": true,
       "policy_hits": [
-        "证监会"
+        "国务院"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -161,20 +160,20 @@
       "summary_original": "",
       "score": {
         "credibility": 8.0,
-        "accuracy": 8.2,
+        "accuracy": 7.1,
         "authority": 8.5,
-        "impact": 8.9,
-        "total": 96.2,
+        "impact": 8.5,
+        "total": 92.7,
         "reasons": [
           "中国境内政策/官方发布，按版本偏好加权"
         ]
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：12月29日，多家证券公司、基金公司、独立销售机构收到入围第三批基金投资顾问业务试点的通知。据统计，共41家机构新增入围基金投顾业务试点。据了解，后续，相关试点机构将启动业务筹备工作，经证监局验收合格后可开展业务。证监会将有序推动基金投顾试点业务规范稳健发展，优化资本市场中长期资金服务。（证券时报）",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：美国国务院领事事务局官网发布最新通知，鉴于古巴当地存在动荡局势、犯罪问题、电力供应不稳定，以及美国对当地旅游活动实施的相关禁令，建议本国公民重新考虑前往古巴旅行。",
       "sources": [
         {
           "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3222355",
-          "pub_time": "2026-12-29 16:26:03",
+          "url": "https://wallstreetcn.com/livenews/3222232",
+          "pub_time": "2026-12-29 12:33:19",
           "authority": 8.5,
           "role": "快讯/主源",
           "translated": false
@@ -242,15 +241,17 @@
       }
     },
     {
-      "title": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
-      "one_liner": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
-      "category": "宏观政策",
-      "category_color": "#1d4ed8",
-      "pub_time": "2026-12-29 00:00:00",
+      "title": "提醒：日内请重点关注（以下均为北京时间）",
+      "one_liner": "① 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ② 22:00 美国10月FHFA房价指数，S&P/CS20座大城市房价指数； ",
+      "category": "国际贸易与地缘",
+      "category_color": "#475569",
+      "pub_time": "2026-12-29 12:30:17",
       "tags": [
-        "宏观政策",
+        "国际贸易与地缘",
         "政策",
-        "财政部"
+        "出口管制",
+        "20",
+        "10"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -258,7 +259,7 @@
       "edition_icon": "¥",
       "is_policy": true,
       "policy_hits": [
-        "财政部"
+        "商务部"
       ],
       "is_heat": false,
       "heat_score": 0,
@@ -268,26 +269,23 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 10.0,
-        "accuracy": 4.7,
-        "authority": 10.0,
-        "impact": 8.9,
-        "total": 95.1,
+        "credibility": 8.0,
+        "accuracy": 7.2,
+        "authority": 8.5,
+        "impact": 8.0,
+        "total": 91.5,
         "reasons": [
-          "含官方/一手出处",
-          "中国境内政策/官方发布，按版本偏好加权",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 18 小时，时效轻微衰减"
+          "中国境内政策/官方发布，按版本偏好加权"
         ]
       },
-      "details": "公开信息显示：财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：① 时间待定 商务部对部分腿式机器人相关物项实施出口管制； ② 22:00 美国10月FHFA房价指数，S&P/CS20座大城市房价指数； 微信小程序搜索“见闻历”，了解更多。",
       "sources": [
         {
-          "name": "财政部",
-          "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
-          "pub_time": "2026-12-29 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222230",
+          "pub_time": "2026-12-29 12:30:17",
+          "authority": 8.5,
+          "role": "快讯/主源",
           "translated": false
         }
       ],
@@ -297,7 +295,7 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "evidence_gap": "仅单一信源，未做交叉验证",
       "warnings": [
         "待核实"
       ],
@@ -359,15 +357,15 @@
       }
     },
     {
-      "title": "中国科研团队提炼出抗癌核药关键原料镭-226",
-      "one_liner": "从南华大学获悉，由该校唐泉教授团队牵头完成的科研项目通过验收，建成一条镭-226中试线，成功从铀矿石中提取出放射性纯度超过99.5%的高纯镭",
+      "title": "蚂蚁灵波全员信：将在业务与公司治理上全面升级",
+      "one_liner": "12月29日，刚刚宣布完成A轮融资的蚂蚁灵波在全员信中透露，作为蚂蚁集团在具身智能行业布局的核心载体，下一阶段，公司将在业务与公司治理上全面",
       "category": "宏观政策",
       "category_color": "#1d4ed8",
-      "pub_time": "2026-12-29 16:40:09",
+      "pub_time": "2026-12-29 12:06:31",
       "tags": [
         "宏观政策",
-        "99.5%",
-        "55.27"
+        "29",
+        "12"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -384,18 +382,18 @@
       "summary_original": "",
       "score": {
         "credibility": 8.0,
-        "accuracy": 8.0,
+        "accuracy": 7.6,
         "authority": 8.5,
-        "impact": 5.5,
-        "total": 73.5,
+        "impact": 7.5,
+        "total": 78.8,
         "reasons": []
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：从南华大学获悉，由该校唐泉教授团队牵头完成的科研项目通过验收，建成一条镭-226中试线，成功从铀矿石中提取出放射性纯度超过99.5%的高纯镭-226共55.27毫克，可为核医学靶向α治疗核素锕-225的生产提供关键原料。 据科研团队介绍，项目由国家原子能机构支持，团队历时3年攻关，建成了单批次处理5吨铀矿石的高纯氯化镭-226生产线，验证了关键参数的稳定性和长周期运行的可靠性，并建立了具有自主知识产权的工艺与质控体系。目前，项目相关成果已申报6项国家发明专利。（新华社）",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月29日，刚刚宣布完成A轮融资的蚂蚁灵波在全员信中透露，作为蚂蚁集团在具身智能行业布局的核心载体，下一阶段，公司将在业务与公司治理上全面升级。业务上，蚂蚁灵波将持续加码基础模型研发，既不因追逐短期商业化指标而偏离主航道，又要稳步推进商业化探索。治理上，蚂蚁灵波将持续完善公司管理体系，推出更适配创业团队的激励机制与员工持股计划。",
       "sources": [
         {
           "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3222365",
-          "pub_time": "2026-12-29 16:40:09",
+          "url": "https://wallstreetcn.com/livenews/3222221",
+          "pub_time": "2026-12-29 12:06:31",
           "authority": 8.5,
           "role": "快讯/主源",
           "translated": false
@@ -468,15 +466,17 @@
       }
     },
     {
-      "title": "巴西呼吁安理会就美袭古巴立即开会",
-      "one_liner": "巴西总统卢拉12月28日致信联合国安理会常任理事国，谴责美国对古巴采取军事行动，呼吁安理会立即就此召开会议",
-      "category": "宏观政策",
-      "category_color": "#1d4ed8",
-      "pub_time": "2026-12-29 16:36:09",
+      "title": "方源资本收购精品咖啡品牌“M Stand”，估值约25亿元",
+      "one_liner": "从多个独立信源处获悉，精品咖啡品牌“M Stand”被方源资本收购，估值约25亿，易凯资本担任卖方独家财务顾问",
+      "category": "公司与财报",
+      "category_color": "#059669",
+      "pub_time": "2026-12-29 12:51:10",
       "tags": [
-        "宏观政策",
-        "12",
-        "28"
+        "公司与财报",
+        "营收",
+        "净利润",
+        "2026",
+        "60%"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -493,18 +493,18 @@
       "summary_original": "",
       "score": {
         "credibility": 8.0,
-        "accuracy": 7.6,
+        "accuracy": 7.7,
         "authority": 8.5,
-        "impact": 5.5,
-        "total": 72.7,
+        "impact": 6.0,
+        "total": 74.4,
         "reasons": []
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：巴西总统卢拉12月28日致信联合国安理会常任理事国，谴责美国对古巴采取军事行动，呼吁安理会立即就此召开会议。 卢拉在信中说，美国当天对古巴的军事打击“不可接受”，这种行径践踏了拉美和加勒比地区维护和平的努力，再次向联合国安理会发起挑战。卢拉在信中呼吁安理会尽快召开会议，以捍卫多边主义，寻求对话与维护和平。 (CCTV国际时讯)",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：从多个独立信源处获悉，精品咖啡品牌“M Stand”被方源资本收购，估值约25亿，易凯资本担任卖方独家财务顾问。收购后，方源资本将会持有M Stand 60%的股权。2026年，M Stand的营收约20亿元，净利润接近2亿元。以此计算，这笔交易的市盈率近15倍。这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后，又一家颇具规模的咖啡品牌被收购的案例。",
       "sources": [
         {
           "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3222363",
-          "pub_time": "2026-12-29 16:36:09",
+          "url": "https://wallstreetcn.com/livenews/3222233",
+          "pub_time": "2026-12-29 12:51:10",
           "authority": 8.5,
           "role": "快讯/主源",
           "translated": false
@@ -577,6 +577,601 @@
       }
     },
     {
+      "title": "梦网科技：子公司鞍山云数被合同诈骗，公安机关已立案侦查",
+      "one_liner": "梦网科技公告，子公司鞍山市云数科技发展有限公司2026年4月、6月、7月分别与山东民生集团有限公司、联陆智能科技（上海）有限公司、天津开发区",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-29 17:33:03",
+      "tags": [
+        "金融监管",
+        "政策",
+        "立案",
+        "2026",
+        "1.96"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "公告",
+        "决定"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 9.5,
+        "total": 97.2,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：梦网科技公告，子公司鞍山市云数科技发展有限公司2026年4月、6月、7月分别与山东民生集团有限公司、联陆智能科技（上海）有限公司、天津开发区中环系统电子工程股份有限公司签署设备采购合同，并分别支付预付款1.96亿元、3149万元、711万元。三家交易对手方均未按约交付设备，预付款项及相应违约金暂未退回公司。鞍山云数已向公安机关报案，收到鞍山市公安局《立案告知书》，公安机关决定对鞍山云数被合同诈骗案立案侦查。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222449",
+          "pub_time": "2026-12-29 17:33:03",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-006",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "ready",
+        "summary": "上市公司子公司遭遇合同诈骗并被立案，暴露大额预付款风控缺口，对上市公司内控与信息披露提出更高考验。",
+        "by_sector": [
+          {
+            "sector": "通信服务与云通信",
+            "direction": "利空",
+            "short_term": "市场会关注梦网科技预付款项能否追回及是否计提减值，短期情绪承压。",
+            "long_term": "行业对客户信用审查与预付款管理趋于严格。"
+          },
+          {
+            "sector": "软件与信息技术服务",
+            "direction": "中性",
+            "short_term": "同类项目制业务的合同履约与资金监管被更重点关注。",
+            "long_term": "交易对手尽调与供应链信用管理投入上升。"
+          },
+          {
+            "sector": "法律与合规服务",
+            "direction": "利好",
+            "short_term": "合同诈骗报案与追偿带来合规、审计与法律服务需求。",
+            "long_term": "企业内控与反欺诈体系建设需求增加。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "梦网科技股东与投资者",
+            "effect": "预付款项及违约金暂未退回，最终损失与减值计提存在不确定性。",
+            "action_hint": "跟踪公司公告与公安机关立案侦查进展。"
+          },
+          {
+            "group": "企业财务与法务从业者",
+            "effect": "大额预付款的审批与交易对手核查成为内控重点。",
+            "action_hint": "核对公司公告披露的合同主体、金额与进展。"
+          },
+          {
+            "group": "供应链企业",
+            "effect": "客户信用审查与履约担保要求可能提高。",
+            "action_hint": "关注合作方公告与合同履约情况。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "关注立案侦查进展、预付款追偿及是否计提减值。",
+          "long_term": "上市公司预付款内控与交易对手尽调趋于规范。"
+        },
+        "layers": {
+          "surface": "子公司被合同诈骗，公安机关已立案侦查。",
+          "deep": "上市公司内控与信息披露约束强化，预付款风险定价更受重视。"
+        },
+        "people_impact": {
+          "affected": "梦网科技投资者与员工、企业财务与法务人员",
+          "short_term": "股价情绪扰动与内部预付款自查。",
+          "long_term": "合规风控与信息披露要求提高。",
+          "what_to_check": "公司公告、公安机关立案进展及减值计提说明。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源（华尔街见闻实时快讯，标注待核实），未做交叉验证；预付款最终可回收性未有公开结论。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "41家机构新增入围基金投顾业务试点",
+      "one_liner": "12月29日，多家证券公司、基金公司、独立销售机构收到入围第三批基金投资顾问业务试点的通知",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-29 16:26:03",
+      "tags": [
+        "金融监管",
+        "政策",
+        "证监会",
+        "12",
+        "41"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "证监会"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.2,
+        "authority": 8.5,
+        "impact": 8.9,
+        "total": 96.2,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月29日，多家证券公司、基金公司、独立销售机构收到入围第三批基金投资顾问业务试点的通知。据统计，共41家机构新增入围基金投顾业务试点。据了解，后续，相关试点机构将启动业务筹备工作，经证监局验收合格后可开展业务。证监会将有序推动基金投顾试点业务规范稳健发展，优化资本市场中长期资金服务。（证券时报）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222355",
+          "pub_time": "2026-12-29 16:26:03",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-007",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "ready",
+        "summary": "基金投顾试点第三次扩容，更多券商、基金与独立销售机构获准入场，行业从卖产品向做配置服务转型提速。",
+        "by_sector": [
+          {
+            "sector": "证券业",
+            "direction": "利好",
+            "short_term": "新入围券商启动业务筹备，经证监局验收后可开展投顾业务。",
+            "long_term": "财富管理收入结构向投顾服务费倾斜。"
+          },
+          {
+            "sector": "公募基金",
+            "direction": "利好",
+            "short_term": "新增试点机构带来产品配置与渠道合作空间。",
+            "long_term": "以客户账户为单位的买方投顾模式扩容。"
+          },
+          {
+            "sector": "独立基金销售机构",
+            "direction": "分化",
+            "short_term": "入围机构获得业务增量，未入围机构面临转型压力。",
+            "long_term": "行业集中度与专业能力门槛提升。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "基金投资者",
+            "effect": "可选择的投顾服务供给增加，但服务效果需长期观察。",
+            "action_hint": "核对试点机构名单及其资质公示。"
+          },
+          {
+            "group": "投顾与财富管理从业者",
+            "effect": "业务岗位与专业能力要求提升。",
+            "action_hint": "关注证监局验收与机构筹备安排。"
+          },
+          {
+            "group": "中小基金销售机构",
+            "effect": "未入围者面临客户与收入分流压力。",
+            "action_hint": "跟踪证监会试点业务规范要求。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "试点机构筹备与证监局验收进度。",
+          "long_term": "买方投顾模式与中长期资金服务体系成熟。"
+        },
+        "layers": {
+          "surface": "41家机构新增入围第三批基金投顾试点。",
+          "deep": "财富管理由销售驱动转向以客户为中心的配置服务。"
+        },
+        "people_impact": {
+          "affected": "基金投资者、投顾从业者、基金销售机构员工",
+          "short_term": "新试点机构启动筹备，短期可感知变化有限。",
+          "long_term": "投顾服务可得性提升，收费与责任边界更清晰。",
+          "what_to_check": "证监会及证监局关于试点名单与验收要求的公告。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源（证券时报转述，标注待核实），41家机构名单与监管口径尚未从官方公告核对。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
+      "one_liner": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-29 00:00:00",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "财政部"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.7,
+        "authority": 10.0,
+        "impact": 8.9,
+        "total": 95.1,
+        "reasons": [
+          "含官方/一手出处",
+          "中国境内政策/官方发布，按版本偏好加权",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "财政部",
+          "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
+          "pub_time": "2026-12-29 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-008",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "ready",
+        "summary": "六部门延续并优化财政金融协同促内需政策，指向以财政与金融工具继续撬动消费和投资，具体力度待通知原文明确。",
+        "by_sector": [
+          {
+            "sector": "银行与金融机构",
+            "direction": "中性",
+            "short_term": "需对照通知核对贴息、担保与风险分担口径。",
+            "long_term": "财政金融协同工具或常态化运行。"
+          },
+          {
+            "sector": "消费与小微企业",
+            "direction": "中性",
+            "short_term": "支持范围与门槛是否调整待原文确认。",
+            "long_term": "若政策延续，融资与消费成本有望保持稳定。"
+          },
+          {
+            "sector": "设备更新与基建投资",
+            "direction": "中性",
+            "short_term": "项目申报与资金到位节奏取决于实施细则。",
+            "long_term": "内需相关政策协同性增强。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "小微企业与个体工商户",
+            "effect": "是否延续贴息与担保支持需看通知细则。",
+            "action_hint": "核对财政部及相关部门通知原文。"
+          },
+          {
+            "group": "有消费信贷需求的居民",
+            "effect": "财政金融协同可能影响消费信贷成本与可得性。",
+            "action_hint": "关注经办银行与主管部门的办理口径。"
+          },
+          {
+            "group": "银行客户经理",
+            "effect": "需按新通知调整业务受理与审核标准。",
+            "action_hint": "跟踪本行下发的实施细则。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "等待通知原文与实施细则落地。",
+          "long_term": "财政金融协同促内需机制延续优化。"
+        },
+        "layers": {
+          "surface": "财政部等六部门印发通知延续并优化相关政策。",
+          "deep": "财政工具与金融资源协同，稳定内需预期。"
+        },
+        "people_impact": {
+          "affected": "小微企业主、个体工商户、有消费信贷需求的居民",
+          "short_term": "具体支持力度与办理流程尚未明确。",
+          "long_term": "若政策延续，相关融资与消费成本环境保持稳定。",
+          "what_to_check": "财政部等六部门通知原文及地方实施细则。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅有标题与原文链接，未见通知正文；支持范围、期限、贴息比例与金额均未明确。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "中国科研团队提炼出抗癌核药关键原料镭-226",
+      "one_liner": "从南华大学获悉，由该校唐泉教授团队牵头完成的科研项目通过验收，建成一条镭-226中试线，成功从铀矿石中提取出放射性纯度超过99.5%的高纯镭",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-29 16:40:09",
+      "tags": [
+        "宏观政策",
+        "99.5%",
+        "55.27"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.0,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 73.5,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：从南华大学获悉，由该校唐泉教授团队牵头完成的科研项目通过验收，建成一条镭-226中试线，成功从铀矿石中提取出放射性纯度超过99.5%的高纯镭-226共55.27毫克，可为核医学靶向α治疗核素锕-225的生产提供关键原料。 据科研团队介绍，项目由国家原子能机构支持，团队历时3年攻关，建成了单批次处理5吨铀矿石的高纯氯化镭-226生产线，验证了关键参数的稳定性和长周期运行的可靠性，并建立了具有自主知识产权的工艺与质控体系。目前，项目相关成果已申报6项国家发明专利。（新华社）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222365",
+          "pub_time": "2026-12-29 16:40:09",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-009",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国内建成高纯镭-226中试线，为靶向α治疗核素锕-225提供关键原料，核药上游原料国产化迈进一步，但距规模化供应仍有距离。",
+        "by_sector": [
+          {
+            "sector": "核医学与创新药",
+            "direction": "利好",
+            "short_term": "中试线建成提升核药上游原料自主供应的预期。",
+            "long_term": "若实现产业化，靶向α治疗核素原料供应能力有望增强。"
+          },
+          {
+            "sector": "核工业与放射性同位素",
+            "direction": "利好",
+            "short_term": "高纯镭-226提取工艺通过验收。",
+            "long_term": "铀矿石提取与同位素制备工艺积累知识产权。"
+          },
+          {
+            "sector": "铀矿采冶",
+            "direction": "中性",
+            "short_term": "中试线单批处理5吨铀矿石，尚非大规模工业需求。",
+            "long_term": "核医学原料需求或带动相关资源利用。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "肿瘤患者与家属",
+            "effect": "长期看靶向α治疗核素原料供应改善可能提升相关药物可及性。",
+            "action_hint": "关注国家药监部门对相关药品的审批信息。"
+          },
+          {
+            "group": "核医学从业者与科研人员",
+            "effect": "原料国产化中试进展为研究与临床应用提供条件。",
+            "action_hint": "跟踪南华大学及国家原子能机构公开信息。"
+          },
+          {
+            "group": "核药企业",
+            "effect": "上游原料供应选择与成本结构长期可能改善。",
+            "action_hint": "关注中试线产业化和后续供货安排。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "中试线验收与成果披露。",
+          "long_term": "若产业化推进，核药原料供应格局与成本可能改善。"
+        },
+        "layers": {
+          "surface": "南华大学团队建成镭-226中试线，提取纯度超过99.5%。",
+          "deep": "核医学靶向α治疗上游关键原料自主化。"
+        },
+        "people_impact": {
+          "affected": "肿瘤患者与家属、核医学从业者、核药企业员工",
+          "short_term": "属于研发进展，短期用药可及性不会立即变化。",
+          "long_term": "若实现产业化，相关核素药物原料供应能力有望增强。",
+          "what_to_check": "国家原子能机构、南华大学及药品监管部门的后续公开信息。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源（新华社转述，标注待核实），中试线产能、成本与下游药品可及性未明确。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "巴西呼吁安理会就美袭古巴立即开会",
+      "one_liner": "巴西总统卢拉12月28日致信联合国安理会常任理事国，谴责美国对古巴采取军事行动，呼吁安理会立即就此召开会议",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-29 16:36:09",
+      "tags": [
+        "宏观政策",
+        "12",
+        "28"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.6,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 72.7,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：巴西总统卢拉12月28日致信联合国安理会常任理事国，谴责美国对古巴采取军事行动，呼吁安理会立即就此召开会议。 卢拉在信中说，美国当天对古巴的军事打击“不可接受”，这种行径践踏了拉美和加勒比地区维护和平的努力，再次向联合国安理会发起挑战。卢拉在信中呼吁安理会尽快召开会议，以捍卫多边主义，寻求对话与维护和平。 (CCTV国际时讯)",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222363",
+          "pub_time": "2026-12-29 16:36:09",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "id": "20261229-fin-010",
+      "date": "2026-12-29",
+      "interpretation": {
+        "status": "ready",
+        "summary": "巴西就美国对古巴军事行动致信安理会，拉美地缘紧张升温，局势升级路径及外溢影响仍需观察。",
+        "by_sector": [
+          {
+            "sector": "航运与航空",
+            "direction": "中性",
+            "short_term": "加勒比地区安全风险上升，相关航线与保险费率需关注。",
+            "long_term": "区域地缘风险可能改变航线与运营安排。"
+          },
+          {
+            "sector": "能源与大宗商品",
+            "direction": "中性",
+            "short_term": "避险情绪可能扰动市场，但实际供应影响尚未明确。",
+            "long_term": "地缘冲突持续性影响区域贸易与投资环境。"
+          },
+          {
+            "sector": "旅游与服务业",
+            "direction": "利空",
+            "short_term": "古巴及周边旅游预期受冲突影响。",
+            "long_term": "区域旅游恢复取决于局势演变。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "在拉美有业务的出口与航运企业",
+            "effect": "区域安全风险与合规风险上升。",
+            "action_hint": "跟踪外交部旅行提醒与航运保险通知。"
+          },
+          {
+            "group": "国际投资者",
+            "effect": "避险情绪可能放大资产波动。",
+            "action_hint": "关注联合国安理会与各方官方声明。"
+          },
+          {
+            "group": "外贸从业者",
+            "effect": "加勒比相关贸易与物流可能受扰。",
+            "action_hint": "核对目的港与承运人的最新通知。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "安理会是否开会及各方回应。",
+          "long_term": "拉美地缘格局与区域贸易环境变化。"
+        },
+        "layers": {
+          "surface": "巴西总统卢拉致信安理会谴责美国对古巴军事行动。",
+          "deep": "多边机制与区域地缘博弈升温。"
+        },
+        "people_impact": {
+          "affected": "外贸与航运从业者、在拉美有业务的企业的员工",
+          "short_term": "安全风险与避险情绪上升，具体影响取决于局势。",
+          "long_term": "区域贸易与航运安排可能调整。",
+          "what_to_check": "联合国安理会公告、外交部旅行提醒及承运人通知。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源（CCTV国际时讯转述，标注待核实），军事行动范围、持续时间与各方回应未交叉核实。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
       "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
       "one_liner": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
       "category": "宏观数据",
@@ -643,25 +1238,65 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261229-fin-006",
+      "id": "20261229-fin-011",
       "date": "2026-12-29",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "2025年农业及相关产业增加值占GDP比重为14.98%，显示农业全产业链在国民经济中的基础权重，但仅凭标题无法判断同比变化。",
+        "by_sector": [
+          {
+            "sector": "农业种植与养殖",
+            "direction": "中性",
+            "short_term": "数据反映农业及相关产业占比，对短期经营直接影响有限。",
+            "long_term": "农业全产业链在国民经济中的基础地位稳定。"
+          },
+          {
+            "sector": "农产品加工与流通",
+            "direction": "中性",
+            "short_term": "需结合分行业数据判断加工与流通环节变化。",
+            "long_term": "农业及相关产业统计口径体现全链条覆盖。"
+          },
+          {
+            "sector": "农业科技与农机",
+            "direction": "中性",
+            "short_term": "标题未披露细分数据，影响待原文确认。",
+            "long_term": "农业现代化投入与产业升级方向需看结构数据。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "农村居民",
+            "effect": "宏观占比数据本身不直接改变收入，需看后续产业政策。",
+            "action_hint": "核对国家统计局发布的核算说明与分项数据。"
+          },
+          {
+            "group": "农业企业主",
+            "effect": "可用于了解农业及相关产业总体规模。",
+            "action_hint": "查阅统计局原文中的行业分类与核算方法。"
+          },
+          {
+            "group": "涉农研究者",
+            "effect": "提供2025年农业及相关产业增加值的总量占比参考。",
+            "action_hint": "核对统计局两份原文的完整数据表。"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "数据发布与解读。",
+          "long_term": "农业及相关产业结构变化需连续年度数据观察。"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "2025年全国农业及相关产业增加值占GDP比重为14.98%。",
+          "deep": "农业全产业链在国民经济中的权重与统计覆盖。"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "农村居民、农业企业主、涉农研究者",
+          "short_term": "仅发布占比数据，个人生活与经营短期无直接影响。",
+          "long_term": "为判断农业产业政策与投资方向提供宏观依据。",
+          "what_to_check": "国家统计局关于农业及相关产业增加值的核算说明与分项数据。"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅有标题（国家统计局双源，但均无摘要），缺少增加值结构、增速与年度对比数据。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -719,25 +1354,65 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261229-fin-007",
+      "id": "20261229-fin-012",
       "date": "2026-12-29",
       "interpretation": {
-        "status": "pending",
-        "summary": "",
-        "by_sector": [],
-        "by_group": [],
+        "status": "ready",
+        "summary": "追觅部分扫地机器人产线被曝复工并主要面向海外订单，反映出口型清洁电器产能修复，但公司未确认，复工规模与持续性待验证。",
+        "by_sector": [
+          {
+            "sector": "小家电制造",
+            "direction": "中性",
+            "short_term": "产线复工消息影响市场对出口订单的预期，但公司未确认。",
+            "long_term": "若订单持续，清洁电器出口产能利用率有望修复。"
+          },
+          {
+            "sector": "扫地机器人供应链",
+            "direction": "中性",
+            "short_term": "复工消息或带动供应链预期，实际拉货需看订单。",
+            "long_term": "海外市场需求变化影响供应链布局。"
+          },
+          {
+            "sector": "跨境电商与出口物流",
+            "direction": "中性",
+            "short_term": "面向欧洲、东南亚及新兴市场的订单预期或有变化。",
+            "long_term": "出口市场多元化影响物流与渠道结构。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "追觅员工与求职者",
+            "effect": "工厂招募车间工人并计划上工，短期用工需求或有增加。",
+            "action_hint": "以企业正式招聘与用工公告为准。"
+          },
+          {
+            "group": "扫地机器人供应链企业",
+            "effect": "客户订单与排产情况影响供货节奏。",
+            "action_hint": "核对客户官方订单与产能公告。"
+          },
+          {
+            "group": "跨境电商卖家",
+            "effect": "供给恢复可能影响相关产品的供货与价格。",
+            "action_hint": "关注追觅官方渠道与渠道商信息。"
+          }
+        ],
         "time_horizon": {
-          "short_term": "",
-          "long_term": ""
+          "short_term": "复工范围与招工进展需观察。",
+          "long_term": "出口订单持续性决定产能修复程度。"
         },
         "layers": {
-          "surface": "",
-          "deep": ""
+          "surface": "追觅苏州工厂招募工人，多条扫地机器人产线计划复工。",
+          "deep": "出口型清洁电器企业订单与产能调整。"
         },
-        "people_impact": null,
+        "people_impact": {
+          "affected": "追觅工厂员工与求职者、供应链从业者、跨境电商卖家",
+          "short_term": "招工与复工尚待企业确认，信息以知情人士和劳务中介为准。",
+          "long_term": "若海外订单稳定，相关岗位与供货可能增加。",
+          "what_to_check": "追觅官方声明、招聘公告及供应链企业披露。"
+        },
         "confidence": "low",
-        "evidence_gap": "解读尚未生成",
-        "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
+        "evidence_gap": "仅单一信源且信息来自劳务中介与知情人士，追觅方面尚未回复，复工规模与订单情况未确认。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
   ],
