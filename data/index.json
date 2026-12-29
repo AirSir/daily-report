@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 14:40:44",
+  "generated_at": "2026-12-29 14:42:00",
   "latest_date": "2026-12-29",
   "dates": [
     "2026-11-28",
@@ -237,7 +237,7 @@
     },
     "2026-12-29": {
       "count": 13,
-      "avg_score": 80.3,
+      "avg_score": 80.1,
       "top_category": "宏观政策",
       "is_demo": false,
       "by_edition": {
@@ -407,7 +407,7 @@
       {
         "name": "人工智能",
         "color": "#7c3aed",
-        "count": 16
+        "count": 15
       },
       {
         "name": "半导体与算力",
@@ -442,7 +442,7 @@
       {
         "name": "综合要闻",
         "color": "#64748b",
-        "count": 12
+        "count": 13
       }
     ],
     "politics": [
@@ -644,12 +644,12 @@
     {
       "name": "综合要闻",
       "color": "#64748b",
-      "count": 33
+      "count": 34
     },
     {
       "name": "人工智能",
       "color": "#64748b",
-      "count": 16
+      "count": 15
     },
     {
       "name": "对外开放",
