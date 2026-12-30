@@ -1,10 +1,10 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 18:01:44",
+  "generated_at": "2026-12-30 18:02:56",
   "is_demo": false,
   "meta": {
-    "count": 7,
-    "avg_score": 79.9,
+    "count": 14,
+    "avg_score": 79.6,
     "top_category": "宏观政策",
     "disclaimer": "本页内容由公开信息自动整合，仅供参考，不构成任何投资建议。"
   },
@@ -69,64 +69,64 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261230-fin-001",
       "date": "2026-12-30",
+      "id": "20261230-fin-001",
       "interpretation": {
         "status": "ready",
-        "summary": "2027—2029年国债承销团正式成立，记账式国债拟59家、储蓄国债拟40家机构入围，中小银行参与度提升意味着国债分销与零售渠道更分散。",
+        "summary": "中国中铁一次性中标8个海外重大工程、合计约716.11亿元，相当于其2025年营收的6.57%，反映建筑央企海外订单仍在集中释放。",
         "by_sector": [
           {
-            "sector": "银行（尤其中小银行）",
-            "direction": "中性",
-            "short_term": "入围机构需按承销团约定履行承销与销售义务，并调整债券业务人员配置。",
-            "long_term": "中小银行在国债一级市场的话语权提升，有助于其拓展零售与同业客户。"
+            "sector": "建筑与基建工程",
+            "direction": "利好",
+            "short_term": "新增海外订单为在手合同提供补充，后续按项目节点确认收入。",
+            "long_term": "海外工程占比提升有助于分散单一国内市场周期波动。"
           },
           {
-            "sector": "债券市场",
+            "sector": "工程机械与建材供应链",
             "direction": "中性",
-            "short_term": "承销团扩围有助于提高记账式国债的发行分销覆盖面。",
-            "long_term": "承销团期限三年，市场参与者结构在三年内保持稳定。"
+            "short_term": "海外项目开工后带动设备、钢材等配套需求，节奏取决于项目进度。",
+            "long_term": "央企出海带动上下游企业跟随拓展海外市场。"
           },
           {
-            "sector": "居民储蓄与理财",
+            "sector": "跨境工程服务与结算",
             "direction": "中性",
-            "short_term": "储蓄国债承销机构增至拟40家，居民可购买的网点与线上渠道范围可能扩大。",
-            "long_term": "储蓄国债作为低风险配置工具的可及性提高。"
+            "short_term": "海外项目回款与汇率波动对利润的影响需跟踪。",
+            "long_term": "海外业务占比上升后，汇率风险管理与属地化运营能力更关键。"
           }
         ],
         "by_group": [
           {
-            "group": "中小银行债券业务人员",
-            "effect": "入围后承销任务与考核要求相应增加。",
-            "action_hint": "核对财政部公示名单与承销团协议条款。"
+            "group": "建筑央企员工与项目团队",
+            "effect": "新签海外项目将带来派出与属地用工需求。",
+            "action_hint": "以公司公告及项目所在国官方披露为准。"
           },
           {
-            "group": "偏好稳健配置的居民",
-            "effect": "储蓄国债可选择的承销机构增多。",
-            "action_hint": "以财政部及承销银行公布的发行公告为准。"
+            "group": "持有基建类资产的投资者",
+            "effect": "订单改善对营收形成支撑，但收入确认存在时滞。",
+            "action_hint": "核对公司公告中的合同金额、工期与生效条件。"
           },
           {
-            "group": "债券投资机构",
-            "effect": "一级申购与分销对手方数量增加。",
-            "action_hint": "关注财政部国债发行计划与承销团名单。"
+            "group": "工程机械与建材供应商",
+            "effect": "可能获得配套订单机会。",
+            "action_hint": "跟踪项目开工公告与招标信息。"
           }
         ],
         "time_horizon": {
-          "short_term": "承销团已正式成立，2027年起履行承销职责。",
-          "long_term": "2027—2029年三年周期内的国债发行分销格局基本确定。"
+          "short_term": "合同签署至生效阶段，短期对当期利润影响有限。",
+          "long_term": "按项目周期分年确认收入，影响未来数年营收结构。"
         },
         "layers": {
-          "surface": "财政部公示2027—2029年国债承销团候选成员，分别为59家与40家，公示期结束正式成立。",
-          "deep": "承销团构成向中小银行扩散，反映国债发行分销体系在扩大覆盖面与零售触达。"
+          "surface": "公司公告中标8个海外重大工程，中标价合计约716.11亿元。",
+          "deep": "建筑央企以海外大单对冲国内基建增速放缓，海外收入占比或继续提升。"
         },
         "people_impact": {
-          "affected": "中小银行债券业务人员、偏好储蓄国债的居民、债券投资者",
-          "short_term": "2027年首期国债发行时，承销机构名单与网点将按新团执行。",
-          "long_term": "储蓄国债购买渠道与记账式国债分销结构在三年内趋于多元。",
-          "what_to_check": "财政部关于国债承销团成员的公告及年度国债发行计划。"
+          "affected": "建筑央企员工、项目所在地供应链企业、相关投资者",
+          "short_term": "项目筹备与人员调配启动，项目部开始组建。",
+          "long_term": "海外业务比重上升，相关岗位的技能与外语要求提高。",
+          "what_to_check": "上市公司公告中合同金额、工期、生效条件及占营收比例。"
         },
         "confidence": "low",
-        "evidence_gap": "仅单一信源快讯，未交叉验证；未提供完整机构名单、各家承销额度与考核安排。",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；未披露项目分布国家、工期与合同生效条件。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
@@ -191,7 +191,247 @@
         "待核实"
       ],
       "is_demo": false,
+      "date": "2026-12-30",
       "id": "20261230-fin-002",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国务院任免国家工作人员，洪磊任外交部副部长，属于外交系统的人事补位，短期不改变现行对外工作框架。",
+        "by_sector": [
+          {
+            "sector": "外交与外事服务",
+            "direction": "中性",
+            "short_term": "部领导分工可能相应调整。",
+            "long_term": "分管领域的工作节奏取决于新任副部长的分工安排。"
+          },
+          {
+            "sector": "涉外经贸与跨境业务企业",
+            "direction": "中性",
+            "short_term": "对外沟通与磋商渠道保持连续。",
+            "long_term": "人事调整本身不构成政策变化信号。"
+          },
+          {
+            "sector": "国际新闻与信息传播",
+            "direction": "中性",
+            "short_term": "外交部吹风与发布会班底相应更新。",
+            "long_term": "无明确结构性影响。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "外事与外经贸从业者",
+            "effect": "对口联系层级可能出现调整。",
+            "action_hint": "以国务院任免公告与外交部官网信息为准。"
+          },
+          {
+            "group": "关注外交政策的普通公众",
+            "effect": "属于常规人事新闻，对日常生活无直接影响。",
+            "action_hint": "核对人社部与外交部公布的任免信息。"
+          },
+          {
+            "group": "涉外法律与合规人员",
+            "effect": "暂无直接业务变化。",
+            "action_hint": "跟踪后续分工与政策文件。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "任免已公布，进入工作交接阶段。",
+          "long_term": "外交系统人事布局的连续调整需持续观察。"
+        },
+        "layers": {
+          "surface": "国务院任免国家工作人员，洪磊任外交部副部长。",
+          "deep": "外交系统副部级人事轮换，属常态化组织安排。"
+        },
+        "people_impact": {
+          "affected": "外事系统工作人员、涉外经贸从业者",
+          "short_term": "管理分工调整，相关人员对接窗口可能变化。",
+          "long_term": "对个人日常生活基本无直接影响。",
+          "what_to_check": "国务院任免公告与外交部官网领导分工栏目。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源快讯，未附国务院任免公告原文与具体分工。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "国债承销团名单揭晓，多家中小银行入围",
+      "one_liner": "日前，财政部发布《关于公示2027—2029年国债承销团候选成员名单的公告》，拟确定59家机构、40家机构分别为2027年至2029年记账式",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-30 06:58:40",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "财政部",
+        "2029",
+        "2027"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "财政部"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.1,
+        "authority": 8.5,
+        "impact": 6.5,
+        "total": 88.7,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：日前，财政部发布《关于公示2027—2029年国债承销团候选成员名单的公告》，拟确定59家机构、40家机构分别为2027年至2029年记账式国债、储蓄国债承销团候选成员，并予以公示。截至目前，公示期已结束，2027年至2029年国债承销团正式成立。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222860",
+          "pub_time": "2026-12-30 06:58:40",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "date": "2026-12-30",
+      "interpretation": {
+        "status": "ready",
+        "summary": "2027—2029年国债承销团正式成立，记账式国债拟59家、储蓄国债拟40家机构入围，中小银行参与度提升意味着国债分销与零售渠道更分散。",
+        "by_sector": [
+          {
+            "sector": "银行（尤其中小银行）",
+            "direction": "中性",
+            "short_term": "入围机构需按承销团约定履行承销与销售义务，并调整债券业务人员配置。",
+            "long_term": "中小银行在国债一级市场的话语权提升，有助于其拓展零售与同业客户。"
+          },
+          {
+            "sector": "债券市场",
+            "direction": "中性",
+            "short_term": "承销团扩围有助于提高记账式国债的发行分销覆盖面。",
+            "long_term": "承销团期限三年，市场参与者结构在三年内保持稳定。"
+          },
+          {
+            "sector": "居民储蓄与理财",
+            "direction": "中性",
+            "short_term": "储蓄国债承销机构增至拟40家，居民可购买的网点与线上渠道范围可能扩大。",
+            "long_term": "储蓄国债作为低风险配置工具的可及性提高。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "中小银行债券业务人员",
+            "effect": "入围后承销任务与考核要求相应增加。",
+            "action_hint": "核对财政部公示名单与承销团协议条款。"
+          },
+          {
+            "group": "偏好稳健配置的居民",
+            "effect": "储蓄国债可选择的承销机构增多。",
+            "action_hint": "以财政部及承销银行公布的发行公告为准。"
+          },
+          {
+            "group": "债券投资机构",
+            "effect": "一级申购与分销对手方数量增加。",
+            "action_hint": "关注财政部国债发行计划与承销团名单。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "承销团已正式成立，2027年起履行承销职责。",
+          "long_term": "2027—2029年三年周期内的国债发行分销格局基本确定。"
+        },
+        "layers": {
+          "surface": "财政部公示2027—2029年国债承销团候选成员，分别为59家与40家，公示期结束正式成立。",
+          "deep": "承销团构成向中小银行扩散，反映国债发行分销体系在扩大覆盖面与零售触达。"
+        },
+        "people_impact": {
+          "affected": "中小银行债券业务人员、偏好储蓄国债的居民、债券投资者",
+          "short_term": "2027年首期国债发行时，承销机构名单与网点将按新团执行。",
+          "long_term": "储蓄国债购买渠道与记账式国债分销结构在三年内趋于多元。",
+          "what_to_check": "财政部关于国债承销团成员的公告及年度国债发行计划。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；未提供完整机构名单、各家承销额度与考核安排。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      },
+      "id": "20261230-fin-003"
+    },
+    {
+      "title": "胡塞武装称实施4次军事行动，打击沙特境内多个目标",
+      "one_liner": "12月30日，也门胡塞武装发言人叶海亚·萨雷亚发表声明称，为回应沙特对也门发动的军事打击以及对也门石油设施的袭击，也门胡塞武装实施了四次军事",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-30 05:28:07",
+      "tags": [
+        "宏观政策",
+        "政策",
+        "12",
+        "30"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": true,
+      "policy_hits": [
+        "实施"
+      ],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 8.0,
+        "authority": 8.5,
+        "impact": 6.5,
+        "total": 88.5,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：12月30日，也门胡塞武装发言人叶海亚·萨雷亚发表声明称，为回应沙特对也门发动的军事打击以及对也门石油设施的袭击，也门胡塞武装实施了四次军事行动，打击沙特境内多个目标。叶海亚·萨雷亚说，第一轮行动打击了沙特纳季兰地区一处能源储存设施，袭击精准命中目标并引发大规模火灾；第二轮行动打击了沙特吉赞地区马达亚的一处能源储存设施，袭击直接命中目标并引发火灾；第三轮行动打击了沙特延布东部的一处沙特阿美石油公司输油泵站；第四轮行动则打击了沙特艾卜哈国际机场，袭击导致机场航空交通暂停。（央视）",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222835",
+          "pub_time": "2026-12-30 05:28:07",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
       "date": "2026-12-30",
       "interpretation": {
         "status": "ready",
@@ -250,25 +490,29 @@
         "confidence": "low",
         "evidence_gap": "仅单一信源（华尔街见闻转引央视），未交叉验证；袭击实际损毁程度、产能影响与后续事态均未确认。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
+      },
+      "id": "20261230-fin-004"
     },
     {
-      "title": "国家外汇局：11月我国国际收支货物和服务贸易进出口规模56741亿元",
-      "one_liner": "国家外汇管理局公布2026年11月我国国际收支货物和服务贸易数据",
+      "title": "美国联邦航空局解除对古巴部分空域的禁飞令",
+      "one_liner": "美国联邦航空局（FAA）29日发布最新航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部部分空域的飞行限制",
       "category": "宏观政策",
       "category_color": "#1d4ed8",
-      "pub_time": "2026-12-30 16:47:13",
+      "pub_time": "2026-12-30 05:59:37",
       "tags": [
         "宏观政策",
-        "31901",
-        "24840"
+        "政策",
+        "31",
+        "29"
       ],
       "edition": "finance",
       "edition_name": "财经",
       "edition_color": "#1d4ed8",
       "edition_icon": "¥",
-      "is_policy": false,
-      "policy_hits": [],
+      "is_policy": true,
+      "policy_hits": [
+        "发布"
+      ],
       "is_heat": false,
       "heat_score": 0,
       "language": "zh",
@@ -278,18 +522,20 @@
       "summary_original": "",
       "score": {
         "credibility": 8.0,
-        "accuracy": 7.8,
+        "accuracy": 7.7,
         "authority": 8.5,
-        "impact": 6.9,
-        "total": 77.2,
-        "reasons": []
+        "impact": 6.5,
+        "total": 87.9,
+        "reasons": [
+          "中国境内政策/官方发布，按版本偏好加权"
+        ]
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：国家外汇管理局公布2026年11月我国国际收支货物和服务贸易数据。2026年11月，我国国际收支货物和服务贸易进出口规模56741亿元。其中，货物和服务贸易出口31901亿元，进口24840亿元，顺差7062亿元。从服务贸易主要项目看，运输服务进出口规模1777亿元，旅行服务进出口规模1547亿元，其他商业服务进出口规模1528亿元，电信、计算机和信息服务进出口规模751亿元。",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：美国联邦航空局（FAA）29日发布最新航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部部分空域的飞行限制将延长至美东时间30日14时（北京时间31日3时）。 美国联邦航空局此前发布的禁飞令覆盖整个“哈瓦那飞行情报区”，原定于美东时间29日14时到期。据最新通告，禁飞范围缩小至古巴东部圣地亚哥市和关塔那摩湾等地上空。",
       "sources": [
         {
           "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3223210",
-          "pub_time": "2026-12-30 16:47:13",
+          "url": "https://wallstreetcn.com/livenews/3222845",
+          "pub_time": "2026-12-30 05:59:37",
           "authority": 8.5,
           "role": "快讯/主源",
           "translated": false
@@ -306,7 +552,6 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261230-fin-003",
       "date": "2026-12-30",
       "interpretation": {
         "status": "ready",
@@ -365,6 +610,122 @@
         "confidence": "low",
         "evidence_gap": "仅单一信源快讯，未交叉验证；禁飞令的起因未在材料中说明，后续是否继续解除未知。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      },
+      "id": "20261230-fin-005"
+    },
+    {
+      "title": "国家外汇局：11月我国国际收支货物和服务贸易进出口规模56741亿元",
+      "one_liner": "国家外汇管理局公布2026年11月我国国际收支货物和服务贸易数据",
+      "category": "宏观政策",
+      "category_color": "#1d4ed8",
+      "pub_time": "2026-12-30 16:47:13",
+      "tags": [
+        "宏观政策",
+        "31901",
+        "24840"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 6.9,
+        "total": 77.2,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：国家外汇管理局公布2026年11月我国国际收支货物和服务贸易数据。2026年11月，我国国际收支货物和服务贸易进出口规模56741亿元。其中，货物和服务贸易出口31901亿元，进口24840亿元，顺差7062亿元。从服务贸易主要项目看，运输服务进出口规模1777亿元，旅行服务进出口规模1547亿元，其他商业服务进出口规模1528亿元，电信、计算机和信息服务进出口规模751亿元。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3223210",
+          "pub_time": "2026-12-30 16:47:13",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "date": "2026-12-30",
+      "id": "20261230-fin-006",
+      "interpretation": {
+        "status": "ready",
+        "summary": "外汇局公布11月货物和服务贸易进出口规模56741亿元，是判断当月涉外收支基本面的官方口径数据。",
+        "by_sector": [
+          {
+            "sector": "外贸与出口企业",
+            "direction": "中性",
+            "short_term": "该数据为月度货物与服务的总规模口径，不对应单个企业订单变化。",
+            "long_term": "服务贸易在整体口径中的占比变化反映贸易结构升级。"
+          },
+          {
+            "sector": "银行跨境结算与结售汇业务",
+            "direction": "中性",
+            "short_term": "跨境收付规模决定结算相关业务体量。",
+            "long_term": "服务贸易项下结算需求增长带动业务结构调整。"
+          },
+          {
+            "sector": "物流与航运",
+            "direction": "中性",
+            "short_term": "进出口规模与货运需求直接相关。",
+            "long_term": "服务贸易占比提升下，运输以外的服务类需求增长。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "外贸与出口企业主",
+            "effect": "官方口径的月度贸易规模可供经营对照。",
+            "action_hint": "核对国家外汇管理局公布的国际收支货物和服务贸易数据。"
+          },
+          {
+            "group": "跨境结算从业人员",
+            "effect": "业务量与结算需求随之变化。",
+            "action_hint": "关注外汇局月度数据明细表。"
+          },
+          {
+            "group": "宏观研究者",
+            "effect": "获得11月涉外贸易的权威规模口径。",
+            "action_hint": "结合海关与外汇局口径对照。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "11月数据已公布，影响当期分析与预测。",
+          "long_term": "需连续观察月度序列判断趋势。"
+        },
+        "layers": {
+          "surface": "国家外汇管理局公布2026年11月我国国际收支货物和服务贸易进出口规模56741亿元。",
+          "deep": "国际收支口径的货物与服务贸易数据是涉外经济景气与结售汇来源的基础观察口径。"
+        },
+        "people_impact": {
+          "affected": "外贸企业主、跨境结算从业者、宏观研究者",
+          "short_term": "数据在月度核算与预测中使用。",
+          "long_term": "对普通居民的日常生活无直接影响，但关联外汇市场预期。",
+          "what_to_check": "国家外汇管理局官网国际收支货物和服务贸易数据公布稿。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；未提供出口与进口分项、币种结构等明细。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
@@ -421,64 +782,64 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261230-fin-004",
       "date": "2026-12-30",
+      "id": "20261230-fin-007",
       "interpretation": {
         "status": "ready",
-        "summary": "纳斯达克金龙中国指数收跌3.79%报5241.14点并跌破50日均线，中概互联网ETF（KWEB）跌1.63%，中概资产在美股时段明显承压。",
+        "summary": "外汇局披露三季度我国外债规模略有增长、增幅3%，官方表态显示外债风险总体可控。",
         "by_sector": [
           {
-            "sector": "中概互联网与科技",
-            "direction": "利空",
-            "short_term": "KWEB跌1.63%、CQQQ跌1.11%，世纪互联、B站跌约5.4%，板块情绪偏弱。",
-            "long_term": "单日调整不改变基本面，但均线破位会压制中期风险偏好。"
+            "sector": "银行与境外融资企业",
+            "direction": "中性",
+            "short_term": "外债余额小幅上升，融资成本与币种管理仍是重点。",
+            "long_term": "外债结构变化影响汇率与利差波动的敏感度。"
           },
           {
-            "sector": "港股与A股相关映射",
-            "direction": "利空",
-            "short_term": "中概港股标的次日开盘可能承压。",
-            "long_term": "中美上市中概资产的联动性仍高。"
+            "sector": "债券与境外发债",
+            "direction": "中性",
+            "short_term": "境外债发行窗口的开合与利差相关。",
+            "long_term": "全口径外债管理框架延续。"
           },
           {
-            "sector": "跨境ETF与基金",
-            "direction": "分化",
-            "short_term": "中概主题ETF回撤，跟踪A股宽基的ASHR仅跌0.10%，新能源车企小鹏在标题中涨超2.6%、联想涨超4.8%，内部分化明显。",
-            "long_term": "资金在互联网与新硬件、AI相关中概之间分流。"
+            "sector": "汇率与跨境资金流动",
+            "direction": "中性",
+            "short_term": "外债余额变化影响未来偿付相关的资金流动。",
+            "long_term": "需结合币种结构与期限匹配情况判断风险。"
           }
         ],
         "by_group": [
           {
-            "group": "中概股与港股个人投资者",
-            "effect": "持仓净值单日回撤，波动集中在互联网龙头。",
-            "action_hint": "以交易所与基金公司公布的净值为准。"
+            "group": "有境外融资安排的企业财务人员",
+            "effect": "外债规模增长3%意味着整体偿付压力略有上升。",
+            "action_hint": "核对国家外汇管理局公布的外债数据明细与季度新闻稿。"
           },
           {
-            "group": "中概公司员工（含股权激励持有者）",
-            "effect": "股权激励价值随股价波动缩水。",
-            "action_hint": "关注公司公告的业绩与回购安排。"
+            "group": "外汇局发布会关注者与研究者",
+            "effect": "获得官方风险定调。",
+            "action_hint": "查看发布会文字实录。"
           },
           {
-            "group": "定投中概主题基金的居民",
-            "effect": "短期账户浮亏扩大。",
-            "action_hint": "核对基金合同与定期报告中的持仓结构。"
+            "group": "跨境投资与理财人群",
+            "effect": "对外币资产配置有间接参考意义。",
+            "action_hint": "以官方数据与政策口径为准。"
           }
         ],
         "time_horizon": {
-          "short_term": "指数跌破50日均线（5439.93点），盘初重挫后呈长尾L形走势，数周内情绪修复需新的催化。",
-          "long_term": "中概资产估值中枢取决于盈利与监管环境，单日下跌不构成趋势判断。"
+          "short_term": "三季度数据已公布，增幅3%。",
+          "long_term": "外债规模与结构变化需连续跟踪季度数据。"
         },
         "layers": {
-          "surface": "纳斯达克金龙中国指数收跌3.79%报5241.14点，跌破50日均线，相关ETF与个股普跌。",
-          "deep": "跌幅集中于互联网平台与部分中概标的，反映资金对中概盈利预期与外部环境的再定价。"
+          "surface": "国家外汇管理局副局长、新闻发言人李斌就三季度外债规模增长3%答记者问。",
+          "deep": "在汇率双向波动环境下，外债规模温和扩张仍需关注期限与币种错配。"
         },
         "people_impact": {
-          "affected": "持有中概股或港股的中国投资者、中概公司员工",
-          "short_term": "账户净值与股权激励价值出现单日回撤。",
-          "long_term": "若资金持续流出，中概估值修复的节奏会放缓。",
-          "what_to_check": "行情数据与基金净值公告、公司业绩公告。"
+          "affected": "企业财务人员、外汇研究者、持有外币资产的家庭",
+          "short_term": "季度数据更新，供三季度涉外风险管理校对。",
+          "long_term": "对个人生活的直接影响有限，关联汇率与跨境资金流动环境。",
+          "what_to_check": "国家外汇管理局外债数据公布稿及发布会实录。"
         },
         "confidence": "low",
-        "evidence_gap": "仅单一信源快讯，未交叉验证；材料未说明当日下跌原因；标题提及的世纪互联、B站、小鹏、联想涨跌幅未在正文数据中列出。",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；未披露外债具体余额、期限结构与币种构成。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
@@ -537,7 +898,240 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261230-fin-005",
+      "date": "2026-12-30",
+      "id": "20261230-fin-008",
+      "interpretation": {
+        "status": "ready",
+        "summary": "9月末我国银行业对外金融资产22484亿美元、对外负债15646亿美元，资产大于负债，显示银行业对外净资产格局。",
+        "by_sector": [
+          {
+            "sector": "银行业（跨境业务）",
+            "direction": "中性",
+            "short_term": "对外资产与负债规模差异影响净利息与汇兑收支。",
+            "long_term": "银行业对外资产配置能力反映金融机构国际化程度。"
+          },
+          {
+            "sector": "人民币跨境使用与离岸市场",
+            "direction": "中性",
+            "short_term": "对外资产负债计价币种影响人民币跨境存量。",
+            "long_term": "有利于人民币在跨境结算与投资中的使用。"
+          },
+          {
+            "sector": "外汇与跨境资金流动",
+            "direction": "中性",
+            "short_term": "对外金融资产负债变化影响跨境资金监测指标。",
+            "long_term": "需结合币种与期限结构判断流动性风险。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "银行跨境业务与资产负债管理人员",
+            "effect": "获得9月末对外金融资产负债的官方口径。",
+            "action_hint": "核对国家外汇管理局公布的中国银行业对外金融资产负债数据。"
+          },
+          {
+            "group": "外汇研究者",
+            "effect": "可用于测算银行业对外净头寸。",
+            "action_hint": "结合季度国际收支数据对照。"
+          },
+          {
+            "group": "普通居民",
+            "effect": "无直接影响。",
+            "action_hint": "以官方公布数据为准。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "9月末时点数据已公布。",
+          "long_term": "银行业对外资产与负债规模的结构性变化需按季度跟踪。"
+        },
+        "layers": {
+          "surface": "国家外汇管理局公布9月末银行业对外金融资产22484亿美元、对外负债15646亿美元。",
+          "deep": "银行业对外净资产结构与币种、期限分布，关系到跨境金融的稳定性与人民币国际化进度。"
+        },
+        "people_impact": {
+          "affected": "银行跨境业务人员、外汇研究者、境外投资人群",
+          "short_term": "数据用于三季度银行跨境业务的头寸测算。",
+          "long_term": "对个人日常消费与储蓄的直接影响有限。",
+          "what_to_check": "国家外汇管理局银行业对外金融资产负债数据公布稿。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；未提供币种、期限与机构类型分项。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      }
+    },
+    {
+      "title": "中概指数收跌约3.8%，KWEB跌超1.6%，世纪互联、B站跌约5.4%，小鹏涨超2.6%，联想涨超4.8%",
+      "one_liner": "纳斯达克金龙中国指数收跌3.79%，报5241.14点，跌破50日均线（该技术指标暂报5439.93点），美股盘初显著下跌，整体呈现出长尾L",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-12-30 05:00:06",
+      "tags": [
+        "全球市场",
+        "美股",
+        "纳斯达克",
+        "5241.14",
+        "5439.93"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 73.3,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：纳斯达克金龙中国指数收跌3.79%，报5241.14点，跌破50日均线（该技术指标暂报5439.93点），美股盘初显著下跌，整体呈现出长尾L形走势。 ETF中，中概互联网指数ETF（KWEB）收跌1.63%，中国科技指数ETF（CQQQ）收跌1.11%。XtrackersHarvest中证50（ASHS）收跌0.38%，德银嘉实沪深300指数ETF（ASHR）收跌0.10%。MSCI新兴市场ex中国ETF（EMXC）收跌0.08%。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222823",
+          "pub_time": "2026-12-30 05:00:06",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "date": "2026-12-30",
+      "interpretation": {
+        "status": "ready",
+        "summary": "纳斯达克金龙中国指数收跌3.79%报5241.14点并跌破50日均线，中概互联网ETF（KWEB）跌1.63%，中概资产在美股时段明显承压。",
+        "by_sector": [
+          {
+            "sector": "中概互联网与科技",
+            "direction": "利空",
+            "short_term": "KWEB跌1.63%、CQQQ跌1.11%，世纪互联、B站跌约5.4%，板块情绪偏弱。",
+            "long_term": "单日调整不改变基本面，但均线破位会压制中期风险偏好。"
+          },
+          {
+            "sector": "港股与A股相关映射",
+            "direction": "利空",
+            "short_term": "中概港股标的次日开盘可能承压。",
+            "long_term": "中美上市中概资产的联动性仍高。"
+          },
+          {
+            "sector": "跨境ETF与基金",
+            "direction": "分化",
+            "short_term": "中概主题ETF回撤，跟踪A股宽基的ASHR仅跌0.10%，新能源车企小鹏在标题中涨超2.6%、联想涨超4.8%，内部分化明显。",
+            "long_term": "资金在互联网与新硬件、AI相关中概之间分流。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "中概股与港股个人投资者",
+            "effect": "持仓净值单日回撤，波动集中在互联网龙头。",
+            "action_hint": "以交易所与基金公司公布的净值为准。"
+          },
+          {
+            "group": "中概公司员工（含股权激励持有者）",
+            "effect": "股权激励价值随股价波动缩水。",
+            "action_hint": "关注公司公告的业绩与回购安排。"
+          },
+          {
+            "group": "定投中概主题基金的居民",
+            "effect": "短期账户浮亏扩大。",
+            "action_hint": "核对基金合同与定期报告中的持仓结构。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "指数跌破50日均线（5439.93点），盘初重挫后呈长尾L形走势，数周内情绪修复需新的催化。",
+          "long_term": "中概资产估值中枢取决于盈利与监管环境，单日下跌不构成趋势判断。"
+        },
+        "layers": {
+          "surface": "纳斯达克金龙中国指数收跌3.79%报5241.14点，跌破50日均线，相关ETF与个股普跌。",
+          "deep": "跌幅集中于互联网平台与部分中概标的，反映资金对中概盈利预期与外部环境的再定价。"
+        },
+        "people_impact": {
+          "affected": "持有中概股或港股的中国投资者、中概公司员工",
+          "short_term": "账户净值与股权激励价值出现单日回撤。",
+          "long_term": "若资金持续流出，中概估值修复的节奏会放缓。",
+          "what_to_check": "行情数据与基金净值公告、公司业绩公告。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；材料未说明当日下跌原因；标题提及的世纪互联、B站、小鹏、联想涨跌幅未在正文数据中列出。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      },
+      "id": "20261230-fin-009"
+    },
+    {
+      "title": "黄金ETF、布油基金收跌超1.4%，领跌美股大类资产类ETF",
+      "one_liner": "周二（12月29日），黄金ETF收跌1.45%，美国布伦特油价基金跌1.42%，美国房地产ETF跌0.65%，纳斯达克100 ETF跌0.5",
+      "category": "全球市场",
+      "category_color": "#ea580c",
+      "pub_time": "2026-12-30 05:08:47",
+      "tags": [
+        "全球市场",
+        "美股",
+        "纳斯达克",
+        "0.08%",
+        "0.47%"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 7.8,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 73.1,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：周二（12月29日），黄金ETF收跌1.45%，美国布伦特油价基金跌1.42%，美国房地产ETF跌0.65%，纳斯达克100 ETF跌0.58%，欧元做多、标普500 ETF、美国国债20+年ETF、罗素2000指数ETF、农产品基金至多跌0.4%，巴克莱美国可转债ETF、日元做多、新兴市场ETF、道指ETF至多跌0.08%。 大豆基金收涨0.27%，做多美元指数涨0.47%，恐慌指数做多涨0.9%。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222828",
+          "pub_time": "2026-12-30 05:08:47",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
       "date": "2026-12-30",
       "interpretation": {
         "status": "ready",
@@ -596,17 +1190,20 @@
         "confidence": "low",
         "evidence_gap": "仅单一信源快讯，未交叉验证；材料仅提供单日涨跌幅，未说明驱动原因。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
-      }
+      },
+      "id": "20261230-fin-010"
     },
     {
-      "title": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
-      "one_liner": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
-      "category": "宏观数据",
-      "category_color": "#0e7490",
-      "pub_time": "2026-12-30 00:00:00",
+      "title": "美元指数涨约0.4%，创去年3月以来新高，逼近107点",
+      "one_liner": "周二（12月29日）纽约尾盘，ICE美元指数涨0.38%，报106.807点，日内交投区间为106.267-106.828点，北京时间23:",
+      "category": "汇率与债市",
+      "category_color": "#0891b2",
+      "pub_time": "2026-12-30 04:13:47",
       "tags": [
-        "宏观数据",
-        "2025"
+        "汇率与债市",
+        "美元指数",
+        "1285.94",
+        "106.828"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -622,25 +1219,21 @@
       "title_original": "",
       "summary_original": "",
       "score": {
-        "credibility": 10.0,
-        "accuracy": 4.8,
-        "authority": 10.0,
+        "credibility": 8.0,
+        "accuracy": 7.9,
+        "authority": 8.5,
         "impact": 5.0,
-        "total": 71.6,
-        "reasons": [
-          "含官方/一手出处",
-          "仅有标题、缺少摘要（已限制准确度评分）",
-          "发布时间距今约 18 小时，时效轻微衰减"
-        ]
+        "total": 71.9,
+        "reasons": []
       },
-      "details": "公开信息显示：协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：周二（12月29日）纽约尾盘，ICE美元指数涨0.38%，报106.807点，日内交投区间为106.267-106.828点，北京时间23:30以来持续上涨，逼近2025年3月3日顶部107.408点、2月28日顶部107.661点、以及1月13日盘中最高位110.176点。 彭博美元指数涨0.18%，报1270.78点，日内交投区间为1266.48-1270.99点，逼近12月16日顶部1272.87点、2025年3月5日顶部1285.94点。",
       "sources": [
         {
-          "name": "国家统计局",
-          "url": "https://www.stats.gov.cn/202612/t20261230_1966208.html",
-          "pub_time": "2026-12-30 00:00:00",
-          "authority": 10.0,
-          "role": "官方一手出处",
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3222814",
+          "pub_time": "2026-12-30 04:13:47",
+          "authority": 8.5,
+          "role": "快讯/主源",
           "translated": false
         }
       ],
@@ -650,12 +1243,11 @@
         "conflicts": []
       },
       "confidence": "low",
-      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "evidence_gap": "仅单一信源，未做交叉验证",
       "warnings": [
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261230-fin-006",
       "date": "2026-12-30",
       "interpretation": {
         "status": "ready",
@@ -714,17 +1306,139 @@
         "confidence": "low",
         "evidence_gap": "仅单一信源快讯，未交叉验证；材料未说明美元上涨的具体驱动。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      },
+      "id": "20261230-fin-011"
+    },
+    {
+      "title": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
+      "one_liner": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
+      "category": "宏观数据",
+      "category_color": "#0e7490",
+      "pub_time": "2026-12-30 00:00:00",
+      "tags": [
+        "宏观数据",
+        "2025"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 10.0,
+        "accuracy": 4.8,
+        "authority": 10.0,
+        "impact": 5.0,
+        "total": 71.6,
+        "reasons": [
+          "含官方/一手出处",
+          "仅有标题、缺少摘要（已限制准确度评分）",
+          "发布时间距今约 18 小时，时效轻微衰减"
+        ]
+      },
+      "details": "公开信息显示：协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升。各来源目前仅提供标题与原文链接，具体细节请点击溯源链接查看原文。",
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/202612/t20261230_1966208.html",
+          "pub_time": "2026-12-30 00:00:00",
+          "authority": 10.0,
+          "role": "官方一手出处",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "缺少公开摘要，仅有标题，无法核对事件细节",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "date": "2026-12-30",
+      "id": "20261230-fin-012",
+      "interpretation": {
+        "status": "ready",
+        "summary": "国家统计局发布2025年京津冀区域协同发展指数，指标稳步提升，是区域协同成效的官方量化口径。",
+        "by_sector": [
+          {
+            "sector": "区域基建与交通",
+            "direction": "中性",
+            "short_term": "指数编制结果反映过往一年协同进展。",
+            "long_term": "京津冀在交通、产业与公共服务上的协同推进持续。"
+          },
+          {
+            "sector": "产业园区与制造业转移",
+            "direction": "中性",
+            "short_term": "区域产业疏解与承接的政策方向延续。",
+            "long_term": "企业选址与产能布局的区位选择受区域政策影响。"
+          },
+          {
+            "sector": "公共服务与教育医疗",
+            "direction": "中性",
+            "short_term": "协同指数包含公共服务类指标，反映资源互通进展。",
+            "long_term": "跨区域通办与资源共享的深化影响居民生活便利度。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "京津冀地区居民",
+            "effect": "区域协同深化在交通、办事等环节带来便利。",
+            "action_hint": "核对国家统计局发布的指数报告与指标解读。"
+          },
+          {
+            "group": "区域内企业与产业园区管理者",
+            "effect": "产业协同方向影响布局决策。",
+            "action_hint": "关注地方主导的承接平台与政策清单。"
+          },
+          {
+            "group": "区域研究与规划人员",
+            "effect": "获得权威的量化指标。",
+            "action_hint": "查看统计局指标解释与分项数据。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "2025年度指数已发布。",
+          "long_term": "区域协同为长周期政策，需按年度跟踪指数变化。"
+        },
+        "layers": {
+          "surface": "国家统计局发布2025年京津冀区域协同发展指数，表述为稳步提升。",
+          "deep": "以指数化方式衡量区域协同，为跨行政区的资源配置与公共服务均等化提供考核依据。"
+        },
+        "people_impact": {
+          "affected": "京津冀地区居民、区域内企业、研究与规划人员",
+          "short_term": "获得年度协同进展的官方评价口径。",
+          "long_term": "影响区域内交通、办事与公共服务的互通程度。",
+          "what_to_check": "国家统计局发布的指数报告与分项指标。"
+        },
+        "confidence": "low",
+        "evidence_gap": "缺少公开摘要，仅有标题，无法核对指数具体数值与分项变化。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     },
     {
-      "title": "青海省委统战部原副部长高静宇被“双开”",
-      "one_liner": "据青海省纪委监委消息，经中共青海省委批准，青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查",
-      "category": "金融监管",
-      "category_color": "#7c3aed",
-      "pub_time": "2026-12-30 16:53:55",
+      "title": "机构扎堆布局港股产品，红利与科技方向受青睐",
+      "one_liner": "2027年即将到来",
+      "category": "A股市场",
+      "category_color": "#dc2626",
+      "pub_time": "2026-12-30 06:23:24",
       "tags": [
-        "金融监管",
-        "立案"
+        "A股市场",
+        "上证",
+        "港股",
+        "2027",
+        "1"
       ],
       "edition": "finance",
       "edition_name": "财经",
@@ -741,18 +1455,18 @@
       "summary_original": "",
       "score": {
         "credibility": 8.0,
-        "accuracy": 6.3,
+        "accuracy": 7.7,
         "authority": 8.5,
-        "impact": 5.5,
-        "total": 70.1,
+        "impact": 5.0,
+        "total": 71.5,
         "reasons": []
       },
-      "details": "据 华尔街见闻 · 实时快讯公开报道：据青海省纪委监委消息，经中共青海省委批准，青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查。",
+      "details": "据 华尔街见闻 · 实时快讯公开报道：2027年即将到来。近期多家公募基金表示对港股的看好，部分机构已经开始提前布局。Choice数据显示，当前正在发行的基金中有多只港股基金，基金管理人包括诺德、平安、嘉实、招商、国泰、汇添富等，分别涉及红利、医疗创新、科技、金融、汽车等方向。1月4日，又一批港股基金即将启动发行，均为ETF产品，其中包括永赢基金旗下两只主题ETF以及兴证全球基金旗下一只科技ETF。（上证报）",
       "sources": [
         {
           "name": "华尔街见闻 · 实时快讯",
-          "url": "https://wallstreetcn.com/livenews/3223227",
-          "pub_time": "2026-12-30 16:53:55",
+          "url": "https://wallstreetcn.com/livenews/3222854",
+          "pub_time": "2026-12-30 06:23:24",
           "authority": 8.5,
           "role": "快讯/主源",
           "translated": false
@@ -769,7 +1483,6 @@
         "待核实"
       ],
       "is_demo": false,
-      "id": "20261230-fin-007",
       "date": "2026-12-30",
       "interpretation": {
         "status": "ready",
@@ -827,6 +1540,121 @@
         },
         "confidence": "low",
         "evidence_gap": "仅单一信源（转引上证报），未交叉验证；未提供各基金募集规模上限、拟任基金经理与建仓安排。",
+        "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
+      },
+      "id": "20261230-fin-013"
+    },
+    {
+      "title": "青海省委统战部原副部长高静宇被“双开”",
+      "one_liner": "据青海省纪委监委消息，经中共青海省委批准，青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查",
+      "category": "金融监管",
+      "category_color": "#7c3aed",
+      "pub_time": "2026-12-30 16:53:55",
+      "tags": [
+        "金融监管",
+        "立案"
+      ],
+      "edition": "finance",
+      "edition_name": "财经",
+      "edition_color": "#1d4ed8",
+      "edition_icon": "¥",
+      "is_policy": false,
+      "policy_hits": [],
+      "is_heat": false,
+      "heat_score": 0,
+      "language": "zh",
+      "original_language": "zh",
+      "translated": false,
+      "title_original": "",
+      "summary_original": "",
+      "score": {
+        "credibility": 8.0,
+        "accuracy": 6.3,
+        "authority": 8.5,
+        "impact": 5.5,
+        "total": 70.1,
+        "reasons": []
+      },
+      "details": "据 华尔街见闻 · 实时快讯公开报道：据青海省纪委监委消息，经中共青海省委批准，青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查。",
+      "sources": [
+        {
+          "name": "华尔街见闻 · 实时快讯",
+          "url": "https://wallstreetcn.com/livenews/3223227",
+          "pub_time": "2026-12-30 16:53:55",
+          "authority": 8.5,
+          "role": "快讯/主源",
+          "translated": false
+        }
+      ],
+      "cross_check": {
+        "independent_sources": 1,
+        "consistency": "单源，未交叉验证",
+        "conflicts": []
+      },
+      "confidence": "low",
+      "evidence_gap": "仅单一信源，未做交叉验证",
+      "warnings": [
+        "待核实"
+      ],
+      "is_demo": false,
+      "date": "2026-12-30",
+      "id": "20261230-fin-014",
+      "interpretation": {
+        "status": "ready",
+        "summary": "青海省委统战部原副部长高静宇被开除党籍和公职，属纪检监察例行通报，体现统战与民族宗教领域干部监督的持续加压。",
+        "by_sector": [
+          {
+            "sector": "党政机关与公职人员管理",
+            "direction": "中性",
+            "short_term": "个案通报对同系统干部形成警示。",
+            "long_term": "统战、民族宗教等领域廉政风险点的制度约束增强。"
+          },
+          {
+            "sector": "公共治理与合规",
+            "direction": "中性",
+            "short_term": "强调纪律程序的规范性。",
+            "long_term": "公职人员违纪违法查处常态化。"
+          },
+          {
+            "sector": "地方政务与营商环境",
+            "direction": "中性",
+            "short_term": "个案查处对地方政务作风形成震慑。",
+            "long_term": "地方治理透明度与政商关系规范化持续推进。"
+          }
+        ],
+        "by_group": [
+          {
+            "group": "公职人员",
+            "effect": "通报强调纪律红线与履职风险。",
+            "action_hint": "以纪检监察机关官方通报为准。"
+          },
+          {
+            "group": "企业与行业协会从业者",
+            "effect": "涉及统战、民族宗教事务的对接需规范流程。",
+            "action_hint": "了解相关领域合规要求与审批口径。"
+          },
+          {
+            "group": "地方媒体与研究者",
+            "effect": "获得地方纪检监察的公开案例。",
+            "action_hint": "核对青海省纪委监委官方网站通报原文。"
+          }
+        ],
+        "time_horizon": {
+          "short_term": "处分决定已通报。",
+          "long_term": "个案与系统性治理并重，监督体系持续完善。"
+        },
+        "layers": {
+          "surface": "青海省纪委监委对内立案审查调查并给予高静宇开除党籍和公职处分。",
+          "deep": "统战系统干部的纪律监督与廉政风险防控处于常态化高压态势。"
+        },
+        "people_impact": {
+          "affected": "公职人员、涉民族宗教事务的机构与企业",
+          "short_term": "个案通报释放纪律警示信号。",
+          "long_term": "相关领域的制度约束与合规要求更加清晰。",
+          "what_to_check": "青海省纪委监委官方通报及党内法规相关规定。"
+        },
+        "confidence": "low",
+        "evidence_gap": "仅单一信源快讯，未交叉验证；通报未展开具体违纪事实与涉案金额。",
         "disclaimer": "以上为基于公开信息的分析推演，仅供参考，不构成投资建议。"
       }
     }
